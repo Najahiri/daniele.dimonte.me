@@ -10,7 +10,7 @@ en:
     Users and mail traffic look up names in DNS at Akamai Cloud, which serves all my domains, then connect
     directly to one of two servers. Users reach both servers over HTTPS. Both servers run Debian, with Apache
     as the reverse proxy and TLS certificates from Let’s Encrypt. The services server is a private machine
-    with a fixed IP. It hosts Nextcloud, Vaultwarden, SilverBullet, Foundry VTT, WordPress sites and a static
+    with a fixed IP. It hosts Nextcloud, Vaultwarden, SilverBullet, Calibre-web, Foundry VTT, WordPress sites and a static
     blog, and backs up to a second drive in the same machine and over the network to another machine. The VPS
     is a virtual private server at Akamai Cloud, formerly Linode. It hosts this website and my mail: Postfix
     and Dovecot, exchanging mail directly with other mail servers with no relay, authenticated with SPF, DKIM
@@ -51,7 +51,7 @@ de:
     und verbinden sich dann direkt mit einem der zwei Server. Benutzer erreichen beide Server über HTTPS. Beide
     Server laufen mit Debian, mit Apache als Reverse Proxy und TLS-Zertifikaten von Let’s Encrypt. Der
     Dienste-Server ist ein privater Rechner mit fester IP. Er hostet Nextcloud, Vaultwarden, SilverBullet,
-    Foundry VTT, WordPress-Websites und einen statischen Blog und sichert auf eine zweite Festplatte im selben
+    Calibre-web, Foundry VTT, WordPress-Websites und einen statischen Blog und sichert auf eine zweite Festplatte im selben
     Rechner und über das Netzwerk auf einen anderen Rechner. Der VPS ist ein virtueller privater Server bei
     Akamai Cloud, ehemals Linode. Er hostet diese Website und meine E-Mail: Postfix und Dovecot tauschen
     E-Mails direkt und ohne Relay mit anderen Mailservern aus, authentifiziert mit SPF, DKIM und DMARC, und
@@ -92,7 +92,7 @@ it:
     Gli utenti e la posta risolvono i nomi tramite il DNS su Akamai Cloud, che gestisce tutti i miei domini,
     poi si collegano direttamente a uno dei due server. Gli utenti raggiungono entrambi i server via HTTPS.
     Entrambi i server usano Debian, con Apache come reverse proxy e certificati TLS di Let’s Encrypt. Il server
-    dei servizi è una macchina privata con IP fisso. Ospita Nextcloud, Vaultwarden, SilverBullet, Foundry VTT,
+    dei servizi è una macchina privata con IP fisso. Ospita Nextcloud, Vaultwarden, SilverBullet, Calibre-web, Foundry VTT,
     siti WordPress e un blog statico, e fa il backup su un secondo disco nella stessa macchina e, via rete, su
     un’altra macchina. Il VPS è un server privato virtuale su Akamai Cloud, ex Linode. Ospita questo sito e la
     mia posta: Postfix e Dovecot scambiano la posta direttamente con gli altri server, senza relay, con SPF, DKIM

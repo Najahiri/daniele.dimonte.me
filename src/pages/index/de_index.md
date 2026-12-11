@@ -8,7 +8,7 @@ Ich bin Softwareentwickler und Mathematiker: neugierig, kommunikativ und mit vie
 
 Nach einem PhD in Geometrie und mathematischer Physik an der SISSA und einem Postdoc an der Universität Basel bin ich von der reinen Forschung in die Softwareentwicklung gewechselt. Inzwischen habe ich über {{ "2022-10" | yearsSince(pageLanguage) }} Jahre Industrieerfahrung in C#/.NET, Kotlin/Spring und Python, von Desktop-Plugins bis zu automatisierten Testsuiten. Heute setze ich als Data Scientist bei mylife Diabetescare Modellierung und Python in der Medizintechnik ein.
 
-Zurzeit bin ich offen für neue berufliche Perspektiven, besonders an der Schnittstelle von Mathematik, Daten und Software. Wenn Sie etwas im Sinn haben, schreiben Sie mir gerne per <a href="mailto:daniele@dimonte.me">E-Mail</a> oder auf <a href="http://www.linkedin.com/in/daniele-dimonte/" target="_blank">LinkedIn</a>.
+Zurzeit bin ich offen für neue berufliche Perspektiven, besonders an der Schnittstelle von Mathematik, Daten und Software. Wenn Sie etwas im Sinn haben, schreiben Sie mir gerne per <a href="mailto:daniele@dimonte.me">E-Mail</a> oder auf <a href="http://www.linkedin.com/in/daniele-dimonte/" target="_blank">LinkedIn</a>. Meinen Code finden Sie auf <a href="https://github.com/Najahiri" target="_blank">GitHub</a>.
 
 In meiner Freizeit tanze ich <a href="lindyHop.html">Lindy Hop</a>, leite Spielrunden und organisiere Veranstaltungen für meine lokale <a href="rpg.html">Rollenspiel-Community</a>.
 

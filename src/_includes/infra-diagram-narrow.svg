@@ -1,4 +1,4 @@
-<svg class="infra-narrow" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 665" role="img" aria-labelledby="infra-narrow-title infra-narrow-desc">
+<svg class="infra-narrow" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 696" role="img" aria-labelledby="infra-narrow-title infra-narrow-desc">
   {#- The architecture diagram of the infrastructure page, drawn for phones.
       infra-diagram-wide.svg is the same diagram for wide screens: change both together.
       The labels are in src/_data/infraDiagram.yaml, in each language.
@@ -13,9 +13,9 @@
   <g class="infra-frame" stroke-width="1.25">
     <rect x="6" y="8" width="194" height="74" rx="6"/>
     <rect x="212" y="8" width="122" height="74" rx="6"/>
-    <rect x="6" y="190" width="159" height="379" rx="6"/>
+    <rect x="6" y="190" width="159" height="410" rx="6"/>
     <rect x="175" y="190" width="159" height="299" rx="6"/>
-    <rect x="6" y="601" width="328" height="56" rx="6"/>
+    <rect x="6" y="632" width="328" height="56" rx="6"/>
   </g>
   <!-- parts of each server, named as in the services table -->
   <g class="infra-part">
@@ -25,6 +25,7 @@
     <rect x="14" y="377" width="143" height="26" rx="4"/>
     <rect x="14" y="408" width="143" height="26" rx="4"/>
     <rect x="14" y="439" width="143" height="26" rx="4"/>
+    <rect x="14" y="470" width="143" height="26" rx="4"/>
     <rect x="183" y="284" width="143" height="26" rx="4"/>
     <rect x="183" y="315" width="143" height="26" rx="4"/>
     <rect x="183" y="346" width="143" height="26" rx="4"/>
@@ -32,7 +33,7 @@
   </g>
   <!-- backups -->
   <g class="infra-aux" stroke-dasharray="4 4">
-    <rect x="14" y="477" width="143" height="80" rx="4"/>
+    <rect x="14" y="508" width="143" height="80" rx="4"/>
     <rect x="183" y="415" width="143" height="62" rx="4"/>
   </g>
   <!-- HTTPS: solid blue -->
@@ -50,9 +51,9 @@
   </g>
   <!-- SSH: dotted grey, from the admin box into both servers -->
   <g class="infra-ssh" stroke-width="2.25" stroke-linecap="round">
-    <line x1="86" y1="601" x2="86" y2="581" stroke-dasharray="0.1 6"/>
-    <line x1="254" y1="601" x2="254" y2="501" stroke-dasharray="0.1 6"/>
-    <polygon points="80,579 92,579 86,569" stroke="none"/>
+    <line x1="86" y1="632" x2="86" y2="612" stroke-dasharray="0.1 6"/>
+    <line x1="254" y1="632" x2="254" y2="501" stroke-dasharray="0.1 6"/>
+    <polygon points="80,610 92,610 86,600" stroke="none"/>
     <polygon points="248,499 260,499 254,489" stroke="none"/>
   </g>
   <g fill="currentColor" font-size="13">
@@ -61,7 +62,7 @@
       <text x="224" y="31">{{ t.mail }}</text>
       <text x="18" y="214">{{ t.servicesServer }}</text>
       <text x="187" y="214">Akamai Cloud VPS</text>
-      <text x="18" y="624">{{ t.admin }}</text>
+      <text x="18" y="655">{{ t.admin }}</text>
     </g>
     <text x="16" y="120" font-size="14" font-weight="600">Akamai Cloud DNS</text>
     <g class="infra-muted">
@@ -76,14 +77,14 @@
       <text x="187" y="234">{{ n.vpsSub }}</text>
       <text x="187" y="252">Debian · Apache</text>
       <text x="187" y="270">Let’s Encrypt TLS</text>
-      <text x="24" y="495">{{ n.backupLocal[0] }}</text>
-      <text x="24" y="513">{{ n.backupLocal[1] }}</text>
-      <text x="24" y="531">{{ n.backupLocal[2] }}</text>
-      <text x="24" y="549">{{ n.backupLocal[3] }}</text>
+      <text x="24" y="526">{{ n.backupLocal[0] }}</text>
+      <text x="24" y="544">{{ n.backupLocal[1] }}</text>
+      <text x="24" y="562">{{ n.backupLocal[2] }}</text>
+      <text x="24" y="580">{{ n.backupLocal[3] }}</text>
       <text x="193" y="433">{{ n.backupVps[0] }}</text>
       <text x="193" y="451">{{ n.backupVps[1] }}</text>
       <text x="193" y="469">{{ n.backupVps[2] }}</text>
-      <text x="18" y="644">{{ t.adminSub }}</text>
+      <text x="18" y="675">{{ t.adminSub }}</text>
     </g>
     <text x="24" y="302">Nextcloud</text>
     <text x="24" y="333">Vaultwarden</text>
@@ -91,6 +92,7 @@
     <text x="24" y="395">Foundry VTT</text>
     <text x="24" y="426">{{ t.wordpress }}</text>
     <text x="24" y="457">{{ t.staticBlog }}</text>
+    <text x="24" y="488">Calibre-web</text>
     <text x="193" y="302">{{ t.website }}</text>
     <text x="193" y="333">{{ t.mail }}</text>
     <text x="193" y="364">SnappyMail</text>
@@ -102,8 +104,8 @@
       <text x="282" y="180">{{ n.mailLine[1] }}</text>
     </g>
     <g class="infra-muted">
-      <text x="94" y="590">SSH</text>
-      <text x="262" y="561">SSH</text>
+      <text x="94" y="621">SSH</text>
+      <text x="262" y="576">SSH</text>
     </g>
   </g>
 </svg>

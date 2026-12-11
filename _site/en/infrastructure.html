@@ -80,6 +80,8 @@
                 
                   <li><a href="#services">Services</a></li>
                 
+                  <li><a href="#websites">Websites I host</a></li>
+                
                   <li><a href="#roadmap">Roadmap</a></li>
                 
               </ul>
@@ -146,7 +148,8 @@
         <div class="contacts">
           <p>
             <a href="mailto:daniele@dimonte.me">daniele@dimonte.me ↗</a><br/>
-            <a href="http://www.linkedin.com/in/daniele-dimonte/" target="_blank">LinkedIn ↗</a>
+            <a href="http://www.linkedin.com/in/daniele-dimonte/" target="_blank">LinkedIn ↗</a><br/>
+            <a href="https://github.com/Najahiri" target="_blank">GitHub ↗</a>
           </p>
           <p class="language-switcher">
   
@@ -165,13 +168,13 @@
     <main class="main">
       <article class="sheet">
         <h1>Self-hosted infrastructure</h1>
-<p>I run two Linux servers that host file sync, a password manager, my own mail, several websites and a virtual tabletop.
+<p>I run two Linux servers that host file sync, a password manager, my own mail, several websites and other services.
 Many of these services are used daily, so I run them with the same care as production systems.</p>
 <p>This page describes how they are built.</p>
 <h2 id="overview">Overview</h2>
 <div class="label_rows">
   <span class="entry_date">Servers</span>
-  <span>Two, both on Debian: a private machine with a fixed IP, and a virtual private server (VPS) at Akamai Cloud (formerly Linode).</span>
+  <span>Two, both on Debian: my own machine in Viterbo (Italy) with a fixed IP, and a virtual private server (VPS) at Akamai Cloud (formerly Linode).</span>
   <span class="entry_date">Used by</span>
   <span>Me, my family, my RPG players, the owners of the websites I host, and the public.</span>
   <span class="entry_date">Mail</span>
@@ -180,6 +183,8 @@ Many of these services are used daily, so I run them with the same care as produ
   <span>SSH with keys only. Password login is off, and both servers have a firewall.</span>
   <span class="entry_date">Backups</span>
   <span>Both servers are backed up. Off-site backups are on the roadmap.</span>
+  <span class="entry_date">Configuration</span>
+  <span>The services server is configured as code: an <a href="https://github.com/Najahiri/ansible-infrastructure">Ansible playbook, public on GitHub</a>, rebuilds it from a fresh Debian install. The VPS is still configured by hand.</span>
 </div>
 <h2 id="principles">Principles</h2>
 <ul>
@@ -193,14 +198,14 @@ Many of these services are used daily, so I run them with the same care as produ
 <h2 id="architecture">Architecture</h2>
 <p>Every name is looked up in DNS at Akamai Cloud, then clients connect straight to the server that hosts it. Web traffic uses HTTPS, mail goes only to the VPS, and I administer both servers over SSH.</p>
 <figure class="infra-diagram">
-<svg class="infra-wide" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 506" role="img" aria-labelledby="infra-wide-title infra-wide-desc">
+<svg class="infra-wide" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 522" role="img" aria-labelledby="infra-wide-title infra-wide-desc">
   <title id="infra-wide-title">Architecture of my two servers</title>
-  <desc id="infra-wide-desc">Users and mail traffic look up names in DNS at Akamai Cloud, which serves all my domains, then connect directly to one of two servers. Users reach both servers over HTTPS. Both servers run Debian, with Apache as the reverse proxy and TLS certificates from Let’s Encrypt. The services server is a private machine with a fixed IP. It hosts Nextcloud, Vaultwarden, SilverBullet, Foundry VTT, WordPress sites and a static blog, and backs up to a second drive in the same machine and over the network to another machine. The VPS is a virtual private server at Akamai Cloud, formerly Linode. It hosts this website and my mail: Postfix and Dovecot, exchanging mail directly with other mail servers with no relay, authenticated with SPF, DKIM and DMARC, and SnappyMail as webmail, under its own user. fail2ban bans IP addresses after failed logins. The VPS is backed up by Akamai Cloud’s backup service. I administer both servers over SSH with keys only.</desc>
+  <desc id="infra-wide-desc">Users and mail traffic look up names in DNS at Akamai Cloud, which serves all my domains, then connect directly to one of two servers. Users reach both servers over HTTPS. Both servers run Debian, with Apache as the reverse proxy and TLS certificates from Let’s Encrypt. The services server is a private machine with a fixed IP. It hosts Nextcloud, Vaultwarden, SilverBullet, Calibre-web, Foundry VTT, WordPress sites and a static blog, and backs up to a second drive in the same machine and over the network to another machine. The VPS is a virtual private server at Akamai Cloud, formerly Linode. It hosts this website and my mail: Postfix and Dovecot, exchanging mail directly with other mail servers with no relay, authenticated with SPF, DKIM and DMARC, and SnappyMail as webmail, under its own user. fail2ban bans IP addresses after failed logins. The VPS is backed up by Akamai Cloud’s backup service. I administer both servers over SSH with keys only.</desc>
   <rect class="infra-aux" x="10" y="100" width="740" height="48" rx="6" stroke-dasharray="4 4"/>
   <g class="infra-frame" stroke-width="1.25">
     <rect x="10" y="10" width="430" height="64" rx="6"/>
     <rect x="470" y="10" width="280" height="64" rx="6"/>
-    <rect x="10" y="190" width="365" height="306" rx="6"/>
+    <rect x="10" y="190" width="365" height="322" rx="6"/>
     <rect x="395" y="190" width="355" height="220" rx="6"/>
     <rect x="470" y="440" width="280" height="56" rx="6"/>
   </g>
@@ -211,13 +216,14 @@ Many of these services are used daily, so I run them with the same care as produ
     <rect x="199" y="314" width="160" height="36" rx="4"/>
     <rect x="26" y="358" width="160" height="36" rx="4"/>
     <rect x="199" y="358" width="160" height="36" rx="4"/>
+    <rect x="26" y="402" width="160" height="36" rx="4"/>
     <rect x="411" y="270" width="155" height="36" rx="4"/>
     <rect x="578" y="270" width="156" height="36" rx="4"/>
     <rect x="411" y="314" width="155" height="36" rx="4"/>
     <rect x="578" y="314" width="156" height="36" rx="4"/>
   </g>
   <g class="infra-aux" stroke-dasharray="4 4">
-    <rect x="26" y="430" width="333" height="50" rx="4"/>
+    <rect x="26" y="446" width="333" height="50" rx="4"/>
     <rect x="411" y="358" width="323" height="36" rx="4"/>
   </g>
   <g class="infra-https" stroke-width="2">
@@ -254,8 +260,8 @@ Many of these services are used daily, so I run them with the same care as produ
       <text x="26" y="255">Debian · Apache reverse proxy · Let’s Encrypt</text>
       <text x="411" y="237">Virtual private server</text>
       <text x="411" y="255">Debian · Apache reverse proxy · Let’s Encrypt</text>
-      <text x="40" y="450">Backups: a second drive in the same machine,</text>
-      <text x="40" y="468">and a copy over the network to another machine</text>
+      <text x="40" y="466">Backups: a second drive in the same machine,</text>
+      <text x="40" y="484">and a copy over the network to another machine</text>
       <text x="425" y="381">Backups: Akamai Cloud backup service</text>
       <text x="486" y="484">Key-only SSH, no password login</text>
     </g>
@@ -265,6 +271,7 @@ Many of these services are used daily, so I run them with the same care as produ
     <text x="213" y="337">Foundry VTT</text>
     <text x="40" y="381">WordPress sites</text>
     <text x="213" y="381">Static blog</text>
+    <text x="40" y="425">Calibre-web</text>
     <text x="425" y="293">This website</text>
     <text x="592" y="293">Mail</text>
     <text x="425" y="337">fail2ban</text>
@@ -280,16 +287,16 @@ Many of these services are used daily, so I run them with the same care as produ
     </g>
   </g>
 </svg>
-<svg class="infra-narrow" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 665" role="img" aria-labelledby="infra-narrow-title infra-narrow-desc">
+<svg class="infra-narrow" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 696" role="img" aria-labelledby="infra-narrow-title infra-narrow-desc">
   <title id="infra-narrow-title">Architecture of my two servers</title>
-  <desc id="infra-narrow-desc">Users and mail traffic look up names in DNS at Akamai Cloud, which serves all my domains, then connect directly to one of two servers. Users reach both servers over HTTPS. Both servers run Debian, with Apache as the reverse proxy and TLS certificates from Let’s Encrypt. The services server is a private machine with a fixed IP. It hosts Nextcloud, Vaultwarden, SilverBullet, Foundry VTT, WordPress sites and a static blog, and backs up to a second drive in the same machine and over the network to another machine. The VPS is a virtual private server at Akamai Cloud, formerly Linode. It hosts this website and my mail: Postfix and Dovecot, exchanging mail directly with other mail servers with no relay, authenticated with SPF, DKIM and DMARC, and SnappyMail as webmail, under its own user. fail2ban bans IP addresses after failed logins. The VPS is backed up by Akamai Cloud’s backup service. I administer both servers over SSH with keys only.</desc>
+  <desc id="infra-narrow-desc">Users and mail traffic look up names in DNS at Akamai Cloud, which serves all my domains, then connect directly to one of two servers. Users reach both servers over HTTPS. Both servers run Debian, with Apache as the reverse proxy and TLS certificates from Let’s Encrypt. The services server is a private machine with a fixed IP. It hosts Nextcloud, Vaultwarden, SilverBullet, Calibre-web, Foundry VTT, WordPress sites and a static blog, and backs up to a second drive in the same machine and over the network to another machine. The VPS is a virtual private server at Akamai Cloud, formerly Linode. It hosts this website and my mail: Postfix and Dovecot, exchanging mail directly with other mail servers with no relay, authenticated with SPF, DKIM and DMARC, and SnappyMail as webmail, under its own user. fail2ban bans IP addresses after failed logins. The VPS is backed up by Akamai Cloud’s backup service. I administer both servers over SSH with keys only.</desc>
   <rect class="infra-aux" x="6" y="100" width="328" height="46" rx="6" stroke-dasharray="4 4"/>
   <g class="infra-frame" stroke-width="1.25">
     <rect x="6" y="8" width="194" height="74" rx="6"/>
     <rect x="212" y="8" width="122" height="74" rx="6"/>
-    <rect x="6" y="190" width="159" height="379" rx="6"/>
+    <rect x="6" y="190" width="159" height="410" rx="6"/>
     <rect x="175" y="190" width="159" height="299" rx="6"/>
-    <rect x="6" y="601" width="328" height="56" rx="6"/>
+    <rect x="6" y="632" width="328" height="56" rx="6"/>
   </g>
   <g class="infra-part">
     <rect x="14" y="284" width="143" height="26" rx="4"/>
@@ -298,13 +305,14 @@ Many of these services are used daily, so I run them with the same care as produ
     <rect x="14" y="377" width="143" height="26" rx="4"/>
     <rect x="14" y="408" width="143" height="26" rx="4"/>
     <rect x="14" y="439" width="143" height="26" rx="4"/>
+    <rect x="14" y="470" width="143" height="26" rx="4"/>
     <rect x="183" y="284" width="143" height="26" rx="4"/>
     <rect x="183" y="315" width="143" height="26" rx="4"/>
     <rect x="183" y="346" width="143" height="26" rx="4"/>
     <rect x="183" y="377" width="143" height="26" rx="4"/>
   </g>
   <g class="infra-aux" stroke-dasharray="4 4">
-    <rect x="14" y="477" width="143" height="80" rx="4"/>
+    <rect x="14" y="508" width="143" height="80" rx="4"/>
     <rect x="183" y="415" width="143" height="62" rx="4"/>
   </g>
   <g class="infra-https" stroke-width="2">
@@ -319,9 +327,9 @@ Many of these services are used daily, so I run them with the same care as produ
     <polygon points="284,180 296,180 290,190" stroke="none"/>
   </g>
   <g class="infra-ssh" stroke-width="2.25" stroke-linecap="round">
-    <line x1="86" y1="601" x2="86" y2="581" stroke-dasharray="0.1 6"/>
-    <line x1="254" y1="601" x2="254" y2="501" stroke-dasharray="0.1 6"/>
-    <polygon points="80,579 92,579 86,569" stroke="none"/>
+    <line x1="86" y1="632" x2="86" y2="612" stroke-dasharray="0.1 6"/>
+    <line x1="254" y1="632" x2="254" y2="501" stroke-dasharray="0.1 6"/>
+    <polygon points="80,610 92,610 86,600" stroke="none"/>
     <polygon points="248,499 260,499 254,489" stroke="none"/>
   </g>
   <g fill="currentColor" font-size="13">
@@ -330,7 +338,7 @@ Many of these services are used daily, so I run them with the same care as produ
       <text x="224" y="31">Mail</text>
       <text x="18" y="214">Services server</text>
       <text x="187" y="214">Akamai Cloud VPS</text>
-      <text x="18" y="624">Admin (me)</text>
+      <text x="18" y="655">Admin (me)</text>
     </g>
     <text x="16" y="120" font-size="14" font-weight="600">Akamai Cloud DNS</text>
     <g class="infra-muted">
@@ -345,14 +353,14 @@ Many of these services are used daily, so I run them with the same care as produ
       <text x="187" y="234">Virtual private server</text>
       <text x="187" y="252">Debian · Apache</text>
       <text x="187" y="270">Let’s Encrypt TLS</text>
-      <text x="24" y="495">Backups:</text>
-      <text x="24" y="513">second drive and</text>
-      <text x="24" y="531">another machine</text>
-      <text x="24" y="549">on the network</text>
+      <text x="24" y="526">Backups:</text>
+      <text x="24" y="544">second drive and</text>
+      <text x="24" y="562">another machine</text>
+      <text x="24" y="580">on the network</text>
       <text x="193" y="433">Backups:</text>
       <text x="193" y="451">Akamai Cloud</text>
       <text x="193" y="469">backup service</text>
-      <text x="18" y="644">Key-only SSH, no password login</text>
+      <text x="18" y="675">Key-only SSH, no password login</text>
     </g>
     <text x="24" y="302">Nextcloud</text>
     <text x="24" y="333">Vaultwarden</text>
@@ -360,6 +368,7 @@ Many of these services are used daily, so I run them with the same care as produ
     <text x="24" y="395">Foundry VTT</text>
     <text x="24" y="426">WordPress sites</text>
     <text x="24" y="457">Static blog</text>
+    <text x="24" y="488">Calibre-web</text>
     <text x="193" y="302">This website</text>
     <text x="193" y="333">Mail</text>
     <text x="193" y="364">SnappyMail</text>
@@ -370,15 +379,15 @@ Many of these services are used daily, so I run them with the same care as produ
       <text x="282" y="180">no relay</text>
     </g>
     <g class="infra-muted">
-      <text x="94" y="590">SSH</text>
-      <text x="262" y="561">SSH</text>
+      <text x="94" y="621">SSH</text>
+      <text x="262" y="576">SSH</text>
     </g>
   </g>
 </svg>
 </figure>
 <h2 id="servers">The two servers</h2>
 <p>Both servers run Debian, with Apache as the reverse proxy and TLS certificates from Let’s Encrypt, managed by <code>certbot</code>. Both have a firewall, managed with <code>ufw</code>.</p>
-<p><strong>Services server.</strong> A private machine with a fixed IP. Each service runs in the way that suits it: Nextcloud and the WordPress sites as native installs behind Apache, Vaultwarden and SilverBullet with <code>docker compose</code>, Foundry VTT as a <code>systemd</code> service under its own user, and the blog as static files. Backups go regularly to a second drive in the machine, and over the network to another machine. Neither copy is off-site yet, so off-site backups are on the roadmap.</p>
+<p><strong>Services server.</strong> My own machine, in Viterbo (Italy), with a fixed IP; I administer it remotely. Each service runs in the way that suits it: Nextcloud and the WordPress sites as native installs behind Apache, Vaultwarden, SilverBullet and Calibre-web with <code>docker compose</code>, Foundry VTT as a <code>systemd</code> service under its own user, and the blog as static files. Backups go regularly to a second drive in the machine, and over the network to another machine. The server is set up with Ansible: the playbook is public on GitHub as <a href="https://github.com/Najahiri/ansible-infrastructure">ansible-infrastructure</a>; production settings are not in it.</p>
 <p><strong>VPS.</strong> A virtual private server at Akamai Cloud. It hosts this website and my mail. Mail runs on Postfix and Dovecot from the Debian packages and is sent directly, with no external relay. SPF, DKIM and DMARC are configured. The DMARC policy is <code>p=reject</code>, and I read the aggregate reports. The webmail is SnappyMail, a lightweight open-source client, installed from its Debian repository and updated with <code>apt</code>. It runs in its own PHP-FPM pool under a dedicated unprivileged user, and it is the only site on the VPS with PHP enabled. Dovecot applies Sieve filters at delivery; I edit them from the webmail over ManageSieve, which only the server itself can reach. The webmail’s admin panel requires two-factor authentication (TOTP). <code>fail2ban</code> bans IP addresses after repeated failed logins to SSH, Postfix, Dovecot and the webmail; bans for failed webmail logins block only the web ports, never SSH. The VPS is backed up through Akamai Cloud’s backup service.</p>
 <h2 id="services">Services</h2>
 <div class="infra-table" role="region" aria-label="Services" tabindex="0">
@@ -441,6 +450,12 @@ Many of these services are used daily, so I run them with the same care as produ
 <td>2026</td>
 </tr>
 <tr>
+<td><strong>Calibre-web</strong> E-book library</td>
+<td><code>docker compose</code></td>
+<td>Me</td>
+<td>2026</td>
+</tr>
+<tr>
 <td><strong>SnappyMail</strong> Webmail at webmail.dimonte.me</td>
 <td>PHP-FPM pool under its own user, from SnappyMail’s Debian repository</td>
 <td>Me</td>
@@ -449,11 +464,18 @@ Many of these services are used daily, so I run them with the same care as produ
 </tbody>
 </table>
 </div>
+<h2 id="websites">Websites I host</h2>
+<p>Besides this website and my blog, <a href="https://najahiri.blog/">najahiri.blog</a>, I host these sites. I run the servers behind them; their design and content are their owners’ work.</p>
+<ul>
+<li><a href="https://eagleshome.si/">eagleshome.si</a></li>
+<li><a href="https://elisafumarola.it/">elisafumarola.it</a></li>
+<li><a href="https://associazionemurialdo.it/">associazionemurialdo.it</a></li>
+</ul>
 <h2 id="roadmap">Roadmap</h2>
 <ul>
 <li>Off-site, encrypted backups.</li>
 <li>Monitoring and alerting.</li>
-<li>Configuration as code with Ansible, so that I can rebuild either server from scratch.</li>
+<li>Configuration as code with Ansible for the VPS (mail and this website), as I already have for the services server.</li>
 <li>Deciding whether some services should sit behind a WireGuard VPN, without making access harder for the people who use them.</li>
 <li>Self-hosting DNS, once the current setup has proved reliable.</li>
 </ul>

@@ -4,7 +4,7 @@ pageName: "Infrastruttura"
 
 # Infrastruttura self-hosted
 
-Gestisco due server Linux che ospitano file-hosting, un password manager, la mia posta, diversi siti web e un tavolo da gioco virtuale.
+Gestisco due server Linux che ospitano file-hosting, un password manager, la mia posta, diversi siti web e altri servizi.
 Molti di questi servizi sono usati ogni giorno, quindi li gestisco con la stessa cura dei sistemi in produzione.
 
 Questa pagina descrive come sono costruiti.
@@ -13,7 +13,7 @@ Questa pagina descrive come sono costruiti.
 
 <div class="label_rows">
   <span class="entry_date">Server</span>
-  <span>Due, entrambi con Debian: una macchina privata con IP fisso e un server privato virtuale (VPS) su Akamai Cloud (ex Linode).</span>
+  <span>Due, entrambi con Debian: una mia macchina a Viterbo con IP fisso e un server privato virtuale (VPS) su Akamai Cloud (ex Linode).</span>
   <span class="entry_date">Usati da</span>
   <span>Me, la mia famiglia, i miei giocatori di GdR, i proprietari dei siti che ospito e il pubblico.</span>
   <span class="entry_date">Posta</span>
@@ -22,6 +22,8 @@ Questa pagina descrive come sono costruiti.
   <span>SSH solo con chiavi. L’accesso con password è disattivato, ed entrambi i server hanno un firewall.</span>
   <span class="entry_date">Backup</span>
   <span>Entrambi i server hanno un backup. I backup off-site sono nella roadmap.</span>
+  <span class="entry_date">Configurazione</span>
+  <span>Il server dei servizi è configurato come codice: un <a href="https://github.com/Najahiri/ansible-infrastructure">playbook Ansible, pubblico su GitHub</a>, lo ricostruisce a partire da un’installazione pulita di Debian. Il VPS è ancora configurato a mano.</span>
 </div>
 
 <h2 id="principles">Principi</h2>
@@ -51,7 +53,7 @@ Ogni nome viene risolto dal DNS su Akamai Cloud, poi i client si collegano diret
 
 Entrambi i server usano Debian, con Apache come reverse proxy e certificati TLS di Let's Encrypt, gestiti con `certbot`. Entrambi hanno un firewall, gestito con `ufw`.
 
-**Server dei servizi.** Una macchina privata con IP fisso. Ogni servizio gira nel modo più adatto: Nextcloud e i siti WordPress come installazioni native dietro Apache, Vaultwarden e SilverBullet con `docker compose`, Foundry VTT come servizio `systemd` con il proprio utente, e il blog come file statici. I backup vanno regolarmente su un secondo disco nella macchina e, via rete, su un'altra macchina. Entrambe le copie restano in sede, quindi i backup off-site sono nella roadmap.
+**Server dei servizi.** Una mia macchina, a Viterbo, con IP fisso, che amministro da remoto. Ogni servizio gira nel modo più adatto: Nextcloud e i siti WordPress come installazioni native dietro Apache, Vaultwarden, SilverBullet e Calibre-web con `docker compose`, Foundry VTT come servizio `systemd` con il proprio utente, e il blog come file statici. I backup vanno regolarmente su un secondo disco nella macchina e, via rete, su un'altra macchina. Il server è configurato con Ansible: il playbook è pubblico su GitHub come [ansible-infrastructure](https://github.com/Najahiri/ansible-infrastructure); le impostazioni di produzione non ne fanno parte.
 
 **VPS.** Un server privato virtuale su Akamai Cloud. Ospita questo sito e la mia posta. La posta gira con Postfix e Dovecot dai pacchetti Debian ed è inviata direttamente, senza relay esterni. SPF, DKIM e DMARC sono configurati. La policy DMARC è `p=reject`, e leggo i report aggregati. La webmail è SnappyMail, un client leggero e open source, installato dal repository Debian di SnappyMail e aggiornato con `apt`. Gira in un proprio pool PHP-FPM con un utente dedicato e non privilegiato, ed è l'unico sito sul VPS con PHP attivo. Dovecot applica i filtri Sieve alla consegna; li modifico dalla webmail tramite ManageSieve, raggiungibile solo dal server stesso. Il pannello di amministrazione della webmail è protetto con autenticazione a due fattori (TOTP). `fail2ban` blocca gli indirizzi IP dopo ripetuti accessi falliti a SSH, Postfix, Dovecot e alla webmail; i blocchi per accessi falliti alla webmail chiudono solo le porte web, mai SSH. Il backup del VPS è fatto dal servizio di backup di Akamai Cloud.
 
@@ -69,14 +71,23 @@ Entrambi i server usano Debian, con Apache come reverse proxy e certificati TLS 
 | **Blog statico** Il mio blog | Build 11ty, deploy via webhook | Il pubblico | 2025 |
 | **Vaultwarden** Password manager | `docker compose` | Me e la mia famiglia | 2025 |
 | **SilverBullet** Note personali | `docker compose` | Me | 2026 |
+| **Calibre-web** Biblioteca di e-book | `docker compose` | Me | 2026 |
 | **SnappyMail** Webmail su webmail.dimonte.me | Pool PHP-FPM con il proprio utente, dal repository Debian di SnappyMail | Me | 2026 |
 
 </div>
+
+<h2 id="websites">Siti che ospito</h2>
+
+Oltre a questo sito e al mio blog, [najahiri.blog](https://najahiri.blog/), ospito questi siti. Gestisco i server su cui girano; la grafica e i contenuti sono opera dei loro proprietari.
+
+- [eagleshome.si](https://eagleshome.si/)
+- [elisafumarola.it](https://elisafumarola.it/)
+- [associazionemurialdo.it](https://associazionemurialdo.it/)
 
 <h2 id="roadmap">Roadmap</h2>
 
 - Backup off-site cifrati.
 - Monitoraggio e allarmi.
-- Configurazione come codice con Ansible, per poter ricostruire da zero ciascuno dei due server.
+- Configurazione come codice con Ansible anche per il VPS (posta e questo sito), come già per il server dei servizi.
 - Decidere se alcuni servizi debbano stare dietro una VPN WireGuard, senza rendere l'accesso più difficile a chi li usa.
 - Gestire il DNS in self-hosting, quando l'attuale configurazione si sarà dimostrata affidabile.

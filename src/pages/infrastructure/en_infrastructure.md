@@ -4,7 +4,7 @@ pageName: "Infrastructure"
 
 # Self-hosted infrastructure
 
-I run two Linux servers that host file sync, a password manager, my own mail, several websites and a virtual tabletop.
+I run two Linux servers that host file sync, a password manager, my own mail, several websites and other services.
 Many of these services are used daily, so I run them with the same care as production systems.
 
 This page describes how they are built.
@@ -13,7 +13,7 @@ This page describes how they are built.
 
 <div class="label_rows">
   <span class="entry_date">Servers</span>
-  <span>Two, both on Debian: a private machine with a fixed IP, and a virtual private server (VPS) at Akamai Cloud (formerly Linode).</span>
+  <span>Two, both on Debian: my own machine in Viterbo (Italy) with a fixed IP, and a virtual private server (VPS) at Akamai Cloud (formerly Linode).</span>
   <span class="entry_date">Used by</span>
   <span>Me, my family, my RPG players, the owners of the websites I host, and the public.</span>
   <span class="entry_date">Mail</span>
@@ -22,6 +22,8 @@ This page describes how they are built.
   <span>SSH with keys only. Password login is off, and both servers have a firewall.</span>
   <span class="entry_date">Backups</span>
   <span>Both servers are backed up. Off-site backups are on the roadmap.</span>
+  <span class="entry_date">Configuration</span>
+  <span>The services server is configured as code: an <a href="https://github.com/Najahiri/ansible-infrastructure">Ansible playbook, public on GitHub</a>, rebuilds it from a fresh Debian install. The VPS is still configured by hand.</span>
 </div>
 
 <h2 id="principles">Principles</h2>
@@ -51,7 +53,7 @@ Every name is looked up in DNS at Akamai Cloud, then clients connect straight to
 
 Both servers run Debian, with Apache as the reverse proxy and TLS certificates from Let's Encrypt, managed by `certbot`. Both have a firewall, managed with `ufw`.
 
-**Services server.** A private machine with a fixed IP. Each service runs in the way that suits it: Nextcloud and the WordPress sites as native installs behind Apache, Vaultwarden and SilverBullet with `docker compose`, Foundry VTT as a `systemd` service under its own user, and the blog as static files. Backups go regularly to a second drive in the machine, and over the network to another machine. Neither copy is off-site yet, so off-site backups are on the roadmap.
+**Services server.** My own machine, in Viterbo (Italy), with a fixed IP; I administer it remotely. Each service runs in the way that suits it: Nextcloud and the WordPress sites as native installs behind Apache, Vaultwarden, SilverBullet and Calibre-web with `docker compose`, Foundry VTT as a `systemd` service under its own user, and the blog as static files. Backups go regularly to a second drive in the machine, and over the network to another machine. The server is set up with Ansible: the playbook is public on GitHub as [ansible-infrastructure](https://github.com/Najahiri/ansible-infrastructure); production settings are not in it.
 
 **VPS.** A virtual private server at Akamai Cloud. It hosts this website and my mail. Mail runs on Postfix and Dovecot from the Debian packages and is sent directly, with no external relay. SPF, DKIM and DMARC are configured. The DMARC policy is `p=reject`, and I read the aggregate reports. The webmail is SnappyMail, a lightweight open-source client, installed from its Debian repository and updated with `apt`. It runs in its own PHP-FPM pool under a dedicated unprivileged user, and it is the only site on the VPS with PHP enabled. Dovecot applies Sieve filters at delivery; I edit them from the webmail over ManageSieve, which only the server itself can reach. The webmail's admin panel requires two-factor authentication (TOTP). `fail2ban` bans IP addresses after repeated failed logins to SSH, Postfix, Dovecot and the webmail; bans for failed webmail logins block only the web ports, never SSH. The VPS is backed up through Akamai Cloud's backup service.
 
@@ -69,14 +71,23 @@ Both servers run Debian, with Apache as the reverse proxy and TLS certificates f
 | **Static blog** My blog | 11ty build, deployed by webhook | The public | 2025 |
 | **Vaultwarden** Password manager | `docker compose` | Me and my family | 2025 |
 | **SilverBullet** Personal notes | `docker compose` | Me | 2026 |
+| **Calibre-web** E-book library | `docker compose` | Me | 2026 |
 | **SnappyMail** Webmail at webmail.dimonte.me | PHP-FPM pool under its own user, from SnappyMail's Debian repository | Me | 2026 |
 
 </div>
+
+<h2 id="websites">Websites I host</h2>
+
+Besides this website and my blog, [najahiri.blog](https://najahiri.blog/), I host these sites. I run the servers behind them; their design and content are their owners' work.
+
+- [eagleshome.si](https://eagleshome.si/)
+- [elisafumarola.it](https://elisafumarola.it/)
+- [associazionemurialdo.it](https://associazionemurialdo.it/)
 
 <h2 id="roadmap">Roadmap</h2>
 
 - Off-site, encrypted backups.
 - Monitoring and alerting.
-- Configuration as code with Ansible, so that I can rebuild either server from scratch.
+- Configuration as code with Ansible for the VPS (mail and this website), as I already have for the services server.
 - Deciding whether some services should sit behind a WireGuard VPN, without making access harder for the people who use them.
 - Self-hosting DNS, once the current setup has proved reliable.

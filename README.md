@@ -11,3 +11,7 @@ Animal Facts shares random, sourced animal facts, sometimes with images or video
 Install dependencies with `npm ci`, then run `npm start` for a local development server. Run `npm run build` to generate the static site in `_site/`.
 
 Content and assets live in `src/`; Eleventy configuration and helpers live in `eleventy.config.js` and `_config/`.
+
+## To do
+
+- Move Skills out of the Career page into its own page, with its own entry in the menu, in all three languages. Today it is the last section of the Career page (`src/_includes/career.njk`, data in `src/_data/skills.yaml`).

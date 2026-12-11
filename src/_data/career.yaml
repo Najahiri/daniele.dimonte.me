@@ -40,6 +40,35 @@
           <p>Questo ruolo mi offre l’opportunità di lavorare in un ambiente interdisciplinare all’intersezione tra scienza dei dati e biomedicina. In questo contesto, approfondisco le mie conoscenze nella <b>validazione di modelli complessi</b> in condizioni reali e acquisisco una preziosa esperienza nello sviluppo di soluzioni innovative per il settore med-tech.</p>
       tech: Python, pytest, NumPy, SciPy, pandas, Jupyter, C
 
+    - id: webhosting
+      start: 2025-06
+      end: 2026-02
+      title:
+        de: Web-Hosting-Infrastruktur
+        en: Web Hosting Infrastructure
+        it: Infrastruttura di web hosting
+      place:
+        de: Eigenständiges Projekt
+        en: Independent project
+        it: Progetto indipendente
+      description:
+        de: |-
+          <p>Konzeption und Aufbau der <b>Hosting-Umgebung für mehrere Websites</b> auf meinem eigenen Linux-Server, neben den Diensten, die ich bereits betrieb (diese Website, meine E-Mail und Nextcloud).</p>
+          <p>Einrichtung von <b>Apache</b> als Reverse Proxy mit einem virtuellen Host pro Website und <b>TLS-Zertifikaten von Let’s Encrypt</b>. Installation und Betreuung von <b>WordPress-Websites</b> für andere Personen und Organisationen sowie Veröffentlichung meines Blogs als <b>statische 11ty-Website</b>, die bei jedem Push <b>per Webhook</b> bereitgestellt wird.</p>
+          <p>Ergänzung um <b>Vaultwarden</b>, einen selbst gehosteten Passwortmanager für mich und meine Familie, betrieben mit <b>Docker Compose</b>.</p>
+          <p>Weitere Details auf der Seite <a href="/de/infrastructure.html">Infrastruktur</a>.</p>
+        en: |-
+          <p>Designed and built the <b>hosting setup for several websites</b> on my own Linux server, alongside the services I already ran (this website, my mail and Nextcloud).</p>
+          <p>Set up <b>Apache</b> as a reverse proxy with one virtual host per site and <b>TLS certificates from Let’s Encrypt</b>. Installed and maintained <b>WordPress sites</b> for other people and organisations, and published my blog as a <b>static 11ty site, deployed by webhook</b> on every push.</p>
+          <p>Added <b>Vaultwarden</b>, a self-hosted password manager for me and my family, running with <b>Docker Compose</b>.</p>
+          <p>More details are on the <a href="/en/infrastructure.html">Infrastructure</a> page.</p>
+        it: |-
+          <p>Ho progettato e realizzato l’<b>infrastruttura di hosting per diversi siti web</b> sul mio server Linux, accanto ai servizi che già gestivo (questo sito, la mia posta e Nextcloud).</p>
+          <p>Ho configurato <b>Apache</b> come reverse proxy, con un virtual host per ogni sito e <b>certificati TLS di Let’s Encrypt</b>. Ho installato e curato <b>siti WordPress</b> per altre persone e organizzazioni, e ho pubblicato il mio blog come <b>sito statico 11ty, con deploy via webhook</b> a ogni push.</p>
+          <p>Ho aggiunto <b>Vaultwarden</b>, un password manager in self-hosting per me e la mia famiglia, con <b>Docker Compose</b>.</p>
+          <p>Maggiori dettagli nella pagina <a href="/it/infrastructure.html">Infrastruttura</a>.</p>
+      tech: Debian, Apache, Let’s Encrypt, WordPress, PHP, MariaDB, Docker Compose, 11ty, webhooks
+
     - id: softarchSR
       start: 2025-03
       end: 2025-06
