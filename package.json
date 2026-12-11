@@ -9,14 +9,14 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/Najahiri/website.git"
+    "url": "git+https://github.com/Najahiri/daniele.dimonte.me.git"
   },
   "author": "Daniele Dimonte",
   "license": "MIT",
   "bugs": {
-    "url": "https://github.com/Najahiri/website/issues"
+    "url": "https://github.com/Najahiri/daniele.dimonte.me/issues"
   },
-  "homepage": "https://github.com/Najahiri/website#readme",
+  "homepage": "https://github.com/Najahiri/daniele.dimonte.me#readme",
   "dependencies": {
     "@11ty/eleventy": "^3.1.2",
     "csv-parse": "^7.0.3",
