@@ -1,0 +1,6 @@
+node_modules/
+
+# Agents folders
+.agents
+.aws
+.codex

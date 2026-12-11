@@ -1,0 +1,6 @@
+{
+  "layout": "academia.njk",
+  "title": "academia",
+  "tags": "mainMenuItem",
+  "menuOrder": 3
+}

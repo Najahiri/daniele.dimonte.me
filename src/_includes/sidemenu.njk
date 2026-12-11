@@ -1,0 +1,23 @@
+<nav class="menu">
+  {% for group, label in [["mainMenuItem", "menuWork"], ["subMenuItem", "menuBeyond"]] %}
+    <p class="menu_label">{{ label | t(pageLanguage) }}</p>
+    <ul>
+      {% for item in collections[group] | sort(false, false, "data.menuOrder") %}
+        {% if item.data.pageLanguage == pageLanguage %}
+          <li>
+            <a {% if item.data.title == title %} class="selected" aria-current="page" {% endif %} href="{{ item.url }}">{{ item.data.pageName }}</a>
+            {% if item.data.title == title and sections | length %}
+              <ul class="menu_sections">
+                {% for section in sections %}
+                  <li><a href="#{{ section.id }}">{{ section.title | safe }}</a></li>
+                {% endfor %}
+              </ul>
+            {% endif %}
+          </li>
+        {% endif %}
+      {% endfor %}
+    </ul>
+  {% endfor %}
+
+  <a class="cv_link" href="{{ "cvPdf" | t(pageLanguage) }}" target="_blank">Curriculum <span>PDF ↗</span></a>
+</nav>

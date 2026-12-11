@@ -1,0 +1,21 @@
+---
+permalink: /sitemap.xml
+eleventyExcludeFromCollections: true
+---
+<?xml version="1.0" encoding="UTF-8"?>
+{# Every page in every language, each with links to the languages it exists in.
+   The pages are the ones with a language (src/pages/); the 404 pages and the redirect at / are left out.
+   Addresses are written as the menu links them (/en/index.html, not /en/), through inLanguage. -#}
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+{%- for item in collections.all | sort(false, false, "url") %}
+{%- if item.data.pageLanguage %}
+  <url>
+    <loc>{{ site.url }}{{ item.url | inLanguage(item.data.pageLanguage) }}</loc>
+    {%- for language in languages | availableFor(item.url, collections.all) %}
+    <xhtml:link rel="alternate" hreflang="{{ language.code }}" href="{{ site.url }}{{ item.url | inLanguage(language.code) }}"/>
+    {%- endfor %}
+    <xhtml:link rel="alternate" hreflang="x-default" href="{{ site.url }}{{ item.url | inLanguage("en") }}"/>
+  </url>
+{%- endif %}
+{%- endfor %}
+</urlset>

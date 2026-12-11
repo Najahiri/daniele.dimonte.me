@@ -1,0 +1,3 @@
+---
+pageName: 'Exercises: Kinetic Equations'
+---

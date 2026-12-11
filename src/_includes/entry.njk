@@ -1,0 +1,5 @@
+{#- Heading of an entry: date in the left column, then the title with the place on a line under it -#}
+{%- macro heading(date, title, place) -%}
+  <span class="entry_date">{{ date }}</span>
+  <span class="entry_heading"><b class="entry_title">{{ title }}</b>{% if place %}<span class="entry_place">{{ place }}</span>{% endif %}</span>
+{%- endmacro -%}

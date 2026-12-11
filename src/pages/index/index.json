@@ -1,0 +1,6 @@
+{
+  "layout": "base.njk",
+  "title": "index",
+  "tags": "mainMenuItem",
+  "menuOrder": 1
+}

@@ -1,0 +1,849 @@
+<!DOCTYPE html>
+<html lang="de">
+  <head>
+    <meta content="de" http-equiv="Content-Language"/>
+    <meta content="text/html; charset=utf-8" http-equiv="Content-Type"/>
+    <meta content="mathematics, physical mathematics, software developing" name="keywords"/>
+    <meta content="Daniele Dimonte · Mathematiker (PhD) · Softwareentwickler · Data Scientist" name="description"/>
+    <meta name="color-scheme" content="light">
+    <link rel="icon" href="/img/favicon.ico"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daniele Dimonte - Tierfakten</title><link rel="preload" href="/fonts/funnel-sans-latin.woff2" as="font" type="font/woff2" crossorigin><style>@font-face{font-family: "Funnel Sans";font-style: normal;font-weight: 300 800;font-display: swap;src: url(/fonts/funnel-sans-latin.woff2) format("woff2");unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}@font-face{font-family: "Funnel Sans";font-style: normal;font-weight: 300 800;font-display: swap;src: url(/fonts/funnel-sans-latin-ext.woff2) format("woff2");unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF;}@font-face{font-family: "Funnel Sans";font-style: italic;font-weight: 300 800;font-display: swap;src: url(/fonts/funnel-sans-italic-latin.woff2) format("woff2");unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}@font-face{font-family: "Funnel Sans";font-style: italic;font-weight: 300 800;font-display: swap;src: url(/fonts/funnel-sans-italic-latin-ext.woff2) format("woff2");unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF;}:root{color-scheme: light;--paper: #f4f2eb;--surface: #fffefa;--ink: #292d32;--muted: #636864;--line: #dcded4;--blue: #245cb5;--wash: #eaf0fa;--sans: "Funnel Sans","Segoe UI",Arial,sans-serif;--serif: Georgia,"Times New Roman",serif;--mono: "SFMono-Regular",Consolas,"Liberation Mono",monospace;--text-label: 0.75rem;--text-mono: 0.8125rem;--text-small: 0.875rem;--text-ui: 1rem;--text-body: 1.0625rem;--text-large: 1.1875rem;--text-h2: 1.375rem;--text-h1: 2rem;--sidebar: 300px;--sheet-width: 860px;--date-width: 9rem;--gutter: 1rem;--row-gap: 16px;}*{box-sizing: border-box;}html{scroll-behavior: smooth;}@media (prefers-reduced-motion: reduce){html{scroll-behavior: auto;}}body{margin: 0;background: var(--paper);color: var(--ink);font: var(--text-ui)/1.6 var(--sans);}.sidebar{position: fixed;inset: 0 auto 0 0;width: var(--sidebar);display: flex;flex-direction: column;padding: 48px 30px 26px;border-right: 1px solid var(--line);overflow-y: auto;}.main{margin-left: var(--sidebar);padding: 40px 48px 10px;}.sheet{max-width: var(--sheet-width);margin: 0 auto;padding: 40px 44px;background: var(--surface);border: 1px solid var(--line);border-radius: 5px;font-size: var(--text-body);overflow-wrap: break-word;}footer{max-width: var(--sheet-width);margin: 0 auto;display: flex;justify-content: space-between;gap: 20px;padding: 14px 0;font: var(--text-mono)/1.6 var(--mono);color: var(--muted);}p{margin: 0 0 1em;}a{color: var(--blue);text-decoration: none;}a:hover{text-decoration: underline;}.sheet p a,.sheet li a{text-decoration: underline;text-decoration-thickness: 1px;text-decoration-color: color-mix(in srgb,currentColor 40%,transparent);text-underline-offset: 3px;}.sheet p a:hover,.sheet li a:hover{text-decoration-color: currentColor;}a:focus-visible{outline: 2px solid var(--blue);outline-offset: 3px;border-radius: 3px;}h1{font: 400 var(--text-h1)/1.2 var(--serif);letter-spacing: -0.6px;margin: 0 0 24px;}h2{font-size: var(--text-h2);font-weight: 600;line-height: 1.3;letter-spacing: -0.2px;margin: 40px 0 14px;}b,strong{font-weight: 600;}code{padding: 1px 5px;border: 1px solid var(--line);border-radius: 3px;background: var(--paper);font-family: var(--mono);font-size: 0.85em;}.smaller{font-size: 80%;}.note{color: var(--muted);font-size: var(--text-small);}.accent{color: var(--blue);}.centered_image{display: flex;justify-content: center;margin: 0 0 1.2em;}.sheet img{max-width: 100%;height: auto;border-radius: 3px;}blockquote{margin: 24px 0;padding: 2px 0 2px 20px;border-left: 2px solid var(--blue);color: var(--muted);font: var(--text-large)/1.55 var(--serif);}blockquote p{margin: 0;}.animal_fact_text{font: var(--text-large)/1.55 var(--serif);}.animal_fact_media{margin: 24px 0;}.animal_fact_media video,.animal_fact_media iframe{display: block;width: 100%;aspect-ratio: 680 / 382;border-radius: 3px;background: var(--ink);}.animal_fact_media iframe{height: auto;min-height: 200px;border: 0;}.animal_fact_media img{display: block;max-width: 100%;max-height: min(70vh,480px);height: auto;border-radius: 3px;}.animal_fact_review + .animal_fact_review{margin-top: 24px;padding-top: 24px;border-top: 1px solid var(--line);}.animal_fact_media figcaption{margin-top: 8px;}.animal_facts_controls{container-type: inline-size;display: flex;flex-wrap: wrap;align-items: baseline;gap: 0 24px;margin-top: 8px;}.animal_facts_next{padding: 4px 0;border: 0;border-radius: 3px;background: transparent;color: var(--muted);font: var(--text-small)/1.6 var(--sans);cursor: pointer;}.animal_facts_next span{margin-left: 6px;font-size: 0.9em;}.animal_facts_next:hover,.animal_facts_why summary:hover{color: var(--blue);text-decoration: underline;text-underline-offset: 3px;}.animal_facts_next:focus-visible{outline: 2px solid var(--blue);outline-offset: 3px;}.animal_facts_why{flex: 0 0 min-content;color: var(--muted);font-size: var(--text-small);}.animal_facts_why summary{display: inline-block;padding: 4px 0;cursor: pointer;list-style: none;white-space: nowrap;}.animal_facts_why summary::-webkit-details-marker{display: none;}.animal_facts_why summary::after{content: "❯";display: inline-block;margin-left: 6px;font-size: 0.75em;color: var(--muted);transform: rotate(90deg);}.animal_facts_why[open] summary::after{transform: rotate(-90deg);}.animal_facts_why summary:focus-visible{outline: 2px solid var(--blue);outline-offset: 3px;}.animal_facts_why p{margin: 8px 0 0;width: 0;}.animal_facts_why p span{display: block;width: 100cqw;}.identity{display: flex;align-items: center;gap: 16px;color: var(--ink);}.identity:hover{text-decoration: none;}.portrait{width: 72px;height: 72px;border-radius: 50%;border: 1px solid var(--line);background: var(--surface);filter: grayscale(1);}.identity_name{font-size: 1.625rem;line-height: 1.1;letter-spacing: -0.8px;}.identity_name b{font-weight: 650;}.headline{margin: 24px 0 30px;font-size: var(--text-small);color: var(--muted);}.headline span{display: block;white-space: nowrap;}.sidebar_panel{display: flex;flex-direction: column;flex-grow: 1;}.menu_toggle{display: none;}.menu_label{margin: 0 0 8px 10px;font: var(--text-label)/1.5 var(--mono);text-transform: uppercase;letter-spacing: 1.5px;color: var(--muted);}.menu ul + .menu_label{margin-top: 28px;}.menu ul{list-style: none;margin: 0;padding: 0;}.menu li a{display: flex;align-items: center;gap: 12px;margin: 2px 0;padding: 6px 10px;border-radius: 4px;color: var(--ink);font-size: var(--text-ui);}.menu li a:hover{text-decoration: none;color: var(--blue);background: var(--wash);}.menu a.selected{color: var(--blue);background: var(--wash);font-weight: 600;}.menu li a::before{content: "";flex: 0 0 5px;height: 5px;border-radius: 50%;background: var(--ink);}.menu .menu_sections{margin: 2px 0 8px 12px;border-left: 1px solid var(--line);}.menu .menu_sections a{margin: 0;padding: 3px 10px 3px 15px;border-radius: 0;font-size: var(--text-small);color: var(--muted);}.menu .menu_sections a::before{content: none;}.menu .menu_sections a:hover{background: none;color: var(--blue);}.cv_link{display: flex;justify-content: space-between;align-items: baseline;margin: 28px 10px 0;font-size: var(--text-ui);color: var(--ink);}.cv_link span{font: var(--text-label) var(--mono);color: var(--muted);}.contacts{margin-top: auto;padding: 25px 10px 0;font-size: var(--text-small);}.contacts p{margin: 0;}.contacts a{color: var(--muted);}.language-switcher{display: flex;gap: 17px;margin-top: 16px;font: var(--text-mono)/2 var(--mono);letter-spacing: 1px;}.language-switcher a[aria-current="page"]{color: var(--blue);text-decoration: underline;text-underline-offset: 6px;}input{display: none;}label{cursor: pointer;}.accordion:hover,.accordion:hover::after{color: var(--blue);}.accordion::after{content: "❯";order: 2;margin: 0 4px 0 auto;font-size: 0.75em;color: var(--muted);display: inline-block;transform: rotate(90deg);}input[type="checkbox"]:checked ~ .accordion::after{transform: rotate(-90deg);}.accordion_content{display: none;}input[type="checkbox"]:checked ~ .accordion_content{display: block;}.section_title{margin-bottom: 0;padding-bottom: 12px;border-bottom: 1px solid var(--line);scroll-margin-top: 24px;}.entry_row{border-bottom: 1px solid var(--line);}.entry{display: grid;grid-template-columns: var(--date-width) 1fr auto;column-gap: var(--gutter);align-items: baseline;padding: var(--row-gap) 0;}.entry_date{font: var(--text-mono)/1.6 var(--mono);color: var(--muted);}.entry_place{display: block;margin-top: 2px;font-size: var(--text-small);line-height: 1.5;color: var(--muted);}.entry_place b{color: var(--ink);}.publication .entry_title{font: 400 var(--text-large)/1.35 var(--serif);}.entry_body{margin-left: calc(var(--date-width) + var(--gutter));padding-bottom: var(--row-gap);}div.entry + .entry_body{margin-top: calc(var(--row-gap) * -0.4);}.entry_body > :last-child{margin-bottom: 0;}.tech{padding-left: 12px;border-left: 2px solid var(--line);font: var(--text-mono)/1.7 var(--mono);color: var(--muted);}.sheet .links a{margin-right: 18px;font-size: var(--text-small);text-decoration: none;}.sheet .links a:hover{text-decoration: underline;}.text_list td{vertical-align: top;}.text_list td.first{padding-right: 10px;color: var(--muted);}.career_thesis{font-size: var(--text-ui);margin: 0 0 1em;}.label_rows{display: grid;grid-template-columns: var(--date-width) 1fr;column-gap: var(--gutter);row-gap: 10px;padding: var(--row-gap) 0;font-size: var(--text-ui);}.label_rows .entry_date{font: var(--text-small)/1.8 var(--sans);}.download_list{list-style: none;margin: 0;padding: 0;border-top: 1px solid var(--line);}.download_list li{display: flex;justify-content: space-between;gap: 20px;padding: 12px 0;border-bottom: 1px solid var(--line);font-size: var(--text-ui);}.sheet .download_list a{text-decoration: none;}.sheet .download_list a:hover{text-decoration: underline;}.download_list .solution{font-size: var(--text-small);}@media (max-width: 1100px){:root{--sidebar: 270px;}.sidebar{padding: 36px 20px 20px;}.headline{font-size: var(--text-mono);}.main{padding: 28px 24px 10px;}.sheet{padding: 32px 30px;}}@media (max-width: 912px){.sidebar{position: static;width: auto;padding: 20px 20px 0;border-right: 0;border-bottom: 1px solid var(--line);}.portrait{width: 52px;height: 52px;}.identity_name{font-size: 1.375rem;}.headline{margin: 12px 0 0;}.menu_toggle{display: flex;align-items: center;padding: 12px 0;border-top: 1px solid var(--line);margin-top: 12px;font-size: var(--text-ui);}.sidebar_panel{display: none;padding-bottom: 20px;}#menu_toggle:checked ~ .sidebar_panel{display: flex;}.main{margin-left: 0;padding: 16px 12px 4px;}.sheet{padding: 24px 20px;}h1{font-size: 1.75rem;}.entry{grid-template-columns: 1fr auto;}.entry_date{grid-column: 1 / -1;}.entry_body{margin-left: 0;}.label_rows{grid-template-columns: 1fr;row-gap: 0;}.label_rows .entry_date{margin-top: 8px;}footer{flex-direction: column;gap: 0;padding: 12px 8px;}}.infra-diagram{container-type: inline-size;margin: 24px 0 8px;}.infra-diagram svg{width: 100%;height: auto;}.infra-wide{display: none;}.infra-narrow{display: block;max-width: 440px;margin: 0 auto;}@container (min-width: 640px){.infra-wide{display: block;}.infra-narrow{display: none;}}.infra-frame{fill: var(--surface);stroke: var(--ink);}.infra-part{fill: var(--paper);stroke: var(--line);}.infra-aux{fill: var(--paper);stroke: var(--muted);}.infra-https{fill: var(--blue);stroke: var(--blue);}.infra-mail{fill: var(--ink);stroke: var(--ink);}.infra-ssh{fill: var(--muted);stroke: var(--muted);}.infra-blue{fill: var(--blue);}.infra-muted{fill: var(--muted);}.infra-table{overflow-x: auto;margin: 0 0 1em;}.infra-table:focus-visible{outline: 2px solid var(--blue);outline-offset: 3px;}.infra-table table{width: 100%;min-width: 600px;border-collapse: collapse;font-size: var(--text-ui);}.infra-table th,.infra-table td{padding: 10px 16px 10px 0;border-bottom: 1px solid var(--line);text-align: left;vertical-align: baseline;}.infra-table th{font: var(--text-label)/1.5 var(--mono);text-transform: uppercase;letter-spacing: 1.5px;color: var(--muted);}.infra-table td:first-child{font-size: var(--text-small);color: var(--muted);}.infra-table td:first-child strong{display: block;font-size: var(--text-ui);color: var(--ink);white-space: nowrap;}.infra-table td:last-child{font: var(--text-mono)/1.6 var(--mono);color: var(--muted);}.infra-table th:last-child,.infra-table td:last-child{padding-right: 0;}@media (max-width: 600px){.infra-table table{min-width: 680px;}}</style>
+  </head>
+  <body>
+    <aside class="sidebar">
+      <a class="identity" href="/de/index.html">
+        <img class="portrait" alt="Daniele Dimonte" src="/img/daniele.webp"/>
+        <span class="identity_name">Daniele<br/><b>Dimonte</b></span>
+      </a>
+      <p class="headline"><span>Mathematiker (PhD)</span><span>Softwareentwickler · Data Scientist</span></p><input id="menu_toggle" type="checkbox"/>
+      <label for="menu_toggle" class="menu_toggle accordion">Menü</label>
+
+      <div class="sidebar_panel">
+        <nav class="menu">
+  
+    <p class="menu_label">Arbeit &amp; Forschung</p>
+    <ul>
+      
+        
+          <li>
+            <a  href="/de/">Über mich</a>
+            
+          </li>
+        
+      
+        
+      
+        
+      
+        
+          <li>
+            <a  href="/de/career.html">Karriere</a>
+            
+          </li>
+        
+      
+        
+      
+        
+      
+        
+          <li>
+            <a  href="/de/academia.html">Akademische Arbeit</a>
+            
+          </li>
+        
+      
+        
+      
+        
+      
+        
+      
+        
+          <li>
+            <a  href="/de/infrastructure.html">Infrastruktur</a>
+            
+          </li>
+        
+      
+        
+      
+    </ul>
+  
+    <p class="menu_label">Abseits der Arbeit</p>
+    <ul>
+      
+        
+          <li>
+            <a  href="/de/rpg.html">Rollenspiele</a>
+            
+          </li>
+        
+      
+        
+      
+        
+      
+        
+          <li>
+            <a  href="/de/lindyHop.html">Lindy Hop</a>
+            
+          </li>
+        
+      
+        
+      
+        
+      
+        
+          <li>
+            <a  href="/de/aVolteRitornano.html">A Volte Ritornano</a>
+            
+          </li>
+        
+      
+        
+      
+        
+      
+        
+          <li>
+            <a  class="selected" aria-current="page"  href="/de/animal-facts.html">Tierfakten</a>
+            
+          </li>
+        
+      
+        
+      
+        
+      
+    </ul>
+  
+
+  <a class="cv_link" href="/documents/Dimonte - Lebenslauf.pdf" target="_blank">Curriculum <span>PDF ↗</span></a>
+</nav>
+
+
+        <div class="contacts">
+          <p>
+            <a href="mailto:daniele@dimonte.me">daniele@dimonte.me ↗</a><br/>
+            <a href="http://www.linkedin.com/in/daniele-dimonte/" target="_blank">LinkedIn ↗</a>
+          </p>
+          <p class="language-switcher">
+  
+    <a href="/de/animal-facts.html"  aria-current="page" >DE</a>
+  
+    <a href="/en/animal-facts.html" >EN</a>
+  
+    <a href="/it/animal-facts.html" >IT</a>
+  
+</p>
+
+        </div>
+      </div>
+    </aside>
+
+    <main class="main">
+      <article class="sheet">
+        
+<h1>Tierfakten</h1>
+
+
+
+<div id="animal-fact" aria-live="polite" aria-atomic="true">
+  
+  <div class="animal_fact_text"><p>Manche <strong>Zwerg-Riednattern</strong> können mit Radschlägen vor Gefahren fliehen.</p>
+</div>
+  <p class="animal_fact_source note">Quelle: <a href="https://www.sciencenews.org/article/tiny-snakes-cartwheel-escape-video">Science News ↗</a></p>
+  
+    <figure class="animal_fact_media">
+      
+      <video controls playsinline preload="none" aria-label="Manche Zwerg-Riednattern können mit Radschlägen vor Gefahren fliehen.">
+        <source src="https://www.sciencenews.org/wp-content/uploads/sites/2/2026/10/101526_MT_cartwheelingsnake_inline.mp4">
+        <a href="https://www.sciencenews.org/wp-content/uploads/sites/2/2026/10/101526_MT_cartwheelingsnake_inline.mp4">Video ansehen ↗</a>
+      </video>
+      
+      <figcaption class="note">Y. Kojima et al. / Current Biology (2026)</figcaption>
+    </figure>
+  
+
+</div>
+<div class="animal_facts_controls">
+<details class="animal_facts_why">
+  
+  <summary>Wie alles begann</summary>
+  <p><span>Während meiner Zeit bei <a href="/de/career.html#career-mylifediabetescare">mylife Diabetescare</a> habe ich angefangen, unser tägliches Stand-up mit einem Tierfakt zu eröffnen, um das Eis zu brechen. Das schien allen den Tag ein wenig zu verschönern, also habe ich beschlossen, die Fakten auch hier zu teilen. Ich hoffe, sie verschönern auch deinen Tag.</span></p>
+  
+</details>
+<button class="animal_facts_next" type="button" id="another-animal-fact" hidden>
+  Noch ein Tierfakt <span aria-hidden="true">↻</span>
+</button>
+</div>
+
+
+  <template class="animal_fact_template">
+  <div class="animal_fact_text"><p>Manche <strong>Zwerg-Riednattern</strong> können mit Radschlägen vor Gefahren fliehen.</p>
+</div>
+  <p class="animal_fact_source note">Quelle: <a href="https://www.sciencenews.org/article/tiny-snakes-cartwheel-escape-video">Science News ↗</a></p>
+  
+    <figure class="animal_fact_media">
+      
+      <video controls playsinline preload="none" aria-label="Manche Zwerg-Riednattern können mit Radschlägen vor Gefahren fliehen.">
+        <source src="https://www.sciencenews.org/wp-content/uploads/sites/2/2026/10/101526_MT_cartwheelingsnake_inline.mp4">
+        <a href="https://www.sciencenews.org/wp-content/uploads/sites/2/2026/10/101526_MT_cartwheelingsnake_inline.mp4">Video ansehen ↗</a>
+      </video>
+      
+      <figcaption class="note">Y. Kojima et al. / Current Biology (2026)</figcaption>
+    </figure>
+  
+</template>
+
+  <template class="animal_fact_template">
+  <div class="animal_fact_text"><p>In seltenen Fällen versuchen stark gestresste oder desorientierte <strong>Schlangen</strong>, ihren eigenen Schwanz zu verschlucken. Dieses ungewöhnliche Verhalten wird meist in Gefangenschaft beobachtet.</p>
+</div>
+  <p class="animal_fact_source note">Quelle: <a href="https://snake-identifier.app/blog/do-snakes-eat-their-own-tails">SerpentID ↗</a></p>
+  
+    <figure class="animal_fact_media">
+      
+      <iframe
+        src="https://www.youtube.com/embed/puKevC5boFg?playsinline=1&amp;hl=de"
+        title="In seltenen Fällen versuchen stark gestresste oder desorientierte Schlangen, ihren eigenen Schwanz zu verschlucken. Dieses ungewöhnliche Verhalten wird meist in Gefangenschaft beobachtet."
+        loading="lazy"
+        referrerpolicy="strict-origin-when-cross-origin"
+        allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+        allowfullscreen></iframe>
+      <p class="note"><a href="https://www.youtube.com/watch?v=puKevC5boFg">Video ansehen ↗</a></p>
+      
+      
+    </figure>
+  
+</template>
+
+  <template class="animal_fact_template">
+  <div class="animal_fact_text"><p><strong>Albatrosse</strong> können ihre ausgebreiteten Flügel mithilfe einer Sehne in der Schulter arretieren und so mit wenig Muskelkraft gleiten. Ob sie auch im Flug schlafen, ist bisher nicht nachgewiesen.</p>
+</div>
+  <p class="animal_fact_source note">Quelle: <a href="https://en.wikipedia.org/wiki/Albatross">Wikipedia: Albatross ↗</a></p>
+  
+    <figure class="animal_fact_media">
+      
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c4/Diomedea_exulans_in_flight_-_SE_Tasmania.jpg/1280px-Diomedea_exulans_in_flight_-_SE_Tasmania.jpg" alt="Albatrosse können ihre ausgebreiteten Flügel mithilfe einer Sehne in der Schulter arretieren und so mit wenig Muskelkraft gleiten. Ob sie auch im Flug schlafen, ist bisher nicht nachgewiesen." loading="lazy" decoding="async" referrerpolicy="no-referrer">
+      
+      <figcaption class="note">JJ Harrison / Wikimedia Commons (CC BY-SA 3.0)</figcaption>
+    </figure>
+  
+</template>
+
+  <template class="animal_fact_template">
+  <div class="animal_fact_text"><p><strong>Clownfische</strong> sind sequenzielle Hermaphroditen. An der Spitze ihrer Gruppe stehen ein fortpflanzungsfähiges Weibchen und ein Männchen. Verschwindet das Weibchen, wird das Männchen zum Weibchen, und der grösste bisher nicht an der Fortpflanzung beteiligte Fisch übernimmt die Rolle des Männchens.</p>
+</div>
+  <p class="animal_fact_source note">Quelle: <a href="https://en.wikipedia.org/wiki/Clownfish#Social_structure">Wikipedia: Clownfish ↗</a></p>
+  
+    <figure class="animal_fact_media">
+      
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Amphiprion_ocellaris_%28Clown_anemonefish%29_by_Nick_Hobgood.jpg/1280px-Amphiprion_ocellaris_%28Clown_anemonefish%29_by_Nick_Hobgood.jpg" alt="Clownfische sind sequenzielle Hermaphroditen. An der Spitze ihrer Gruppe stehen ein fortpflanzungsfähiges Weibchen und ein Männchen. Verschwindet das Weibchen, wird das Männchen zum Weibchen, und der grösste bisher nicht an der Fortpflanzung beteiligte Fisch übernimmt die Rolle des Männchens." loading="lazy" decoding="async" referrerpolicy="no-referrer">
+      
+      <figcaption class="note">Nick Hobgood / Wikimedia Commons (CC BY-SA 3.0)</figcaption>
+    </figure>
+  
+</template>
+
+  <template class="animal_fact_template">
+  <div class="animal_fact_text"><p>Der Zungenbeinapparat eines <strong>Spechts</strong> verläuft um seinen Schädel. Die Vorstellung, sein Kopf dämpfe die Schläge beim Hacken ab, ist jedoch irreführend: Eine Studie von 2022 zeigte, dass er wie ein starrer Hammer und nicht wie ein Stossdämpfer wirkt.</p>
+</div>
+  <p class="animal_fact_source note">Quelle: <a href="https://www.science.org/content/article/contrary-popular-belief-woodpeckers-don-t-protect-their-brains-when-headbanging-trees">Science ↗</a>, <a href="https://doi.org/10.1016/j.cub.2022.05.052">Current Biology: Woodpeckers minimize cranial absorption of shocks ↗</a></p>
+  
+    <figure class="animal_fact_media">
+      
+      <img src="https://avianreport.com/wp-content/uploads/2025/01/woodpecker-tongue.jpg" alt="Der Zungenbeinapparat eines Spechts verläuft um seinen Schädel. Die Vorstellung, sein Kopf dämpfe die Schläge beim Hacken ab, ist jedoch irreführend: Eine Studie von 2022 zeigte, dass er wie ein starrer Hammer und nicht wie ein Stossdämpfer wirkt." loading="lazy" decoding="async" referrerpolicy="no-referrer">
+      
+      <figcaption class="note">Avian Report</figcaption>
+    </figure>
+  
+</template>
+
+  <template class="animal_fact_template">
+  <div class="animal_fact_text"><p>Bei einem Angriff lösen <strong>Bombardierkäfer</strong> in ihrem Hinterleib eine chemische Reaktion aus und spritzen ihren Angreifern eine heisse, reizende Flüssigkeit entgegen. Diese kann Siedetemperatur erreichen.</p>
+</div>
+  <p class="animal_fact_source note">Quelle: <a href="https://news.mit.edu/2015/how-bombardier-beetles-produce-defensive-spray-0430">MIT News ↗</a></p>
+  
+    <figure class="animal_fact_media">
+      
+      <img src="https://news.mit.edu/sites/default/files/images/201504/MIT-Exploding-Beetles-A1.jpg" alt="Bei einem Angriff lösen Bombardierkäfer in ihrem Hinterleib eine chemische Reaktion aus und spritzen ihren Angreifern eine heisse, reizende Flüssigkeit entgegen. Diese kann Siedetemperatur erreichen." loading="lazy" decoding="async" referrerpolicy="no-referrer">
+      
+      <figcaption class="note">Charles Hedgcock / MIT News</figcaption>
+    </figure>
+  
+</template>
+
+  <template class="animal_fact_template">
+  <div class="animal_fact_text"><p>Die <strong>Wasserspinne</strong> verbringt fast ihr ganzes Leben unter Wasser. In einer Glocke aus Spinnseide sammelt sie Luft. Die Glocke wirkt wie eine Kieme und nimmt gelösten Sauerstoff aus dem Wasser auf, sodass die Spinne nicht häufig auftauchen muss.</p>
+</div>
+  <p class="animal_fact_source note">Quelle: <a href="https://www.howitworksdaily.com/elementor-35125/">How It Works ↗</a></p>
+  
+    <figure class="animal_fact_media">
+      
+      <img src="https://www.howitworksdaily.com/wp-content/uploads/2019/09/HIW105.enviro_bellspider.gettyimages76221445-1024x680.jpg" alt="Die Wasserspinne verbringt fast ihr ganzes Leben unter Wasser. In einer Glocke aus Spinnseide sammelt sie Luft. Die Glocke wirkt wie eine Kieme und nimmt gelösten Sauerstoff aus dem Wasser auf, sodass die Spinne nicht häufig auftauchen muss." loading="lazy" decoding="async" referrerpolicy="no-referrer">
+      
+      <figcaption class="note">Getty Images / How It Works</figcaption>
+    </figure>
+  
+</template>
+
+  <template class="animal_fact_template">
+  <div class="animal_fact_text"><p>Die Männchen einiger <strong>Kugelfischarten</strong> gestalten kunstvolle Kreismuster im Sand, um Weibchen anzulocken. Die Muster dienen auch als Nester: Dort legen die Weibchen ihre Eier ab, die von den Männchen befruchtet und bewacht werden.</p>
+</div>
+  <p class="animal_fact_source note">Quelle: <a href="https://www.sciencefocus.com/nature/underwater-circles-pufferfish">BBC Science Focus ↗</a></p>
+  
+    <figure class="animal_fact_media">
+      
+      <img src="https://c02.purpledshub.com/uploads/sites/41/2023/10/Fish-crop-circle-nest.jpg?w=1200" alt="Die Männchen einiger Kugelfischarten gestalten kunstvolle Kreismuster im Sand, um Weibchen anzulocken. Die Muster dienen auch als Nester: Dort legen die Weibchen ihre Eier ab, die von den Männchen befruchtet und bewacht werden." loading="lazy" decoding="async" referrerpolicy="no-referrer">
+      
+      <figcaption class="note">Science Photo Library</figcaption>
+    </figure>
+  
+</template>
+
+  <template class="animal_fact_template">
+  <div class="animal_fact_text"><p><strong>Eichhörnchen</strong> tun manchmal so, als würden sie Nüsse vergraben, behalten das Futter aber im Maul. Solche Scheinverstecke können ihre tatsächlichen Vorräte vor Dieben schützen.</p>
+</div>
+  <p class="animal_fact_source note">Quelle: <a href="https://a-z-animals.com/articles/the-master-of-deception-why-squirrels-engage-in-deceptive-caching/">A-Z Animals ↗</a></p>
+  
+    <figure class="animal_fact_media">
+      
+      <img src="https://a-z-animals.com/media/2026/01/pixeleyser-1769034131873.jpg" alt="Eichhörnchen tun manchmal so, als würden sie Nüsse vergraben, behalten das Futter aber im Maul. Solche Scheinverstecke können ihre tatsächlichen Vorräte vor Dieben schützen." loading="lazy" decoding="async" referrerpolicy="no-referrer">
+      
+      <figcaption class="note">A-Z Animals</figcaption>
+    </figure>
+  
+</template>
+
+  <template class="animal_fact_template">
+  <div class="animal_fact_text"><p><strong>Hühner</strong> nutzen ihre Augen unterschiedlich: Das rechte Auge hilft besonders bei der Futtersuche, das linke beim Erkennen von Fressfeinden. Ausserdem können sie ultraviolettes Licht sehen, das für Menschen unsichtbar ist.</p>
+</div>
+  <p class="animal_fact_source note">Quelle: <a href="https://www.val-co.com/10-interesting-facts-chicken-vision/">VAL-CO ↗</a>, <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC2666078/">Philosophical Transactions B: Lateralization of social cognition in the domestic chicken ↗</a></p>
+  
+    <figure class="animal_fact_media">
+      
+      <img src="https://www.val-co.com/wp-content/uploads/2025/07/pexels-photo-92000-e1526648427587.jpeg" alt="Hühner nutzen ihre Augen unterschiedlich: Das rechte Auge hilft besonders bei der Futtersuche, das linke beim Erkennen von Fressfeinden. Ausserdem können sie ultraviolettes Licht sehen, das für Menschen unsichtbar ist." loading="lazy" decoding="async" referrerpolicy="no-referrer">
+      
+      <figcaption class="note">Pexels / VAL-CO</figcaption>
+    </figure>
+  
+</template>
+
+  <template class="animal_fact_template">
+  <div class="animal_fact_text"><p><strong>Krokodile</strong> können nicht wie Menschen schwitzen und sich durch ein offen gehaltenes Maul abkühlen. Dieses Verhalten heisst Gaping.</p>
+</div>
+  <p class="animal_fact_source note">Quelle: <a href="https://www.nationalzoo.si.edu/animals/news/croc-and-gator-blog-jun-18-2015">Smithsonian’s National Zoo ↗</a>, <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10244963/">Biology Letters: Discovery of facultative parthenogenesis in a new world crocodile ↗</a></p>
+  
+    <figure class="animal_fact_media">
+      
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c4/Crocodile_Gaping.jpg/1280px-Crocodile_Gaping.jpg" alt="Krokodile können nicht wie Menschen schwitzen und sich durch ein offen gehaltenes Maul abkühlen. Dieses Verhalten heisst Gaping." loading="lazy" decoding="async" referrerpolicy="no-referrer">
+      
+      <figcaption class="note">Goutham89 / Wikimedia Commons (CC BY-SA 4.0)</figcaption>
+    </figure>
+  
+</template>
+
+  <template class="animal_fact_template">
+  <div class="animal_fact_text"><p>Die <strong>Brückenechse</strong>, ein in Neuseeland heimisches Reptil, besitzt ein kleines drittes Auge auf dem Kopf. Dieses Scheitelauge ist bei Jungtieren sichtbar, wird bei Erwachsenen aber von Schuppen bedeckt. Ausserdem gehört sie, trotz ihres Aussehens, nicht zu den echten Eidechsen.</p>
+</div>
+  <p class="animal_fact_source note">Quelle: <a href="https://eartharchives.org/articles/tuatara-the-three-eyed-baby-dragon-of-new-zealand/">Earth Archives ↗</a></p>
+  
+    <figure class="animal_fact_media">
+      
+      <img src="https://images.strata-cms.com/LYpPjt_0kA8jR9A-pPF4rJ80zp-7hmR_J7qBesl9GeM/f:webp/q:85/czM6Ly9rZXBsci1pbWFnZXMvc2NpZmluZHIvYXJ0aWNsZXMvaW1hZ2VzLzAwMC8wMDIvNzQwL2xhcmdlL1R1YXRhcmFfODAweDQwMC5qcGc" alt="Die Brückenechse, ein in Neuseeland heimisches Reptil, besitzt ein kleines drittes Auge auf dem Kopf. Dieses Scheitelauge ist bei Jungtieren sichtbar, wird bei Erwachsenen aber von Schuppen bedeckt. Ausserdem gehört sie, trotz ihres Aussehens, nicht zu den echten Eidechsen." loading="lazy" decoding="async" referrerpolicy="no-referrer">
+      
+      <figcaption class="note">Franz Anthony / Earth Archives</figcaption>
+    </figure>
+  
+</template>
+
+  <template class="animal_fact_template">
+  <div class="animal_fact_text"><p>Die <strong>Zwergbartagame</strong> (<strong>Pogona henrylawsoni</strong>), auf Englisch <strong>Rankin’s dragon</strong>, wurde 1985 von Wells und Wellington erstmals wissenschaftlich beschrieben. Ihre umstrittenen Veröffentlichungen von 1983 und 1985 schlugen Hunderte Änderungen an den Namen von Reptilien und Amphibien vor und lösten die Wells-und-Wellington-Affäre aus.</p>
+</div>
+  <p class="animal_fact_source note">Quelle: <a href="https://en.wikipedia.org/wiki/Rankin%27s_dragon">Wikipedia: Rankin&#39;s dragon ↗</a>, <a href="https://en.wikipedia.org/wiki/Wells_and_Wellington_affair">Wikipedia: Wells and Wellington affair ↗</a></p>
+  
+    <figure class="animal_fact_media">
+      
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/Pogona_henrylawsoni_175780503.jpg/1280px-Pogona_henrylawsoni_175780503.jpg" alt="Die Zwergbartagame (Pogona henrylawsoni), auf Englisch Rankin’s dragon, wurde 1985 von Wells und Wellington erstmals wissenschaftlich beschrieben. Ihre umstrittenen Veröffentlichungen von 1983 und 1985 schlugen Hunderte Änderungen an den Namen von Reptilien und Amphibien vor und lösten die Wells-und-Wellington-Affäre aus." loading="lazy" decoding="async" referrerpolicy="no-referrer">
+      
+      <figcaption class="note">Nathan Ruser / Wikimedia Commons (CC BY 4.0)</figcaption>
+    </figure>
+  
+</template>
+
+  <template class="animal_fact_template">
+  <div class="animal_fact_text"><p>Manche <strong>Frösche</strong> nutzen ihre Augen als Schluckhilfe: Wenn sie die Augäpfel in den Kopf einziehen, helfen diese, das Futter in Richtung Speiseröhre zu schieben.</p>
+</div>
+  <p class="animal_fact_source note">Quelle: <a href="https://mramphibian.com/frog-eyes-swallow-food/#footnote_2_2383">Mr. Amphibian ↗</a></p>
+  
+    <figure class="animal_fact_media">
+      
+      <img src="https://mramphibian.com/wp-content/uploads/2022/01/frog-swallowing-a-cricket.jpg" alt="Manche Frösche nutzen ihre Augen als Schluckhilfe: Wenn sie die Augäpfel in den Kopf einziehen, helfen diese, das Futter in Richtung Speiseröhre zu schieben." loading="lazy" decoding="async" referrerpolicy="no-referrer">
+      
+      <figcaption class="note">Mr. Amphibian</figcaption>
+    </figure>
+  
+</template>
+
+  <template class="animal_fact_template">
+  <div class="animal_fact_text"><p><strong>Rotfüchse</strong> nutzen möglicherweise das Erdmagnetfeld, um ihre Beutesprünge auszurichten. Forschende stellten fest, dass Sprünge in Richtung des magnetischen Nordens erfolgreicher waren, besonders bei im Gras oder Schnee verborgener Beute.</p>
+</div>
+  <p class="animal_fact_source note">Quelle: <a href="https://www.nationalgeographic.com/science/article/foxes-use-the-earths-magnetic-field-as-a-targeting-system">National Geographic ↗</a></p>
+  
+    <figure class="animal_fact_media">
+      
+      <img src="https://i.natgeofe.com/n/b04b8387-2917-4fc4-a5e8-0ce5c74bab95/Fox_pounce_16x9.jpg?w=1200" alt="Rotfüchse nutzen möglicherweise das Erdmagnetfeld, um ihre Beutesprünge auszurichten. Forschende stellten fest, dass Sprünge in Richtung des magnetischen Nordens erfolgreicher waren, besonders bei im Gras oder Schnee verborgener Beute." loading="lazy" decoding="async" referrerpolicy="no-referrer">
+      
+      <figcaption class="note">Eric Magnuson / National Geographic</figcaption>
+    </figure>
+  
+</template>
+
+  <template class="animal_fact_template">
+  <div class="animal_fact_text"><p>Männliche <strong>Darwin-Nasenfrösche</strong> tragen ihre heranwachsenden Kaulquappen im Kehlsack, bis diese als vollständig entwickelte kleine Frösche aus dem Maul schlüpfen.</p>
+</div>
+  <p class="animal_fact_source note">Quelle: <a href="https://www.sierraclub.org/sierra/2026-2-summer/photo/darwins-frogs-what-mouth-brooding">Sierra ↗</a>, <a href="https://www.zsl.org/saving-southern-darwins-frog">Zoological Society of London ↗</a></p>
+  
+    <figure class="animal_fact_media">
+      
+      <iframe
+        src="https://www.youtube.com/embed/LrYE9E_3qas?playsinline=1&amp;hl=de"
+        title="Männliche Darwin-Nasenfrösche tragen ihre heranwachsenden Kaulquappen im Kehlsack, bis diese als vollständig entwickelte kleine Frösche aus dem Maul schlüpfen."
+        loading="lazy"
+        referrerpolicy="strict-origin-when-cross-origin"
+        allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+        allowfullscreen></iframe>
+      <p class="note"><a href="https://www.youtube.com/watch?v=LrYE9E_3qas">Video ansehen ↗</a></p>
+      
+      <figcaption class="note">National Geographic Wild UK / YouTube</figcaption>
+    </figure>
+  
+</template>
+
+  <template class="animal_fact_template">
+  <div class="animal_fact_text"><p><strong>Skorpione</strong> fluoreszieren unter ultraviolettem Licht: Stoffe in ihrem Aussenskelett absorbieren UV-Strahlung und geben sichtbares blaugrünes Licht ab.</p>
+</div>
+  <p class="animal_fact_source note">Quelle: <a href="https://www.scienceabc.com/nature/animals/why-do-scorpions-glow-in-the-dark">Science ABC ↗</a></p>
+  
+    <figure class="animal_fact_media">
+      
+      <img src="https://uploads.scienceabc.com/2023/03/Bright-blue-scorpion-Centruroides-gracilis-glowing-under-UV-light.webp" alt="Skorpione fluoreszieren unter ultraviolettem Licht: Stoffe in ihrem Aussenskelett absorbieren UV-Strahlung und geben sichtbares blaugrünes Licht ab." loading="lazy" decoding="async" referrerpolicy="no-referrer">
+      
+      <figcaption class="note">Aastels / Shutterstock</figcaption>
+    </figure>
+  
+</template>
+
+  <template class="animal_fact_template">
+  <div class="animal_fact_text"><p><strong>Seeotter</strong> schlafen auf dem Rücken im Wasser treibend, oft in Gruppen, die man Rafts nennt. Sie können sich an den Pfoten halten und halten Pfoten und Hinterflossen aus dem Wasser, um weniger Wärme zu verlieren. Ihr dichtes Fell isoliert den restlichen Körper.</p>
+</div>
+  <p class="animal_fact_source note">Quelle: <a href="https://www.discovermagazine.com/sea-otters-hold-hands-while-sleeping-and-they-even-cuddle-46115">Discover ↗</a>, <a href="https://whc.vetmed.ucdavis.edu/programs-projects/ca-conservation/sea-otter/facts">UC Davis: Sea Otter Facts ↗</a></p>
+  
+    <figure class="animal_fact_media">
+      
+      <img src="https://cdn.discovermagazine.com/assets/image/53361/sea-otters-holding-hands-x.jpg" alt="Seeotter schlafen auf dem Rücken im Wasser treibend, oft in Gruppen, die man Rafts nennt. Sie können sich an den Pfoten halten und halten Pfoten und Hinterflossen aus dem Wasser, um weniger Wärme zu verlieren. Ihr dichtes Fell isoliert den restlichen Körper." loading="lazy" decoding="async" referrerpolicy="no-referrer">
+      
+      <figcaption class="note">Erin Donalson / Shutterstock</figcaption>
+    </figure>
+  
+</template>
+
+  <template class="animal_fact_template">
+  <div class="animal_fact_text"><p>Der <strong>Epaulettenhai</strong> kann mithilfe seiner Flossen über den Meeresboden und sogar über freiliegende Riffabschnitte laufen. Er überlebt eine Zeit lang bei sehr wenig Sauerstoff und kann so zwischen Gezeitentümpeln wechseln.</p>
+</div>
+  <p class="animal_fact_source note">Quelle: <a href="https://www.oceanicsociety.org/resources/ocean-facts/the-shark-that-can-walk-on-land/">Oceanic Society ↗</a></p>
+  
+    <figure class="animal_fact_media">
+      
+      <img src="https://www.oceanicsociety.org/wp-content/uploads/2022/07/walking-shark-Epaulette_shark.jpg" alt="Der Epaulettenhai kann mithilfe seiner Flossen über den Meeresboden und sogar über freiliegende Riffabschnitte laufen. Er überlebt eine Zeit lang bei sehr wenig Sauerstoff und kann so zwischen Gezeitentümpeln wechseln." loading="lazy" decoding="async" referrerpolicy="no-referrer">
+      
+      <figcaption class="note">Jim Capaldi / Oceanic Society</figcaption>
+    </figure>
+  
+</template>
+
+  <template class="animal_fact_template">
+  <div class="animal_fact_text"><p>Erwachsene <strong>Katzen</strong> miauen nur Menschen an, aber nicht einander.</p>
+</div>
+  <p class="animal_fact_source note">Quelle: <a href="https://www.hartz.com/truth-or-myth-cats-only-meow-to-humans/#:~:text=Yes!%20Cats%20have%20reserved%20the%20meow%20just%20for%20us.%20Cats%20typically%20do%20not%20meow%20to%20other%20cats.%20But%20why%20do%20cats%20meow%20at%20humans%3F%20Normally%2C%20a%20kitten%20would%20meow%20at%20his%20mother%20when%20he%20needs%20something%20from%20her.">Hartz ↗</a></p>
+  
+    <figure class="animal_fact_media">
+      
+      <img src="https://www.hartz.com/wp-content/uploads/2023/05/do-cats-only-meow-to-humans-2000x786-1.jpg" alt="Erwachsene Katzen miauen nur Menschen an, aber nicht einander." loading="lazy" decoding="async" referrerpolicy="no-referrer">
+      
+      <figcaption class="note">Hartz</figcaption>
+    </figure>
+  
+</template>
+
+  <template class="animal_fact_template">
+  <div class="animal_fact_text"><p>Manche <strong>Krötenechsen</strong> können Blut aus ihren Augen spritzen, um Fressfeinde wie Kojoten abzuschrecken.</p>
+</div>
+  <p class="animal_fact_source note">Quelle: <a href="https://asknature.org/strategy/eyes-squirt-blood/">AskNature ↗</a></p>
+  
+    <figure class="animal_fact_media">
+      
+      <img src="https://ask-nature.sfo3.digitaloceanspaces.com/wp-content/uploads/2016/09/31145937/2662606523_1ec37e052d_b.jpg" alt="Manche Krötenechsen können Blut aus ihren Augen spritzen, um Fressfeinde wie Kojoten abzuschrecken." loading="lazy" decoding="async" referrerpolicy="no-referrer">
+      
+      <figcaption class="note">brdavids / Flickr</figcaption>
+    </figure>
+  
+</template>
+
+  <template class="animal_fact_template">
+  <div class="animal_fact_text"><p><strong>Elefanten</strong> können Vibrationen mit ihren Füssen wahrnehmen und so Geräusche aus mehr als 30 km Entfernung gewissermassen „hören“.</p>
+</div>
+  <p class="animal_fact_source note">Quelle: <a href="https://www.businessinsider.com/how-elephants-can-hear-with-their-feet-2023-12#:~:text=Turns%20out%2C%20elephants%20use%20their%20feet%20to%20sense%20some%20of%20these%20low%2Dfrequency%20vibrations%20from%20as%20far%20as%2020%20miles%20away.">Business Insider ↗</a></p>
+  
+    <figure class="animal_fact_media">
+      
+      <img src="https://i.insider.com/657ca5a47a3c8094d5dda612?width=1200&amp;format=jpeg" alt="Elefanten können Vibrationen mit ihren Füssen wahrnehmen und so Geräusche aus mehr als 30 km Entfernung gewissermassen „hören“." loading="lazy" decoding="async" referrerpolicy="no-referrer">
+      
+      <figcaption class="note">Ulet Ifansasti / Getty Images</figcaption>
+    </figure>
+  
+</template>
+
+  <template class="animal_fact_template">
+  <div class="animal_fact_text"><p><strong>Ameisen</strong>-Superkolonien führen Krieg gegeneinander. Eine einzige Superkolonie kann Millionen, manchmal sogar Milliarden Ameisen umfassen.</p>
+</div>
+  <p class="animal_fact_source note">Quelle: <a href="https://www.scientificamerican.com/article/ants-and-the-art-of-war/">Scientific American ↗</a></p>
+  
+    <figure class="animal_fact_media">
+      
+      <iframe
+        src="https://www.youtube.com/embed/cqECNYmM23A?playsinline=1&amp;hl=de"
+        title="Ameisen-Superkolonien führen Krieg gegeneinander. Eine einzige Superkolonie kann Millionen, manchmal sogar Milliarden Ameisen umfassen."
+        loading="lazy"
+        referrerpolicy="strict-origin-when-cross-origin"
+        allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+        allowfullscreen></iframe>
+      <p class="note"><a href="https://www.youtube.com/watch?v=cqECNYmM23A">Video ansehen ↗</a></p>
+      
+      <figcaption class="note">Kurzgesagt – In a Nutshell / YouTube</figcaption>
+    </figure>
+  
+</template>
+
+  <template class="animal_fact_template">
+  <div class="animal_fact_text"><p>Manche Pferdefachleute glauben, dass <strong>Pferde</strong>, die nah beieinander stehen, ihre Herzfrequenz synchronisieren und gegenseitig ihr Nervensystem spiegeln können.</p>
+</div>
+  <p class="animal_fact_source note">Quelle: <a href="https://a-z-animals.com/blog/the-hurricane-video-that-shows-how-horses-warn-each-other/#:~:text=Smith%20explains%20that%20horses%20can%20%E2%80%9Cdetect%20each%20other%E2%80%99s%20heart%20rates%20and%20pulses%20and%20sync%20each%20other%E2%80%99s%20heart%20rates%20to%20one%20another.%E2%80%9D">AZ Animals ↗</a></p>
+  
+    <figure class="animal_fact_media">
+      
+      <img src="https://a-z-animals.com/media/2025/07/shutterstock-2476473653-huge-licensed-scaled.jpg" alt="Manche Pferdefachleute glauben, dass Pferde, die nah beieinander stehen, ihre Herzfrequenz synchronisieren und gegenseitig ihr Nervensystem spiegeln können." loading="lazy" decoding="async" referrerpolicy="no-referrer">
+      
+      <figcaption class="note">c_brcknr / Shutterstock</figcaption>
+    </figure>
+  
+</template>
+
+  <template class="animal_fact_template">
+  <div class="animal_fact_text"><p>Einige Vögel, wie etwa der <strong>Braunkopf-Kuhstärling</strong>, legen ihre Eier in die Nester anderer Vögel. Die ahnungslosen Wirtseltern ziehen die Küken dann wie ihre eigenen auf und füttern sie oft sogar noch, nachdem sie das Nest verlassen haben.</p>
+</div>
+  <p class="animal_fact_source note">Quelle: <a href="https://www.allaboutbirds.org/guide/Brown-headed_Cowbird/overview#:~:text=A%20female%20cowbird%20makes%20no%20nest%20of%20her%20own%2C%20but%20instead%20lays%20her%20eggs%20in%20the%20nests%20of%20other%20bird%20species%2C%20who%20then%20raise%20the%20young%20cowbirds.">All About Birds ↗</a></p>
+  
+    <figure class="animal_fact_media">
+      
+      <img src="https://upload.wikimedia.org/wikipedia/commons/f/fb/Wilson%27s_Warbler_feeding_Brown-headed_Cowbird_%22offspring%22.jpg" alt="Einige Vögel, wie etwa der Braunkopf-Kuhstärling, legen ihre Eier in die Nester anderer Vögel. Die ahnungslosen Wirtseltern ziehen die Küken dann wie ihre eigenen auf und füttern sie oft sogar noch, nachdem sie das Nest verlassen haben." loading="lazy" decoding="async" referrerpolicy="no-referrer">
+      
+      <figcaption class="note">Alan Vernon / Wikimedia Commons (CC BY 2.0)</figcaption>
+    </figure>
+  
+</template>
+
+  <template class="animal_fact_template">
+  <div class="animal_fact_text"><p>Männliche <strong>Giraffen</strong> kämpfen um Weibchen, indem sie mit ihrem langen Hals den Kopf herumschleudern und kräftige Kopfstösse austeilen.</p>
+</div>
+  <p class="animal_fact_source note">Quelle: <a href="https://www.sciencefocus.com/news/giraffes-may-have-evolved-long-necks-to-help-them-throw-brutal-headbutts-when-competing-for-mates#:~:text=During%20courtship%20competitions%2C%20giraffes%20fight%20by%20whipping%20their%20heavy%20skulls%20topped%20with%20hard%20horn%2Dlike%20ossicones%20into%20their%20opponents%20using%20their%20two%2Dto%2Dthree%2Dmetre%2Dlong%20necks.">BBC Science Focus ↗</a></p>
+  
+    <figure class="animal_fact_media">
+      
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Giraffe-Necking-Etosha.JPG/1280px-Giraffe-Necking-Etosha.JPG" alt="Männliche Giraffen kämpfen um Weibchen, indem sie mit ihrem langen Hals den Kopf herumschleudern und kräftige Kopfstösse austeilen." loading="lazy" decoding="async" referrerpolicy="no-referrer">
+      
+      <figcaption class="note">Bjørn Christian Tørrissen / Wikimedia Commons (CC BY-SA 4.0)</figcaption>
+    </figure>
+  
+</template>
+
+  <template class="animal_fact_template">
+  <div class="animal_fact_text"><p>Der <strong>Zigarrenhai</strong> ist für seine parasitische Ernährungsweise bekannt. Er beisst ein rundes Stück Fleisch aus seinem Opfer, das häufig überlebt und erneut gebissen werden kann.</p>
+</div>
+  <p class="animal_fact_source note">Quelle: <a href="https://sharkstewards.org/open-water-swimmers-nightmare-the-cookiecutter-shark/#:~:text=The%20cookiecutter%20shark%20will,and%20not%20a%20predator.">Shark Stewards ↗</a></p>
+  
+    <figure class="animal_fact_media">
+      
+      <img src="https://sharkstewards.org/wp-content/uploads/2023/04/Screen-Shot-2023-04-13-at-4.40.03-PM.png" alt="Der Zigarrenhai ist für seine parasitische Ernährungsweise bekannt. Er beisst ein rundes Stück Fleisch aus seinem Opfer, das häufig überlebt und erneut gebissen werden kann." loading="lazy" decoding="async" referrerpolicy="no-referrer">
+      
+      <figcaption class="note">FAO / Shark Stewards</figcaption>
+    </figure>
+  
+</template>
+
+  <template class="animal_fact_template">
+  <div class="animal_fact_text"><p>Das <strong>Schnabeltier</strong> schliesst beim Tauchen Augen, Ohren und Nase. Es findet seine Beute mithilfe von Rezeptoren im Schnabel, die Bewegungen und elektrische Signale von Muskelkontraktionen wahrnehmen.</p>
+</div>
+  <p class="animal_fact_source note">Quelle: <a href="https://www.amnh.org/explore/news-blogs/platypus-electroreception-hunting#:~:text=To%20find%20these%20meals%20in%20the%20mud%2C%20it%20relies%20on%20its%20bill%20instead.%20This%20super%2Dsensory%20organ%20is%20packed%20with%20three%20distinct%20receptor%20cells%20that%20help%20the%20platypus%20detect%20movements%20and%20subtle%20electric%20fields%20produced%20by%20its%20prey.">American Museum of Natural History ↗</a></p>
+  
+    <figure class="animal_fact_media">
+      
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Duck-billed_platypus_%28Ornithorhynchus_anatinus%29_Scottsdale.jpg/1280px-Duck-billed_platypus_%28Ornithorhynchus_anatinus%29_Scottsdale.jpg" alt="Das Schnabeltier schliesst beim Tauchen Augen, Ohren und Nase. Es findet seine Beute mithilfe von Rezeptoren im Schnabel, die Bewegungen und elektrische Signale von Muskelkontraktionen wahrnehmen." loading="lazy" decoding="async" referrerpolicy="no-referrer">
+      
+      <figcaption class="note">Charles J. Sharp / Wikimedia Commons (CC BY-SA 4.0)</figcaption>
+    </figure>
+  
+</template>
+
+  <template class="animal_fact_template">
+  <div class="animal_fact_text"><p><strong>Pinguine</strong> schlucken bei der Nahrungssuche Meerwasser. Spezielle Salzdrüsen entfernen überschüssiges Salz, das über den Schnabel ausgeschieden und abgeschüttelt wird.</p>
+</div>
+  <p class="animal_fact_source note">Quelle: <a href="https://ocean.si.edu/ocean-life/seabirds/penguins#:~:text=When%20a%20penguin%20feeds%20it%20often%20consumes%20significant%20amounts%20of%20seawater.%20To%20get%20rid%20of%20the%20unwanted%20salt%2C%20penguins%20evolved%20a%20special%20gland%20that%20filters%20seawater.">Smithsonian Ocean ↗</a></p>
+  
+    <figure class="animal_fact_media">
+      
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/Penguin_under_water.jpg/1280px-Penguin_under_water.jpg" alt="Pinguine schlucken bei der Nahrungssuche Meerwasser. Spezielle Salzdrüsen entfernen überschüssiges Salz, das über den Schnabel ausgeschieden und abgeschüttelt wird." loading="lazy" decoding="async" referrerpolicy="no-referrer">
+      
+      <figcaption class="note">Tor-Egil Farestveit / Wikimedia Commons (public domain)</figcaption>
+    </figure>
+  
+</template>
+
+  <template class="animal_fact_template">
+  <div class="animal_fact_text"><p><strong>Katzen</strong> haben 32 Muskeln in ihren äusseren Ohren. Damit können sie ihre Ohren um bis zu 180 Grad drehen und auf Geräusche ausrichten.</p>
+</div>
+  <p class="animal_fact_source note">Quelle: <a href="https://www.petmd.com/cat/general-health/cat-ear-facts#:~:text=Humans%20have%20six%20muscles%20in%20our%20outer%20ear%20(pinna).%20Cats%20have%2032.%20This%20anatomy%20lets%20them%20rotate%20their%20ears%20a%20full%20180%20degrees!%20Not%20only%20does%20this%20allow%20cats%20to%20use%20their%20ears%20to%20express%20themselves%2C%20they%20can%20point%20their%20ears%20towards%20faint%20and%20far%2Daway%20sounds%20to%20hear%20them%20more%20clearly.">PetMD ↗</a></p>
+  
+    <figure class="animal_fact_media">
+      
+      <img src="https://pet-health-content-media.chewy.com/wp-content/uploads/2025/09/03012556/cat-ear-facts.jpg" alt="Katzen haben 32 Muskeln in ihren äusseren Ohren. Damit können sie ihre Ohren um bis zu 180 Grad drehen und auf Geräusche ausrichten." loading="lazy" decoding="async" referrerpolicy="no-referrer">
+      
+      <figcaption class="note">Lubo Ivanko / iStock</figcaption>
+    </figure>
+  
+</template>
+
+  <template class="animal_fact_template">
+  <div class="animal_fact_text"><p>Die <strong>Landkarten-Kegelschnecke</strong> lähmt Fische mit einem äusserst starken Gift, verschlingt sie dann im Ganzen und verdaut sie in den folgenden Stunden oder Tagen.</p>
+</div>
+  <p class="animal_fact_source note">Quelle: <a href="https://animaldiversity.org/accounts/Conus_geographus/#:~:text=In%20the%20hook,the%20fish%E2%80%99s%20bones.">Animal Diversity Web ↗</a></p>
+  
+    <figure class="animal_fact_media">
+      
+      <img src="https://animaldiversity.org/collections/contributors/Grzimek_inverts/Caenogastropoda/Conus_geographus/medium.jpg" alt="Die Landkarten-Kegelschnecke lähmt Fische mit einem äusserst starken Gift, verschlingt sie dann im Ganzen und verdaut sie in den folgenden Stunden oder Tagen." loading="lazy" decoding="async" referrerpolicy="no-referrer">
+      
+      <figcaption class="note">ESD © 2003 / Animal Diversity Web</figcaption>
+    </figure>
+  
+</template>
+
+  <template class="animal_fact_template">
+  <div class="animal_fact_text"><p>Bei manchen <strong>Tiefsee-Anglerfischen</strong> beissen sich die winzigen Männchen an einem viel grösseren Weibchen fest und lassen nie wieder los. Sie verwachsen mit ihrem Körper, verlieren Fähigkeiten wie das Sehvermögen und leben als dauerhaftes Anhängsel weiter.</p>
+</div>
+  <p class="animal_fact_source note">Quelle: <a href="https://www.nationalgeographic.com/animals/article/anglerfish-bioluminescent-lure-sex#:~:text=%E2%80%9CThey,adds">National Geographic ↗</a></p>
+  
+    <figure class="animal_fact_media">
+      
+      <img src="https://i.natgeofe.com/n/c564937a-4f2a-43fe-beff-77a3941b8857/Double_anglerfish_Diceratiaspileatus_UW_150017_AJMaile_16x9.jpg?w=1200" alt="Bei manchen Tiefsee-Anglerfischen beissen sich die winzigen Männchen an einem viel grösseren Weibchen fest und lassen nie wieder los. Sie verwachsen mit ihrem Körper, verlieren Fähigkeiten wie das Sehvermögen und leben als dauerhaftes Anhängsel weiter." loading="lazy" decoding="async" referrerpolicy="no-referrer">
+      
+      <figcaption class="note">Alex Maile, University of Washington, Burke Museum</figcaption>
+    </figure>
+  
+</template>
+
+  <template class="animal_fact_template">
+  <div class="animal_fact_text"><p><strong>Eulen</strong> können fast lautlos fliegen.</p>
+</div>
+  <p class="animal_fact_source note">Quelle: <a href="https://www.audubon.org/magazine/silent-flight-of-owls-explained#:~:text=Even%20large%20species%20like%20the%20Barn%20Owl%20or%20Great%20Horned%20Owl%20can%20fly%20virtually%20silently%E2%80%94a%20quality%20that%20has%20long%20fascinated%20scientists.">Audubon ↗</a></p>
+  
+    <figure class="animal_fact_media">
+      
+      <iframe
+        src="https://www.youtube.com/embed/d_FEaFgJyfA?playsinline=1&amp;hl=de"
+        title="Eulen können fast lautlos fliegen."
+        loading="lazy"
+        referrerpolicy="strict-origin-when-cross-origin"
+        allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+        allowfullscreen></iframe>
+      <p class="note"><a href="https://www.youtube.com/watch?v=d_FEaFgJyfA">Video ansehen ↗</a></p>
+      
+      
+    </figure>
+  
+</template>
+
+  <template class="animal_fact_template">
+  <div class="animal_fact_text"><p><strong>Kängurus</strong> kommen wenig entwickelt zur Welt und kriechen durch das Fell ihrer Mutter in ihren Beutel, wo sie gesäugt werden und weiterwachsen.</p>
+</div>
+  <p class="animal_fact_source note">Quelle: <a href="https://www.instagram.com/reel/DJgOY7BP-E8/">Instagram Video ↗</a>, <a href="https://www.brookfieldzoo.org/stories/five-facts-kangaroo-joey">Brookfield Zoo Chicago ↗</a></p>
+  
+    <figure class="animal_fact_media">
+      
+      <img src="https://www.brookfieldzoo.org/cache/assets/y4b3fp715dyu/1Y4iqrFc60HAohDfag3WkH/f3ac9c70f2ef289c24125a93f3b58ee0/kangaroo-joey-brookfield-zoo-chicago-closeup.png?fm=jpg&amp;fl=progressive" alt="Kängurus kommen wenig entwickelt zur Welt und kriechen durch das Fell ihrer Mutter in ihren Beutel, wo sie gesäugt werden und weiterwachsen." loading="lazy" decoding="async" referrerpolicy="no-referrer">
+      
+      <figcaption class="note">Brookfield Zoo Chicago</figcaption>
+    </figure>
+  
+</template>
+
+  <template class="animal_fact_template">
+  <div class="animal_fact_text"><p>Bei weiblichen <strong>Tüpfelhyänen</strong> verläuft der Urogenitalkanal durch eine verlängerte Klitoris. Das macht die Geburt äusserst schmerzhaft, eine erzwungene Paarung aber praktisch unmöglich.</p>
+</div>
+  <p class="animal_fact_source note">Quelle: <a href="https://www.africa-safaris.com/Hyena-Birth#:~:text=Perhaps%20the%20most%20astonishing%20aspect%20of%20the%20spotted%20hyena%E2%80%99s%20reproductive%20biology%20is%20that%20females%20have%20a%20pseudo%2Dpenis%20(an%20elongated%20clitoris)%2C%20through%20which%20they%20mate%2C%20urinate%2C%20and%20give%20birth.">Africa Safaris ↗</a></p>
+  
+    <figure class="animal_fact_media">
+      
+      <img src="https://www.africa-safaris.com/uploads/Hyena-Birth%20.webp" alt="Bei weiblichen Tüpfelhyänen verläuft der Urogenitalkanal durch eine verlängerte Klitoris. Das macht die Geburt äusserst schmerzhaft, eine erzwungene Paarung aber praktisch unmöglich." loading="lazy" decoding="async" referrerpolicy="no-referrer">
+      
+      <figcaption class="note">Africa Safaris</figcaption>
+    </figure>
+  
+</template>
+
+  <template class="animal_fact_template">
+  <div class="animal_fact_text"><p>Bei Gefahr tauchen manche halbaquatisch lebenden <strong>Anolis-Echsen</strong> unter Wasser, wo sie mehr als 15 Minuten bleiben können. Sie atmen eine Luftblase aus, die an ihrem Kopf haftet, und atmen sie wieder ein, ähnlich wie bei einem Kreislauftauchgerät.</p>
+</div>
+  <p class="animal_fact_source note">Quelle: <a href="https://www.nationalgeographic.com/animals/article/lizards-breathe-underwater-bubbles-anoles#:~:text=New%20research%20shows,than%2015%20minutes%2C">National Geographic ↗</a>, <a href="https://www.reddit.com/r/NatureIsFuckingLit/comments/1y6ws0h/water_anoles_anolis_aquaticus_stay_underwater_for/">Reddit Video ↗</a></p>
+  
+    <figure class="animal_fact_media">
+      
+      <img src="https://i.natgeofe.com/n/7e24edb0-b975-4ae0-915f-2371612a4e49/P7120627.jpg?w=1200" alt="Bei Gefahr tauchen manche halbaquatisch lebenden Anolis-Echsen unter Wasser, wo sie mehr als 15 Minuten bleiben können. Sie atmen eine Luftblase aus, die an ihrem Kopf haftet, und atmen sie wieder ein, ähnlich wie bei einem Kreislauftauchgerät." loading="lazy" decoding="async" referrerpolicy="no-referrer">
+      
+      <figcaption class="note">Lindsey Swierk</figcaption>
+    </figure>
+  
+</template>
+
+  <template class="animal_fact_template">
+  <div class="animal_fact_text"><p>Alle <strong>Vögel</strong> werden nach dem Schlüpfen von einem erwachsenen Vogel gefüttert. Manche Vögel werden auch als Erwachsene von ihrem Partner gefüttert. Dieses Verhalten nennt man Balzfütterung und es gilt als eine zeremonielle Handlung zur Stärkung der Paarbindung.</p>
+</div>
+  <p class="animal_fact_source note">Quelle: <a href="https://backyardbirdshop.com/courtship-feeding/#:~:text=Courtship%20feeding%20is%20believed%20to%20function%20as%20ceremonial%20pair%20bonding.%C2%A0%20The%20male%20usually%20feeds%20the%20female%2C%20and%20the%20resulting%20nutritional%20boost%20contributes%20to%20more%20and%20healthier%20offspring.%C2%A0">Backyard Bird Shop ↗</a></p>
+  
+    <figure class="animal_fact_media">
+      
+      <img src="https://backyardbirdshop.com/wp-content/uploads/DoubleFeedingBirds-576x325.jpg" alt="Alle Vögel werden nach dem Schlüpfen von einem erwachsenen Vogel gefüttert. Manche Vögel werden auch als Erwachsene von ihrem Partner gefüttert. Dieses Verhalten nennt man Balzfütterung und es gilt als eine zeremonielle Handlung zur Stärkung der Paarbindung." loading="lazy" decoding="async" referrerpolicy="no-referrer">
+      
+      <figcaption class="note">Backyard Bird Shop</figcaption>
+    </figure>
+  
+</template>
+
+  <template class="animal_fact_template">
+  <div class="animal_fact_text"><p>Manche <strong>Seeigel</strong> tragen Muschelschalen und Steine auf ihrem Körper. Ein möglicher Grund ist der Schutz vor ultraviolettem Licht, wobei auch andere Faktoren eine Rolle spielen können.</p>
+</div>
+  <p class="animal_fact_source note">Quelle: <a href="https://www.bbcearth.com/news/why-are-these-sea-urchins-wearing-sun-hats">BBC Earth ↗</a></p>
+  
+    <figure class="animal_fact_media">
+      
+      <iframe
+        src="https://www.youtube.com/embed/r3nAJTJevek?playsinline=1&amp;hl=de"
+        title="Manche Seeigel tragen Muschelschalen und Steine auf ihrem Körper. Ein möglicher Grund ist der Schutz vor ultraviolettem Licht, wobei auch andere Faktoren eine Rolle spielen können."
+        loading="lazy"
+        referrerpolicy="strict-origin-when-cross-origin"
+        allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+        allowfullscreen></iframe>
+      <p class="note"><a href="https://youtu.be/r3nAJTJevek?si=mxQwFRpLxqIYBDS0">Video ansehen ↗</a></p>
+      
+      
+    </figure>
+  
+</template>
+
+  <template class="animal_fact_template">
+  <div class="animal_fact_text"><p>Bei manchen <strong>Hundertfüssern</strong> fressen die Jungtiere ihre Mutter als erste Mahlzeit. Dieses Verhalten wird Matriphagie genannt.</p>
+</div>
+  <p class="animal_fact_source note">Quelle: <a href="https://biographic.com/mom-on-the-menu/">bioGraphic ↗</a></p>
+  
+    <figure class="animal_fact_media">
+      
+      <img src="https://dv8lw3oy85qzn.cloudfront.net/wp-content/uploads/2026/07/27185646/spotlight-centipede-babies.jpg" alt="Bei manchen Hundertfüssern fressen die Jungtiere ihre Mutter als erste Mahlzeit. Dieses Verhalten wird Matriphagie genannt." loading="lazy" decoding="async" referrerpolicy="no-referrer">
+      
+      <figcaption class="note">Alex Hyde / bioGraphic</figcaption>
+    </figure>
+  
+</template>
+
+  <template class="animal_fact_template">
+  <div class="animal_fact_text"><p>Wenn ihr Nest überflutet wird, verbinden <strong>Feuerameisen</strong> ihre Körper zu einem schwimmenden Floss. Eingeschlossene Luft hilft dem Floss, manchmal wochenlang über Wasser zu bleiben.</p>
+</div>
+  <p class="animal_fact_source note">Quelle: <a href="https://www.bbcearth.com/news/ant-overboard-the-extraordinary-flooded-fire-ant">BBC Earth ↗</a></p>
+  
+    <figure class="animal_fact_media">
+      
+      <img src="https://cms.bbcearth.com/sites/default/files/2021-02/2g5ub0k80001000.jpeg" alt="Wenn ihr Nest überflutet wird, verbinden Feuerameisen ihre Körper zu einem schwimmenden Floss. Eingeschlossene Luft hilft dem Floss, manchmal wochenlang über Wasser zu bleiben." loading="lazy" decoding="async" referrerpolicy="no-referrer">
+      
+      
+    </figure>
+  
+</template>
+
+  <template class="animal_fact_template">
+  <div class="animal_fact_text"><p>Ein <strong>Pistolenkrebs</strong> lässt seine Schere zuschnappen und erzeugt so eine Kavitationsblase. Wenn die Blase zusammenfällt, betäubt ihre Druckwelle die Beute. In der Blase können kurzzeitig rund 4’700 °C entstehen, und das Geräusch kann unter Wasser bis zu 200 Dezibel erreichen.</p>
+</div>
+  <p class="animal_fact_source note">Quelle: <a href="https://animals.howstuffworks.com/marine-life/pistol-shrimp.htm#:~:text=A%20pistol%20shrimp%20stuns%20its%20prey%20with%20the%20pressure%20pulse%20from%20a%20collapsing%20cavitation%20bubble.">HowStuffWorks ↗</a>, <a href="https://meetings-archive.aps.org/dfd/2007/gf/3/">American Physical Society ↗</a></p>
+  
+    <figure class="animal_fact_media">
+      
+      <img src="https://media.hswstatic.com/eyJidWNrZXQiOiJjb250ZW50Lmhzd3N0YXRpYy5jb20iLCJrZXkiOiJnaWZcL3NodXR0ZXJzdG9jay0yNDQ0NTkyNTY3LmpwZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6ODI4fSwidG9Gb3JtYXQiOiJhdmlmIn19" alt="Ein Pistolenkrebs lässt seine Schere zuschnappen und erzeugt so eine Kavitationsblase. Wenn die Blase zusammenfällt, betäubt ihre Druckwelle die Beute. In der Blase können kurzzeitig rund 4’700 °C entstehen, und das Geräusch kann unter Wasser bis zu 200 Dezibel erreichen." loading="lazy" decoding="async" referrerpolicy="no-referrer">
+      
+      
+    </figure>
+  
+</template>
+
+  <template class="animal_fact_template">
+  <div class="animal_fact_text"><p><strong>Koboldmakis</strong> sind die einzigen heute lebenden Primaten, die sich ausschliesslich von Tieren ernähren.</p>
+</div>
+  <p class="animal_fact_source note">Quelle: <a href="https://en.wikipedia.org/wiki/Tarsier">Wikipedia: Tarsier ↗</a></p>
+  
+    <figure class="animal_fact_media">
+      
+      <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Bohol_Tarsier.jpg/1920px-Bohol_Tarsier.jpg" alt="Koboldmakis sind die einzigen heute lebenden Primaten, die sich ausschliesslich von Tieren ernähren." loading="lazy" decoding="async" referrerpolicy="no-referrer">
+      
+      <figcaption class="note">mtoz / Wikimedia Commons (CC BY-SA 2.0)</figcaption>
+    </figure>
+  
+</template>
+
+  <template class="animal_fact_template">
+  <div class="animal_fact_text"><p><strong>Himmelsgucker</strong> vergraben sich im Sand und lauern vorbeischwimmender Beute auf. Manche Arten verteidigen sich zudem mit elektrischen Schlägen oder giftigen Stacheln.</p>
+</div>
+  <p class="animal_fact_source note">Quelle: <a href="https://www.discoverwildlife.com/animal-facts/marine-animals/stargazer-fish-facts">Discover Wildlife ↗</a>, <a href="https://www.reddit.com/r/NatureIsFuckingLit/s/vYWqGFkge3">Reddit Video ↗</a></p>
+  
+    <figure class="animal_fact_media">
+      
+      <img src="https://www.discoverwildlife.com/resources/content/f347d34d-c1a6-4a00-b570-b78c2dcb3211/e5e9d375-cbb4-44ec-91ff-23c6d63c1da5/fd27ab00-6a6e-493a-ac88-210f7d49bad4/Stargazer.jpeg?preview=false&amp;platform=WEB&amp;deviceId=de286ead-a1c1-46b8-8d9e-89973503ef18" alt="Himmelsgucker vergraben sich im Sand und lauern vorbeischwimmender Beute auf. Manche Arten verteidigen sich zudem mit elektrischen Schlägen oder giftigen Stacheln." loading="lazy" decoding="async" referrerpolicy="no-referrer">
+      
+      <figcaption class="note">Getty / Discover Wildlife</figcaption>
+    </figure>
+  
+</template>
+
+  <template class="animal_fact_template">
+  <div class="animal_fact_text"><p>Gesunde erwachsene <strong>Katzen</strong> können aus dem Stand bis zum Fünf- bis Sechsfachen ihrer Körperhöhe springen. Bei einer durchschnittlich grossen Katze sind das etwa 1,5 bis 2 Meter.</p>
+</div>
+  <p class="animal_fact_source note">Quelle: <a href="https://lucybalu.ch/en/blogs/magazine/wie-hoch-koennen-katzen-springen?shpxid=decad75a-6ecf-4f25-aad6-532ad2d770bc#:~:text=Healthy%20adult%20cats%20can%20clear%20up%20to%20five%20to%20six%20times%20their%20own%20body%20height%20from%20a%20standstill">LucyBalu ↗</a></p>
+  
+    <figure class="animal_fact_media">
+      
+      <img src="https://lucybalu.ch/cdn/shop/files/hoch-hinaus_pictures_3_5ba495e6-aaa5-4409-a9e6-19c17a04108a.jpg?v=1768309949&amp;width=800" alt="Gesunde erwachsene Katzen können aus dem Stand bis zum Fünf- bis Sechsfachen ihrer Körperhöhe springen. Bei einer durchschnittlich grossen Katze sind das etwa 1,5 bis 2 Meter." loading="lazy" decoding="async" referrerpolicy="no-referrer">
+      
+      <figcaption class="note">LucyBalu</figcaption>
+    </figure>
+  
+</template>
+
+<script src="/scripts/animal-facts.js" defer></script>
+
+
+      </article>
+
+      <footer><span>Daniele Dimonte <span class="accent">/</span> Curiosity is key</span>
+        <a href="mailto:daniele@dimonte.me">daniele@dimonte.me ↗</a>
+      </footer>
+    </main>
+  </body>
+</html>

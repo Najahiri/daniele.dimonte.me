@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="it">
+  <head>
+    <meta content="it" http-equiv="Content-Language"/>
+    <meta content="text/html; charset=utf-8" http-equiv="Content-Type"/>
+    <meta content="mathematics, physical mathematics, software developing" name="keywords"/>
+    <meta content="Daniele Dimonte · Matematico (PhD) · Sviluppatore software · Data Scientist" name="description"/>
+    <meta name="color-scheme" content="light">
+    <link rel="icon" href="/img/favicon.ico"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daniele Dimonte - Infrastruttura</title><link rel="preload" href="/fonts/funnel-sans-latin.woff2" as="font" type="font/woff2" crossorigin><style>@font-face{font-family: "Funnel Sans";font-style: normal;font-weight: 300 800;font-display: swap;src: url(/fonts/funnel-sans-latin.woff2) format("woff2");unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}@font-face{font-family: "Funnel Sans";font-style: normal;font-weight: 300 800;font-display: swap;src: url(/fonts/funnel-sans-latin-ext.woff2) format("woff2");unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF;}@font-face{font-family: "Funnel Sans";font-style: italic;font-weight: 300 800;font-display: swap;src: url(/fonts/funnel-sans-italic-latin.woff2) format("woff2");unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}@font-face{font-family: "Funnel Sans";font-style: italic;font-weight: 300 800;font-display: swap;src: url(/fonts/funnel-sans-italic-latin-ext.woff2) format("woff2");unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF;}:root{color-scheme: light;--paper: #f4f2eb;--surface: #fffefa;--ink: #292d32;--muted: #636864;--line: #dcded4;--blue: #245cb5;--wash: #eaf0fa;--sans: "Funnel Sans","Segoe UI",Arial,sans-serif;--serif: Georgia,"Times New Roman",serif;--mono: "SFMono-Regular",Consolas,"Liberation Mono",monospace;--text-label: 0.75rem;--text-mono: 0.8125rem;--text-small: 0.875rem;--text-ui: 1rem;--text-body: 1.0625rem;--text-large: 1.1875rem;--text-h2: 1.375rem;--text-h1: 2rem;--sidebar: 300px;--sheet-width: 860px;--date-width: 9rem;--gutter: 1rem;--row-gap: 16px;}*{box-sizing: border-box;}html{scroll-behavior: smooth;}@media (prefers-reduced-motion: reduce){html{scroll-behavior: auto;}}body{margin: 0;background: var(--paper);color: var(--ink);font: var(--text-ui)/1.6 var(--sans);}.sidebar{position: fixed;inset: 0 auto 0 0;width: var(--sidebar);display: flex;flex-direction: column;padding: 48px 30px 26px;border-right: 1px solid var(--line);overflow-y: auto;}.main{margin-left: var(--sidebar);padding: 40px 48px 10px;}.sheet{max-width: var(--sheet-width);margin: 0 auto;padding: 40px 44px;background: var(--surface);border: 1px solid var(--line);border-radius: 5px;font-size: var(--text-body);overflow-wrap: break-word;}footer{max-width: var(--sheet-width);margin: 0 auto;display: flex;justify-content: space-between;gap: 20px;padding: 14px 0;font: var(--text-mono)/1.6 var(--mono);color: var(--muted);}p{margin: 0 0 1em;}a{color: var(--blue);text-decoration: none;}a:hover{text-decoration: underline;}.sheet p a,.sheet li a{text-decoration: underline;text-decoration-thickness: 1px;text-decoration-color: color-mix(in srgb,currentColor 40%,transparent);text-underline-offset: 3px;}.sheet p a:hover,.sheet li a:hover{text-decoration-color: currentColor;}a:focus-visible{outline: 2px solid var(--blue);outline-offset: 3px;border-radius: 3px;}h1{font: 400 var(--text-h1)/1.2 var(--serif);letter-spacing: -0.6px;margin: 0 0 24px;}h2{font-size: var(--text-h2);font-weight: 600;line-height: 1.3;letter-spacing: -0.2px;margin: 40px 0 14px;}b,strong{font-weight: 600;}code{padding: 1px 5px;border: 1px solid var(--line);border-radius: 3px;background: var(--paper);font-family: var(--mono);font-size: 0.85em;}.smaller{font-size: 80%;}.note{color: var(--muted);font-size: var(--text-small);}.accent{color: var(--blue);}.centered_image{display: flex;justify-content: center;margin: 0 0 1.2em;}.sheet img{max-width: 100%;height: auto;border-radius: 3px;}blockquote{margin: 24px 0;padding: 2px 0 2px 20px;border-left: 2px solid var(--blue);color: var(--muted);font: var(--text-large)/1.55 var(--serif);}blockquote p{margin: 0;}.animal_fact_text{font: var(--text-large)/1.55 var(--serif);}.animal_fact_media{margin: 24px 0;}.animal_fact_media video,.animal_fact_media iframe{display: block;width: 100%;aspect-ratio: 680 / 382;border-radius: 3px;background: var(--ink);}.animal_fact_media iframe{height: auto;min-height: 200px;border: 0;}.animal_fact_media img{display: block;max-width: 100%;max-height: min(70vh,480px);height: auto;border-radius: 3px;}.animal_fact_review + .animal_fact_review{margin-top: 24px;padding-top: 24px;border-top: 1px solid var(--line);}.animal_fact_media figcaption{margin-top: 8px;}.animal_facts_controls{container-type: inline-size;display: flex;flex-wrap: wrap;align-items: baseline;gap: 0 24px;margin-top: 8px;}.animal_facts_next{padding: 4px 0;border: 0;border-radius: 3px;background: transparent;color: var(--muted);font: var(--text-small)/1.6 var(--sans);cursor: pointer;}.animal_facts_next span{margin-left: 6px;font-size: 0.9em;}.animal_facts_next:hover,.animal_facts_why summary:hover{color: var(--blue);text-decoration: underline;text-underline-offset: 3px;}.animal_facts_next:focus-visible{outline: 2px solid var(--blue);outline-offset: 3px;}.animal_facts_why{flex: 0 0 min-content;color: var(--muted);font-size: var(--text-small);}.animal_facts_why summary{display: inline-block;padding: 4px 0;cursor: pointer;list-style: none;white-space: nowrap;}.animal_facts_why summary::-webkit-details-marker{display: none;}.animal_facts_why summary::after{content: "❯";display: inline-block;margin-left: 6px;font-size: 0.75em;color: var(--muted);transform: rotate(90deg);}.animal_facts_why[open] summary::after{transform: rotate(-90deg);}.animal_facts_why summary:focus-visible{outline: 2px solid var(--blue);outline-offset: 3px;}.animal_facts_why p{margin: 8px 0 0;width: 0;}.animal_facts_why p span{display: block;width: 100cqw;}.identity{display: flex;align-items: center;gap: 16px;color: var(--ink);}.identity:hover{text-decoration: none;}.portrait{width: 72px;height: 72px;border-radius: 50%;border: 1px solid var(--line);background: var(--surface);filter: grayscale(1);}.identity_name{font-size: 1.625rem;line-height: 1.1;letter-spacing: -0.8px;}.identity_name b{font-weight: 650;}.headline{margin: 24px 0 30px;font-size: var(--text-small);color: var(--muted);}.headline span{display: block;white-space: nowrap;}.sidebar_panel{display: flex;flex-direction: column;flex-grow: 1;}.menu_toggle{display: none;}.menu_label{margin: 0 0 8px 10px;font: var(--text-label)/1.5 var(--mono);text-transform: uppercase;letter-spacing: 1.5px;color: var(--muted);}.menu ul + .menu_label{margin-top: 28px;}.menu ul{list-style: none;margin: 0;padding: 0;}.menu li a{display: flex;align-items: center;gap: 12px;margin: 2px 0;padding: 6px 10px;border-radius: 4px;color: var(--ink);font-size: var(--text-ui);}.menu li a:hover{text-decoration: none;color: var(--blue);background: var(--wash);}.menu a.selected{color: var(--blue);background: var(--wash);font-weight: 600;}.menu li a::before{content: "";flex: 0 0 5px;height: 5px;border-radius: 50%;background: var(--ink);}.menu .menu_sections{margin: 2px 0 8px 12px;border-left: 1px solid var(--line);}.menu .menu_sections a{margin: 0;padding: 3px 10px 3px 15px;border-radius: 0;font-size: var(--text-small);color: var(--muted);}.menu .menu_sections a::before{content: none;}.menu .menu_sections a:hover{background: none;color: var(--blue);}.cv_link{display: flex;justify-content: space-between;align-items: baseline;margin: 28px 10px 0;font-size: var(--text-ui);color: var(--ink);}.cv_link span{font: var(--text-label) var(--mono);color: var(--muted);}.contacts{margin-top: auto;padding: 25px 10px 0;font-size: var(--text-small);}.contacts p{margin: 0;}.contacts a{color: var(--muted);}.language-switcher{display: flex;gap: 17px;margin-top: 16px;font: var(--text-mono)/2 var(--mono);letter-spacing: 1px;}.language-switcher a[aria-current="page"]{color: var(--blue);text-decoration: underline;text-underline-offset: 6px;}input{display: none;}label{cursor: pointer;}.accordion:hover,.accordion:hover::after{color: var(--blue);}.accordion::after{content: "❯";order: 2;margin: 0 4px 0 auto;font-size: 0.75em;color: var(--muted);display: inline-block;transform: rotate(90deg);}input[type="checkbox"]:checked ~ .accordion::after{transform: rotate(-90deg);}.accordion_content{display: none;}input[type="checkbox"]:checked ~ .accordion_content{display: block;}.section_title{margin-bottom: 0;padding-bottom: 12px;border-bottom: 1px solid var(--line);scroll-margin-top: 24px;}.entry_row{border-bottom: 1px solid var(--line);}.entry{display: grid;grid-template-columns: var(--date-width) 1fr auto;column-gap: var(--gutter);align-items: baseline;padding: var(--row-gap) 0;}.entry_date{font: var(--text-mono)/1.6 var(--mono);color: var(--muted);}.entry_place{display: block;margin-top: 2px;font-size: var(--text-small);line-height: 1.5;color: var(--muted);}.entry_place b{color: var(--ink);}.publication .entry_title{font: 400 var(--text-large)/1.35 var(--serif);}.entry_body{margin-left: calc(var(--date-width) + var(--gutter));padding-bottom: var(--row-gap);}div.entry + .entry_body{margin-top: calc(var(--row-gap) * -0.4);}.entry_body > :last-child{margin-bottom: 0;}.tech{padding-left: 12px;border-left: 2px solid var(--line);font: var(--text-mono)/1.7 var(--mono);color: var(--muted);}.sheet .links a{margin-right: 18px;font-size: var(--text-small);text-decoration: none;}.sheet .links a:hover{text-decoration: underline;}.text_list td{vertical-align: top;}.text_list td.first{padding-right: 10px;color: var(--muted);}.career_thesis{font-size: var(--text-ui);margin: 0 0 1em;}.label_rows{display: grid;grid-template-columns: var(--date-width) 1fr;column-gap: var(--gutter);row-gap: 10px;padding: var(--row-gap) 0;font-size: var(--text-ui);}.label_rows .entry_date{font: var(--text-small)/1.8 var(--sans);}.download_list{list-style: none;margin: 0;padding: 0;border-top: 1px solid var(--line);}.download_list li{display: flex;justify-content: space-between;gap: 20px;padding: 12px 0;border-bottom: 1px solid var(--line);font-size: var(--text-ui);}.sheet .download_list a{text-decoration: none;}.sheet .download_list a:hover{text-decoration: underline;}.download_list .solution{font-size: var(--text-small);}@media (max-width: 1100px){:root{--sidebar: 270px;}.sidebar{padding: 36px 20px 20px;}.headline{font-size: var(--text-mono);}.main{padding: 28px 24px 10px;}.sheet{padding: 32px 30px;}}@media (max-width: 912px){.sidebar{position: static;width: auto;padding: 20px 20px 0;border-right: 0;border-bottom: 1px solid var(--line);}.portrait{width: 52px;height: 52px;}.identity_name{font-size: 1.375rem;}.headline{margin: 12px 0 0;}.menu_toggle{display: flex;align-items: center;padding: 12px 0;border-top: 1px solid var(--line);margin-top: 12px;font-size: var(--text-ui);}.sidebar_panel{display: none;padding-bottom: 20px;}#menu_toggle:checked ~ .sidebar_panel{display: flex;}.main{margin-left: 0;padding: 16px 12px 4px;}.sheet{padding: 24px 20px;}h1{font-size: 1.75rem;}.entry{grid-template-columns: 1fr auto;}.entry_date{grid-column: 1 / -1;}.entry_body{margin-left: 0;}.label_rows{grid-template-columns: 1fr;row-gap: 0;}.label_rows .entry_date{margin-top: 8px;}footer{flex-direction: column;gap: 0;padding: 12px 8px;}}.infra-diagram{container-type: inline-size;margin: 24px 0 8px;}.infra-diagram svg{width: 100%;height: auto;}.infra-wide{display: none;}.infra-narrow{display: block;max-width: 440px;margin: 0 auto;}@container (min-width: 640px){.infra-wide{display: block;}.infra-narrow{display: none;}}.infra-frame{fill: var(--surface);stroke: var(--ink);}.infra-part{fill: var(--paper);stroke: var(--line);}.infra-aux{fill: var(--paper);stroke: var(--muted);}.infra-https{fill: var(--blue);stroke: var(--blue);}.infra-mail{fill: var(--ink);stroke: var(--ink);}.infra-ssh{fill: var(--muted);stroke: var(--muted);}.infra-blue{fill: var(--blue);}.infra-muted{fill: var(--muted);}.infra-table{overflow-x: auto;margin: 0 0 1em;}.infra-table:focus-visible{outline: 2px solid var(--blue);outline-offset: 3px;}.infra-table table{width: 100%;min-width: 600px;border-collapse: collapse;font-size: var(--text-ui);}.infra-table th,.infra-table td{padding: 10px 16px 10px 0;border-bottom: 1px solid var(--line);text-align: left;vertical-align: baseline;}.infra-table th{font: var(--text-label)/1.5 var(--mono);text-transform: uppercase;letter-spacing: 1.5px;color: var(--muted);}.infra-table td:first-child{font-size: var(--text-small);color: var(--muted);}.infra-table td:first-child strong{display: block;font-size: var(--text-ui);color: var(--ink);white-space: nowrap;}.infra-table td:last-child{font: var(--text-mono)/1.6 var(--mono);color: var(--muted);}.infra-table th:last-child,.infra-table td:last-child{padding-right: 0;}@media (max-width: 600px){.infra-table table{min-width: 680px;}}</style>
+  </head>
+  <body>
+    <aside class="sidebar">
+      <a class="identity" href="/it/index.html">
+        <img class="portrait" alt="Daniele Dimonte" src="/img/daniele.webp"/>
+        <span class="identity_name">Daniele<br/><b>Dimonte</b></span>
+      </a>
+      <p class="headline"><span>Matematico (PhD)</span><span>Sviluppatore software · Data Scientist</span></p><input id="menu_toggle" type="checkbox"/>
+      <label for="menu_toggle" class="menu_toggle accordion">Menu</label>
+
+      <div class="sidebar_panel">
+        <nav class="menu">
+  
+    <p class="menu_label">Lavoro &amp; ricerca</p>
+    <ul>
+      
+        
+      
+        
+      
+        
+          <li>
+            <a  href="/it/">Chi sono</a>
+            
+          </li>
+        
+      
+        
+      
+        
+      
+        
+          <li>
+            <a  href="/it/career.html">Esperienza Professionale</a>
+            
+          </li>
+        
+      
+        
+      
+        
+      
+        
+          <li>
+            <a  href="/it/academia.html">Produzione Accademica</a>
+            
+          </li>
+        
+      
+        
+          <li>
+            <a  class="selected" aria-current="page"  href="/it/infrastructure.html">Infrastruttura</a>
+            
+              <ul class="menu_sections">
+                
+                  <li><a href="#overview">Panoramica</a></li>
+                
+                  <li><a href="#principles">Principi</a></li>
+                
+                  <li><a href="#domains">Domini e DNS</a></li>
+                
+                  <li><a href="#architecture">Architettura</a></li>
+                
+                  <li><a href="#servers">I due server</a></li>
+                
+                  <li><a href="#services">Servizi</a></li>
+                
+                  <li><a href="#roadmap">Roadmap</a></li>
+                
+              </ul>
+            
+          </li>
+        
+      
+        
+      
+        
+      
+    </ul>
+  
+    <p class="menu_label">Oltre il lavoro</p>
+    <ul>
+      
+        
+      
+        
+      
+        
+          <li>
+            <a  href="/it/rpg.html">Giochi di Ruolo</a>
+            
+          </li>
+        
+      
+        
+      
+        
+      
+        
+          <li>
+            <a  href="/it/lindyHop.html">Lindy Hop</a>
+            
+          </li>
+        
+      
+        
+      
+        
+      
+        
+          <li>
+            <a  href="/it/aVolteRitornano.html">A Volte Ritornano</a>
+            
+          </li>
+        
+      
+        
+      
+        
+      
+        
+          <li>
+            <a  href="/it/animal-facts.html">Curiosità sugli animali</a>
+            
+          </li>
+        
+      
+    </ul>
+  
+
+  <a class="cv_link" href="/documents/Dimonte - CV.pdf" target="_blank">Curriculum <span>PDF ↗</span></a>
+</nav>
+
+
+        <div class="contacts">
+          <p>
+            <a href="mailto:daniele@dimonte.me">daniele@dimonte.me ↗</a><br/>
+            <a href="http://www.linkedin.com/in/daniele-dimonte/" target="_blank">LinkedIn ↗</a>
+          </p>
+          <p class="language-switcher">
+  
+    <a href="/de/infrastructure.html" >DE</a>
+  
+    <a href="/en/infrastructure.html" >EN</a>
+  
+    <a href="/it/infrastructure.html"  aria-current="page" >IT</a>
+  
+</p>
+
+        </div>
+      </div>
+    </aside>
+
+    <main class="main">
+      <article class="sheet">
+        <h1>Infrastruttura self-hosted</h1>
+<p>Gestisco due server Linux che ospitano file-hosting, un password manager, la mia posta, diversi siti web e un tavolo da gioco virtuale.
+Molti di questi servizi sono usati ogni giorno, quindi li gestisco con la stessa cura dei sistemi in produzione.</p>
+<p>Questa pagina descrive come sono costruiti.</p>
+<h2 id="overview">Panoramica</h2>
+<div class="label_rows">
+  <span class="entry_date">Server</span>
+  <span>Due, entrambi con Debian: una macchina privata con IP fisso e un server privato virtuale (VPS) su Akamai Cloud (ex Linode).</span>
+  <span class="entry_date">Usati da</span>
+  <span>Me, la mia famiglia, i miei giocatori di GdR, i proprietari dei siti che ospito e il pubblico.</span>
+  <span class="entry_date">Posta</span>
+  <span>Il mio server di posta, senza relay esterni. SPF, DKIM e DMARC sono configurati, con una policy DMARC <code>p=reject</code>.</span>
+  <span class="entry_date">Accesso</span>
+  <span>SSH solo con chiavi. L’accesso con password è disattivato, ed entrambi i server hanno un firewall.</span>
+  <span class="entry_date">Backup</span>
+  <span>Entrambi i server hanno un backup. I backup off-site sono nella roadmap.</span>
+</div>
+<h2 id="principles">Principi</h2>
+<ul>
+<li>Un solo accesso per l’amministrazione: SSH, solo con chiavi. L’accesso con password è disattivato.</li>
+<li>Dove possibile, i servizi girano con utenti dedicati senza privilegi.</li>
+<li>I deploy partono a ogni push: un webhook dice al server di scaricare il sito che ho generato in locale. Sul server non viene generato nulla.</li>
+<li>Rimuovo i servizi che non uso più, invece di lasciarli girare senza manutenzione.</li>
+</ul>
+<h2 id="domains">Domini e DNS</h2>
+<p>Ho diversi domini, tra cui dimonte.me e dimonte.ch. Il DNS di tutti è gestito in un unico posto, su Akamai Cloud. Le registrazioni sono divise tra Namecheap e Infomaniak, e le sto riunendo su Infomaniak.</p>
+<h2 id="architecture">Architettura</h2>
+<p>Ogni nome viene risolto dal DNS su Akamai Cloud, poi i client si collegano direttamente al server che lo ospita. Il traffico web usa HTTPS, la posta va solo al VPS, e amministro entrambi i server via SSH.</p>
+<figure class="infra-diagram">
+<svg class="infra-wide" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 506" role="img" aria-labelledby="infra-wide-title infra-wide-desc">
+  <title id="infra-wide-title">Architettura dei miei due server</title>
+  <desc id="infra-wide-desc">Gli utenti e la posta risolvono i nomi tramite il DNS su Akamai Cloud, che gestisce tutti i miei domini, poi si collegano direttamente a uno dei due server. Gli utenti raggiungono entrambi i server via HTTPS. Entrambi i server usano Debian, con Apache come reverse proxy e certificati TLS di Let’s Encrypt. Il server dei servizi è una macchina privata con IP fisso. Ospita Nextcloud, Vaultwarden, SilverBullet, Foundry VTT, siti WordPress e un blog statico, e fa il backup su un secondo disco nella stessa macchina e, via rete, su un’altra macchina. Il VPS è un server privato virtuale su Akamai Cloud, ex Linode. Ospita questo sito e la mia posta: Postfix e Dovecot scambiano la posta direttamente con gli altri server, senza relay, con SPF, DKIM e DMARC, e SnappyMail fa da webmail con il proprio utente. fail2ban blocca gli indirizzi IP dopo accessi falliti. Il backup del VPS è fatto dal servizio di backup di Akamai Cloud. Amministro entrambi i server via SSH, solo con chiavi.</desc>
+  <rect class="infra-aux" x="10" y="100" width="740" height="48" rx="6" stroke-dasharray="4 4"/>
+  <g class="infra-frame" stroke-width="1.25">
+    <rect x="10" y="10" width="430" height="64" rx="6"/>
+    <rect x="470" y="10" width="280" height="64" rx="6"/>
+    <rect x="10" y="190" width="365" height="306" rx="6"/>
+    <rect x="395" y="190" width="355" height="220" rx="6"/>
+    <rect x="470" y="440" width="280" height="56" rx="6"/>
+  </g>
+  <g class="infra-part">
+    <rect x="26" y="270" width="160" height="36" rx="4"/>
+    <rect x="199" y="270" width="160" height="36" rx="4"/>
+    <rect x="26" y="314" width="160" height="36" rx="4"/>
+    <rect x="199" y="314" width="160" height="36" rx="4"/>
+    <rect x="26" y="358" width="160" height="36" rx="4"/>
+    <rect x="199" y="358" width="160" height="36" rx="4"/>
+    <rect x="411" y="270" width="155" height="36" rx="4"/>
+    <rect x="578" y="270" width="156" height="36" rx="4"/>
+    <rect x="411" y="314" width="155" height="36" rx="4"/>
+    <rect x="578" y="314" width="156" height="36" rx="4"/>
+  </g>
+  <g class="infra-aux" stroke-dasharray="4 4">
+    <rect x="26" y="430" width="333" height="50" rx="4"/>
+    <rect x="411" y="358" width="323" height="36" rx="4"/>
+  </g>
+  <g class="infra-https" stroke-width="2">
+    <line x1="220" y1="74" x2="220" y2="182"/>
+    <line x1="430" y1="74" x2="430" y2="182"/>
+    <polygon points="214,180 226,180 220,190" stroke="none"/>
+    <polygon points="424,180 436,180 430,190" stroke="none"/>
+  </g>
+  <g class="infra-mail" stroke-width="1.5">
+    <line x1="640" y1="84" x2="640" y2="180" stroke-dasharray="6 4"/>
+    <polygon points="634,84 646,84 640,74" stroke="none"/>
+    <polygon points="634,180 646,180 640,190" stroke="none"/>
+  </g>
+  <g class="infra-ssh" stroke-width="2.25" stroke-linecap="round">
+    <line x1="610" y1="440" x2="610" y2="422" stroke-dasharray="0.1 6"/>
+    <line x1="470" y1="468" x2="387" y2="468" stroke-dasharray="0.1 6"/>
+    <polygon points="604,420 616,420 610,410" stroke="none"/>
+    <polygon points="385,462 385,474 375,468" stroke="none"/>
+  </g>
+  <g fill="currentColor" font-size="14">
+    <g font-size="16" font-weight="600">
+      <text x="26" y="37">Utenti</text>
+      <text x="486" y="37">Posta</text>
+      <text x="26" y="216">Server dei servizi</text>
+      <text x="411" y="216">Akamai Cloud VPS</text>
+      <text x="486" y="463">Admin (io)</text>
+    </g>
+    <text x="26" y="121" font-size="15" font-weight="600">Akamai Cloud DNS</text>
+    <g class="infra-muted">
+      <text x="26" y="59">Io, famiglia, giocatori di GdR, proprietari dei siti, pubblico</text>
+      <text x="486" y="59">Altri server di posta, le mie app</text>
+      <text x="26" y="139">nomi di tutti i miei domini</text>
+      <text x="26" y="237">Macchina privata, IP fisso</text>
+      <text x="26" y="255">Debian · Apache come reverse proxy · Let’s Encrypt</text>
+      <text x="411" y="237">Server privato virtuale</text>
+      <text x="411" y="255">Debian · Apache come reverse proxy · Let’s Encrypt</text>
+      <text x="40" y="450">Backup: un secondo disco nella stessa macchina,</text>
+      <text x="40" y="468">e una copia via rete su un’altra macchina</text>
+      <text x="425" y="381">Backup: servizio di backup di Akamai Cloud</text>
+      <text x="486" y="484">SSH solo con chiavi, niente password</text>
+    </g>
+    <text x="40" y="293">Nextcloud</text>
+    <text x="213" y="293">Vaultwarden</text>
+    <text x="40" y="337">SilverBullet</text>
+    <text x="213" y="337">Foundry VTT</text>
+    <text x="40" y="381">Siti WordPress</text>
+    <text x="213" y="381">Blog statico</text>
+    <text x="425" y="293">Questo sito</text>
+    <text x="592" y="293">Posta</text>
+    <text x="425" y="337">fail2ban</text>
+    <text x="592" y="337">SnappyMail</text>
+    <g class="infra-blue">
+      <text x="228" y="174">HTTPS</text>
+      <text x="438" y="174">HTTPS</text>
+    </g>
+    <text x="632" y="174" text-anchor="end">Posta, senza relay</text>
+    <g class="infra-muted">
+      <text x="618" y="431">SSH</text>
+      <text x="408" y="460">SSH</text>
+    </g>
+  </g>
+</svg>
+<svg class="infra-narrow" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 665" role="img" aria-labelledby="infra-narrow-title infra-narrow-desc">
+  <title id="infra-narrow-title">Architettura dei miei due server</title>
+  <desc id="infra-narrow-desc">Gli utenti e la posta risolvono i nomi tramite il DNS su Akamai Cloud, che gestisce tutti i miei domini, poi si collegano direttamente a uno dei due server. Gli utenti raggiungono entrambi i server via HTTPS. Entrambi i server usano Debian, con Apache come reverse proxy e certificati TLS di Let’s Encrypt. Il server dei servizi è una macchina privata con IP fisso. Ospita Nextcloud, Vaultwarden, SilverBullet, Foundry VTT, siti WordPress e un blog statico, e fa il backup su un secondo disco nella stessa macchina e, via rete, su un’altra macchina. Il VPS è un server privato virtuale su Akamai Cloud, ex Linode. Ospita questo sito e la mia posta: Postfix e Dovecot scambiano la posta direttamente con gli altri server, senza relay, con SPF, DKIM e DMARC, e SnappyMail fa da webmail con il proprio utente. fail2ban blocca gli indirizzi IP dopo accessi falliti. Il backup del VPS è fatto dal servizio di backup di Akamai Cloud. Amministro entrambi i server via SSH, solo con chiavi.</desc>
+  <rect class="infra-aux" x="6" y="100" width="328" height="46" rx="6" stroke-dasharray="4 4"/>
+  <g class="infra-frame" stroke-width="1.25">
+    <rect x="6" y="8" width="194" height="74" rx="6"/>
+    <rect x="212" y="8" width="122" height="74" rx="6"/>
+    <rect x="6" y="190" width="159" height="379" rx="6"/>
+    <rect x="175" y="190" width="159" height="299" rx="6"/>
+    <rect x="6" y="601" width="328" height="56" rx="6"/>
+  </g>
+  <g class="infra-part">
+    <rect x="14" y="284" width="143" height="26" rx="4"/>
+    <rect x="14" y="315" width="143" height="26" rx="4"/>
+    <rect x="14" y="346" width="143" height="26" rx="4"/>
+    <rect x="14" y="377" width="143" height="26" rx="4"/>
+    <rect x="14" y="408" width="143" height="26" rx="4"/>
+    <rect x="14" y="439" width="143" height="26" rx="4"/>
+    <rect x="183" y="284" width="143" height="26" rx="4"/>
+    <rect x="183" y="315" width="143" height="26" rx="4"/>
+    <rect x="183" y="346" width="143" height="26" rx="4"/>
+    <rect x="183" y="377" width="143" height="26" rx="4"/>
+  </g>
+  <g class="infra-aux" stroke-dasharray="4 4">
+    <rect x="14" y="477" width="143" height="80" rx="4"/>
+    <rect x="183" y="415" width="143" height="62" rx="4"/>
+  </g>
+  <g class="infra-https" stroke-width="2">
+    <line x1="152" y1="82" x2="152" y2="182"/>
+    <line x1="188" y1="82" x2="188" y2="182"/>
+    <polygon points="146,180 158,180 152,190" stroke="none"/>
+    <polygon points="182,180 194,180 188,190" stroke="none"/>
+  </g>
+  <g class="infra-mail" stroke-width="1.5">
+    <line x1="290" y1="92" x2="290" y2="180" stroke-dasharray="6 4"/>
+    <polygon points="284,92 296,92 290,82" stroke="none"/>
+    <polygon points="284,180 296,180 290,190" stroke="none"/>
+  </g>
+  <g class="infra-ssh" stroke-width="2.25" stroke-linecap="round">
+    <line x1="86" y1="601" x2="86" y2="581" stroke-dasharray="0.1 6"/>
+    <line x1="254" y1="601" x2="254" y2="501" stroke-dasharray="0.1 6"/>
+    <polygon points="80,579 92,579 86,569" stroke="none"/>
+    <polygon points="248,499 260,499 254,489" stroke="none"/>
+  </g>
+  <g fill="currentColor" font-size="13">
+    <g font-size="15" font-weight="600">
+      <text x="18" y="31">Utenti</text>
+      <text x="224" y="31">Posta</text>
+      <text x="18" y="214">Server dei servizi</text>
+      <text x="187" y="214">Akamai Cloud VPS</text>
+      <text x="18" y="624">Admin (io)</text>
+    </g>
+    <text x="16" y="120" font-size="14" font-weight="600">Akamai Cloud DNS</text>
+    <g class="infra-muted">
+      <text x="18" y="52">Io, famiglia, giocatori GdR,</text>
+      <text x="18" y="70">proprietari dei siti, pubblico</text>
+      <text x="224" y="52">Altri server,</text>
+      <text x="224" y="70">le mie app</text>
+      <text x="16" y="137">tutti i miei domini</text>
+      <text x="18" y="234">Privata, IP fisso</text>
+      <text x="18" y="252">Debian · Apache</text>
+      <text x="18" y="270">Let’s Encrypt TLS</text>
+      <text x="187" y="234">Server privato virtuale</text>
+      <text x="187" y="252">Debian · Apache</text>
+      <text x="187" y="270">Let’s Encrypt TLS</text>
+      <text x="24" y="495">Backup:</text>
+      <text x="24" y="513">secondo disco e</text>
+      <text x="24" y="531">un’altra macchina</text>
+      <text x="24" y="549">in rete</text>
+      <text x="193" y="433">Backup:</text>
+      <text x="193" y="451">servizio di backup</text>
+      <text x="193" y="469">di Akamai Cloud</text>
+      <text x="18" y="644">SSH solo con chiavi, niente password</text>
+    </g>
+    <text x="24" y="302">Nextcloud</text>
+    <text x="24" y="333">Vaultwarden</text>
+    <text x="24" y="364">SilverBullet</text>
+    <text x="24" y="395">Foundry VTT</text>
+    <text x="24" y="426">Siti WordPress</text>
+    <text x="24" y="457">Blog statico</text>
+    <text x="193" y="302">Questo sito</text>
+    <text x="193" y="333">Posta</text>
+    <text x="193" y="364">SnappyMail</text>
+    <text x="193" y="395">fail2ban</text>
+    <text class="infra-blue" x="144" y="172" text-anchor="end">HTTPS</text>
+    <g text-anchor="end">
+      <text x="282" y="164">Posta,</text>
+      <text x="282" y="180">senza relay</text>
+    </g>
+    <g class="infra-muted">
+      <text x="94" y="590">SSH</text>
+      <text x="262" y="561">SSH</text>
+    </g>
+  </g>
+</svg>
+</figure>
+<h2 id="servers">I due server</h2>
+<p>Entrambi i server usano Debian, con Apache come reverse proxy e certificati TLS di Let’s Encrypt, gestiti con <code>certbot</code>. Entrambi hanno un firewall, gestito con <code>ufw</code>.</p>
+<p><strong>Server dei servizi.</strong> Una macchina privata con IP fisso. Ogni servizio gira nel modo più adatto: Nextcloud e i siti WordPress come installazioni native dietro Apache, Vaultwarden e SilverBullet con <code>docker compose</code>, Foundry VTT come servizio <code>systemd</code> con il proprio utente, e il blog come file statici. I backup vanno regolarmente su un secondo disco nella macchina e, via rete, su un’altra macchina. Entrambe le copie restano in sede, quindi i backup off-site sono nella roadmap.</p>
+<p><strong>VPS.</strong> Un server privato virtuale su Akamai Cloud. Ospita questo sito e la mia posta. La posta gira con Postfix e Dovecot dai pacchetti Debian ed è inviata direttamente, senza relay esterni. SPF, DKIM e DMARC sono configurati. La policy DMARC è <code>p=reject</code>, e leggo i report aggregati. La webmail è SnappyMail, un client leggero e open source, installato dal repository Debian di SnappyMail e aggiornato con <code>apt</code>. Gira in un proprio pool PHP-FPM con un utente dedicato e non privilegiato, ed è l’unico sito sul VPS con PHP attivo. Dovecot applica i filtri Sieve alla consegna; li modifico dalla webmail tramite ManageSieve, raggiungibile solo dal server stesso. Il pannello di amministrazione della webmail è protetto con autenticazione a due fattori (TOTP). <code>fail2ban</code> blocca gli indirizzi IP dopo ripetuti accessi falliti a SSH, Postfix, Dovecot e alla webmail; i blocchi per accessi falliti alla webmail chiudono solo le porte web, mai SSH. Il backup del VPS è fatto dal servizio di backup di Akamai Cloud.</p>
+<h2 id="services">Servizi</h2>
+<div class="infra-table" role="region" aria-label="Servizi" tabindex="0">
+<table>
+<thead>
+<tr>
+<th>Servizio</th>
+<th>Funzionamento</th>
+<th>Usato da</th>
+<th>Dal</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Questo sito</strong> Sito personale e portfolio</td>
+<td>Build 11ty, deploy via webhook</td>
+<td>Tu, adesso</td>
+<td>2020</td>
+</tr>
+<tr>
+<td><strong>Nextcloud</strong> Sincronizzazione e condivisione di file</td>
+<td>Installazione nativa dietro Apache</td>
+<td>Me e la mia famiglia</td>
+<td>2021</td>
+</tr>
+<tr>
+<td><strong>Posta</strong> Posta per dimonte.me</td>
+<td>Postfix e Dovecot dai pacchetti Debian, senza relay esterni</td>
+<td>Me</td>
+<td>2022</td>
+</tr>
+<tr>
+<td><strong>Foundry VTT</strong> Tavolo da gioco virtuale</td>
+<td>Servizio <code>systemd</code> con il proprio utente</td>
+<td>Me e i miei giocatori di GdR</td>
+<td>2023</td>
+</tr>
+<tr>
+<td><strong>Siti WordPress</strong> Siti web per altre persone e organizzazioni</td>
+<td>Installazione nativa dietro Apache</td>
+<td>I loro proprietari</td>
+<td>2025</td>
+</tr>
+<tr>
+<td><strong>Blog statico</strong> Il mio blog</td>
+<td>Build 11ty, deploy via webhook</td>
+<td>Il pubblico</td>
+<td>2025</td>
+</tr>
+<tr>
+<td><strong>Vaultwarden</strong> Password manager</td>
+<td><code>docker compose</code></td>
+<td>Me e la mia famiglia</td>
+<td>2025</td>
+</tr>
+<tr>
+<td><strong>SilverBullet</strong> Note personali</td>
+<td><code>docker compose</code></td>
+<td>Me</td>
+<td>2026</td>
+</tr>
+<tr>
+<td><strong>SnappyMail</strong> Webmail su webmail.dimonte.me</td>
+<td>Pool PHP-FPM con il proprio utente, dal repository Debian di SnappyMail</td>
+<td>Me</td>
+<td>2026</td>
+</tr>
+</tbody>
+</table>
+</div>
+<h2 id="roadmap">Roadmap</h2>
+<ul>
+<li>Backup off-site cifrati.</li>
+<li>Monitoraggio e allarmi.</li>
+<li>Configurazione come codice con Ansible, per poter ricostruire da zero ciascuno dei due server.</li>
+<li>Decidere se alcuni servizi debbano stare dietro una VPN WireGuard, senza rendere l’accesso più difficile a chi li usa.</li>
+<li>Gestire il DNS in self-hosting, quando l’attuale configurazione si sarà dimostrata affidabile.</li>
+</ul>
+
+      </article>
+
+      <footer><span>Daniele Dimonte <span class="accent">/</span> Curiosity is key</span>
+        <a href="mailto:daniele@dimonte.me">daniele@dimonte.me ↗</a>
+      </footer>
+    </main>
+  </body>
+</html>

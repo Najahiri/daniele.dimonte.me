@@ -1,0 +1,69 @@
+---
+layout: base.njk
+---
+{% from "entry.njk" import heading %}
+
+<h1>{{ pageName }}</h1>
+
+<h2 class="section_title" id="{{ "publications" | t(pageLanguage) | slugify }}">{{ "publications" | t(pageLanguage) }}</h2>
+
+{% for publication in publications %}
+  {% set byline -%}
+    {{ publication.authors | replace("D. Dimonte", "<b>D. Dimonte</b>") | safe }} · {{ publication.citation | safe }}
+  {%- endset %}
+  <div class="entry_row publication">
+    <input id="{{ publication.id }}" type="checkbox"/>
+    <label for="{{ publication.id }}" class="entry accordion">
+      {{ heading(publication.year, publication.title, byline | safe) }}
+    </label>
+
+    <div class="accordion_content entry_body">
+      <p>{{ publication.abstract | safe }}</p>
+
+      <p class="links">
+        <a href="/documents/academia/publications/{{ publication.pdf }}" target="_blank">PDF ↗</a>
+        <a href="{{ publication.doi }}" target="_blank">DOI ↗</a>
+      </p>
+    </div>
+  </div>
+{% endfor %}
+
+<h2 class="section_title" id="{{ "teaching" | t(pageLanguage) | slugify }}">{{ "teaching" | t(pageLanguage) }}</h2>
+
+{% for course in teaching %}
+  <div class="entry_row">
+    <div class="entry">
+      {{ heading(course.start | period(course.end, pageLanguage), course.title, (course.role | localize(pageLanguage)) ~ " · " ~ (course.place | localize(pageLanguage))) }}
+    </div>
+
+    {% if course.exercises %}
+      <div class="entry_body">
+        <p class="links">
+          <a href="/{{ pageLanguage }}/academia/{{ course.exercises }}.html">{{ "downloads" | t(pageLanguage) }} ↗</a>
+        </p>
+      </div>
+    {% endif %}
+  </div>
+{% endfor %}
+
+<h2 class="section_title" id="{{ "presentations" | t(pageLanguage) | slugify }}">{{ "presentations" | t(pageLanguage) }}</h2>
+
+{% for talk in talks %}
+  <div class="entry_row">
+    <div class="entry">
+      {{ heading(talk.date | period(null, pageLanguage), talk.event, talk.place | localize(pageLanguage)) }}
+    </div>
+
+    <div class="entry_body">
+      <p>
+        {{ talk.kind | t(pageLanguage) }}: {{ "quoteOpen" | t(pageLanguage) }}{{ talk.title }}{{ "quoteClose" | t(pageLanguage) }}
+      </p>
+
+      {% if talk.link %}
+        <p class="links">
+          <a href="{{ talk.link }}">{{ "downloads" | t(pageLanguage) }} ↗</a>
+        </p>
+      {% endif %}
+    </div>
+  </div>
+{% endfor %}

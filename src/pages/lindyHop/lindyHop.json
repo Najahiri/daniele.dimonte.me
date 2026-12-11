@@ -1,0 +1,6 @@
+{
+  "layout": "base.njk",
+  "title": "lindyHop",
+  "tags": "subMenuItem",
+  "menuOrder": 2
+}

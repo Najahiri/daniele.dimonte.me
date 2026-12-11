@@ -1,0 +1,181 @@
+{
+  "headline": {
+    "de": ["Mathematiker (PhD)", "Softwareentwickler · Data Scientist"],
+    "en": ["Mathematician (PhD)", "Software Developer · Data Scientist"],
+    "it": ["Matematico (PhD)", "Sviluppatore software · Data Scientist"]
+  },
+  "motto": {
+    "de": "Curiosity is key",
+    "en": "Curiosity is key",
+    "it": "Curiosity is key"
+  },
+  "cvPdf": {
+    "de": "/documents/Dimonte - Lebenslauf.pdf",
+    "en": "/documents/Dimonte - Curriculum.pdf",
+    "it": "/documents/Dimonte - CV.pdf"
+  },
+  "menu": {
+    "de": "Menü",
+    "en": "Menu",
+    "it": "Menu"
+  },
+  "menuWork": {
+    "de": "Arbeit & Forschung",
+    "en": "Work & research",
+    "it": "Lavoro & ricerca"
+  },
+  "menuBeyond": {
+    "de": "Abseits der Arbeit",
+    "en": "Beyond work",
+    "it": "Oltre il lavoro"
+  },
+  "anotherAnimalFact": {
+    "de": "Noch ein Tierfakt",
+    "en": "Another animal fact",
+    "it": "Un’altra curiosità"
+  },
+  "factSource": {
+    "de": "Quelle",
+    "en": "Source",
+    "it": "Fonte"
+  },
+  "watchFactVideo": {
+    "de": "Video ansehen",
+    "en": "Watch video",
+    "it": "Guarda il video"
+  },
+  "present": {
+    "de": "heute",
+    "en": "present",
+    "it": "oggi"
+  },
+  "publications": {
+    "de": "Publikationen",
+    "en": "Publications",
+    "it": "Pubblicazioni"
+  },
+  "teaching": {
+    "de": "Lehrtätigkeiten",
+    "en": "Teaching Assistance",
+    "it": "Insegnamento"
+  },
+  "presentations": {
+    "de": "Präsentationen",
+    "en": "Presentations",
+    "it": "Presentazioni"
+  },
+  "downloads": {
+    "de": "Downloads",
+    "en": "Downloads",
+    "it": "Download"
+  },
+  "thesis": {
+    "de": "Schlussarbeit:",
+    "en": "Thesis:",
+    "it": "Tesi:"
+  },
+  "advisor": {
+    "de": "Betreuer:",
+    "en": "Advisor:",
+    "it": "Relatore:"
+  },
+  "exercisesInEnglish": {
+    "de": "Beachte: Der Text und die Lösungen der Übungen sind auf Englisch.",
+    "it": "Nota: Il testo e le soluzioni degli esercizi sono scritti in inglese."
+  },
+  "fullSheet": {
+    "de": "Einzigartiges Blatt (alle Übungen)",
+    "en": "Unique Sheet (all execises)",
+    "it": "Foglio unico (contiene tutti gli esercizi)"
+  },
+  "exerciseSheet": {
+    "de": "Übungsblatt",
+    "en": "Exercise Sheet",
+    "it": "Foglio degli esercizi"
+  },
+  "solutions": {
+    "de": "Lösungen",
+    "en": "Solutions",
+    "it": "Soluzioni"
+  },
+  "tech": {
+    "de": "Technologien",
+    "en": "Tech",
+    "it": "Tecnologie"
+  },
+  "skills": {
+    "de": "Kenntnisse",
+    "en": "Skills",
+    "it": "Competenze"
+  },
+  "languages": {
+    "de": "Sprachen",
+    "en": "Languages",
+    "it": "Lingue"
+  },
+  "talk": {
+    "de": "Vortrag",
+    "en": "Contributed talk",
+    "it": "Relazione"
+  },
+  "invited": {
+    "de": "Eingeladener Seminarvortrag",
+    "en": "Invited seminar",
+    "it": "Seminario su invito"
+  },
+  "poster": {
+    "de": "Poster",
+    "en": "Poster",
+    "it": "Poster"
+  },
+  "defence": {
+    "de": "Doktoratsverteidigung",
+    "en": "PhD defence",
+    "it": "Discussione della tesi di dottorato"
+  },
+  "quoteOpen": {
+    "de": "„",
+    "en": "“",
+    "it": "“"
+  },
+  "quoteClose": {
+    "de": "“",
+    "en": "”",
+    "it": "”"
+  },
+  "notFoundTitle": {
+    "de": "Seite nicht gefunden",
+    "en": "Page Not Found",
+    "it": "Pagina non trovata"
+  },
+  "notFoundHeader": {
+    "de": "Hoppla! Fehler 404",
+    "en": "Oops! Error 404",
+    "it": "Oops! Errore 404"
+  },
+  "notFoundMessage": {
+    "de": "Diese Seite hat sich wohl im Nebel verirrt: Entweder existiert sie nicht, oder sie wurde verschoben.",
+    "en": "This page seems to have got lost in the fog: either it doesn’t exist or it has been moved.",
+    "it": "Questa pagina sembra essersi persa nella nebbia: forse non esiste o è stata spostata."
+  },
+  "notFoundImageAlt": {
+    "de": "Ein Dachrand vor einer dichten grauen Nebelwand, sonst ist nichts zu sehen.",
+    "en": "The edge of a rooftop in front of a thick wall of grey fog, with nothing else in sight.",
+    "it": "Il bordo di un tetto davanti a un muro di nebbia grigia, senza nient’altro in vista."
+  },
+  "notFoundImageCaption": {
+    "de": "Triest an einem nebligen Tag. Ich schwöre, dahinter liegt eine Stadt.",
+    "en": "Trieste on a foggy day. I promise there is a city back there.",
+    "it": "Trieste in una giornata di nebbia. Giuro che lì dietro c’è una città."
+  },
+  "backHome": {
+    "de": "Zur Startseite",
+    "en": "Back to Home",
+    "it": "Torna alla Home"
+  },
+  "numbers": {
+    "de": ["null", "eins", "zwei", "drei", "vier", "fünf", "sechs", "sieben", "acht", "neun", "zehn", "elf", "zwölf"],
+    "en": ["zero", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten", "eleven", "twelve"],
+    "it": ["zero", "uno", "due", "tre", "quattro", "cinque", "sei", "sette", "otto", "nove", "dieci", "undici", "dodici"]
+  }
+}

@@ -1,0 +1,128 @@
+# Labels of the architecture diagram on the infrastructure page, one block per language.
+# The drawings are src/_includes/infra-diagram-wide.svg (wide screens) and infra-diagram-narrow.svg (phones);
+# names that are the same in every language (Nextcloud, SnappyMail, HTTPS, SSH, ...) are written there.
+# A list is a label on several lines, one item per line.
+# The boxes have fixed sizes: after changing a label, check the page on a phone and on a wide screen.
+
+en:
+  title: Architecture of my two servers
+  desc: >-
+    Users and mail traffic look up names in DNS at Akamai Cloud, which serves all my domains, then connect
+    directly to one of two servers. Users reach both servers over HTTPS. Both servers run Debian, with Apache
+    as the reverse proxy and TLS certificates from Let’s Encrypt. The services server is a private machine
+    with a fixed IP. It hosts Nextcloud, Vaultwarden, SilverBullet, Foundry VTT, WordPress sites and a static
+    blog, and backs up to a second drive in the same machine and over the network to another machine. The VPS
+    is a virtual private server at Akamai Cloud, formerly Linode. It hosts this website and my mail: Postfix
+    and Dovecot, exchanging mail directly with other mail servers with no relay, authenticated with SPF, DKIM
+    and DMARC, and SnappyMail as webmail, under its own user. fail2ban bans IP addresses after failed logins.
+    The VPS is backed up by Akamai Cloud’s backup service. I administer both servers over SSH with keys only.
+  users: Users
+  mail: Mail
+  servicesServer: Services server
+  website: This website
+  admin: Admin (me)
+  adminSub: Key-only SSH, no password login
+  wordpress: WordPress sites
+  staticBlog: Static blog
+  wide:
+    usersSub: Me, my family, my RPG players, site owners and the public
+    mailSub: Other mail servers, my mail apps
+    dnsSub: names for all my domains
+    privateSub: Private machine, fixed IP
+    stack: Debian · Apache reverse proxy · Let’s Encrypt
+    vpsSub: Virtual private server
+    backupLocal: ["Backups: a second drive in the same machine,", "and a copy over the network to another machine"]
+    backupVps: "Backups: Akamai Cloud backup service"
+    mailLine: Mail, no relay
+  narrow:
+    usersSub: ["Me, family, RPG players,", "site owners, public"]
+    mailSub: ["Other servers,", "my mail apps"]
+    dnsSub: all my domains
+    privateSub: Private, fixed IP
+    vpsSub: Virtual private server
+    backupLocal: ["Backups:", "second drive and", "another machine", "on the network"]
+    backupVps: ["Backups:", "Akamai Cloud", "backup service"]
+    mailLine: ["Mail,", "no relay"]
+
+de:
+  title: Architektur meiner zwei Server
+  desc: >-
+    Benutzer und E-Mail-Verkehr schlagen Namen im DNS bei Akamai Cloud nach, das alle meine Domains verwaltet,
+    und verbinden sich dann direkt mit einem der zwei Server. Benutzer erreichen beide Server über HTTPS. Beide
+    Server laufen mit Debian, mit Apache als Reverse Proxy und TLS-Zertifikaten von Let’s Encrypt. Der
+    Dienste-Server ist ein privater Rechner mit fester IP. Er hostet Nextcloud, Vaultwarden, SilverBullet,
+    Foundry VTT, WordPress-Websites und einen statischen Blog und sichert auf eine zweite Festplatte im selben
+    Rechner und über das Netzwerk auf einen anderen Rechner. Der VPS ist ein virtueller privater Server bei
+    Akamai Cloud, ehemals Linode. Er hostet diese Website und meine E-Mail: Postfix und Dovecot tauschen
+    E-Mails direkt und ohne Relay mit anderen Mailservern aus, authentifiziert mit SPF, DKIM und DMARC, und
+    SnappyMail läuft als Webmail unter einem eigenen Benutzer. fail2ban sperrt IP-Adressen nach Fehlanmeldungen.
+    Der VPS wird über den Backup-Dienst von Akamai Cloud gesichert. Ich verwalte beide Server über SSH, nur mit
+    Schlüsseln.
+  users: Benutzer
+  mail: E-Mail
+  servicesServer: Dienste-Server
+  website: Diese Website
+  admin: Admin (ich)
+  adminSub: SSH nur mit Schlüssel, ohne Passwort
+  wordpress: WordPress-Websites
+  staticBlog: Statischer Blog
+  wide:
+    usersSub: Ich, Familie, Rollenspieler, Website-Inhaber und Besucher
+    mailSub: Andere Mailserver, meine Mail-Apps
+    dnsSub: Namen aller meiner Domains
+    privateSub: Privater Rechner, feste IP
+    stack: Debian · Apache als Reverse Proxy · Let’s Encrypt
+    vpsSub: Virtueller privater Server
+    backupLocal: ["Backups: zweite Festplatte im selben Rechner,", "und übers Netzwerk auf einen anderen Rechner"]
+    backupVps: "Backups: Backup-Dienst von Akamai Cloud"
+    mailLine: E-Mail, ohne Relay
+  narrow:
+    usersSub: ["Ich, Familie, Rollenspieler,", "Website-Inhaber, Besucher"]
+    mailSub: ["Andere Server,", "meine Mail-Apps"]
+    dnsSub: alle meine Domains
+    privateSub: Privat, feste IP
+    vpsSub: Virtueller Server
+    backupLocal: ["Backups:", "zweite Festplatte", "und ein Rechner", "im Netzwerk"]
+    backupVps: ["Backups:", "Backup-Dienst von", "Akamai Cloud"]
+    mailLine: ["E-Mail,", "ohne Relay"]
+
+it:
+  title: Architettura dei miei due server
+  desc: >-
+    Gli utenti e la posta risolvono i nomi tramite il DNS su Akamai Cloud, che gestisce tutti i miei domini,
+    poi si collegano direttamente a uno dei due server. Gli utenti raggiungono entrambi i server via HTTPS.
+    Entrambi i server usano Debian, con Apache come reverse proxy e certificati TLS di Let’s Encrypt. Il server
+    dei servizi è una macchina privata con IP fisso. Ospita Nextcloud, Vaultwarden, SilverBullet, Foundry VTT,
+    siti WordPress e un blog statico, e fa il backup su un secondo disco nella stessa macchina e, via rete, su
+    un’altra macchina. Il VPS è un server privato virtuale su Akamai Cloud, ex Linode. Ospita questo sito e la
+    mia posta: Postfix e Dovecot scambiano la posta direttamente con gli altri server, senza relay, con SPF, DKIM
+    e DMARC, e SnappyMail fa da webmail con il proprio utente. fail2ban blocca gli indirizzi IP dopo accessi
+    falliti. Il backup del VPS è fatto dal servizio di backup di Akamai Cloud. Amministro entrambi i server via
+    SSH, solo con chiavi.
+  users: Utenti
+  mail: Posta
+  servicesServer: Server dei servizi
+  website: Questo sito
+  admin: Admin (io)
+  adminSub: SSH solo con chiavi, niente password
+  wordpress: Siti WordPress
+  staticBlog: Blog statico
+  wide:
+    usersSub: Io, famiglia, giocatori di GdR, proprietari dei siti, pubblico
+    mailSub: Altri server di posta, le mie app
+    dnsSub: nomi di tutti i miei domini
+    privateSub: Macchina privata, IP fisso
+    stack: Debian · Apache come reverse proxy · Let’s Encrypt
+    vpsSub: Server privato virtuale
+    backupLocal: ["Backup: un secondo disco nella stessa macchina,", "e una copia via rete su un’altra macchina"]
+    backupVps: "Backup: servizio di backup di Akamai Cloud"
+    mailLine: Posta, senza relay
+  narrow:
+    usersSub: ["Io, famiglia, giocatori GdR,", "proprietari dei siti, pubblico"]
+    mailSub: ["Altri server,", "le mie app"]
+    dnsSub: tutti i miei domini
+    privateSub: Privata, IP fisso
+    vpsSub: Server privato virtuale
+    backupLocal: ["Backup:", "secondo disco e", "un’altra macchina", "in rete"]
+    backupVps: ["Backup:", "servizio di backup", "di Akamai Cloud"]
+    mailLine: ["Posta,", "senza relay"]

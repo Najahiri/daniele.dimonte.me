@@ -1,0 +1,30 @@
+---
+layout: base.njk
+---
+
+<h1>{{ pageName }}</h1>
+
+{% if "exercisesInEnglish" | t(pageLanguage) %}
+  <p class="note">{{ "exercisesInEnglish" | t(pageLanguage) }}</p>
+{% endif %}
+
+{% if credits %}
+  <p>{{ credits | localize(pageLanguage) }}</p>
+{% endif %}
+
+<ul class="download_list">
+  {% for sheet in course | exerciseSheets %}
+    <li>
+      <a href="{{ sheet.url }}">
+        {%- if sheet.number -%}
+          {{ "exerciseSheet" | t(pageLanguage) }} {{ sheet.number }}
+        {%- else -%}
+          {{ "fullSheet" | t(pageLanguage) }}
+        {%- endif %} ↗
+      </a>
+      {% if sheet.solution %}
+        <a class="solution" href="{{ sheet.solution }}">{{ "solutions" | t(pageLanguage) }} ↗</a>
+      {% endif %}
+    </li>
+  {% endfor %}
+</ul>

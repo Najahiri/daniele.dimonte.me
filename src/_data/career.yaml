@@ -1,0 +1,257 @@
+# Career page. Sections and entries are shown in the order of this file.
+# Text that differs per language is written as {de, en, it}; a plain value is used for all languages.
+# start / end: "YYYY-MM" (or "YYYY"); end: now for a current position, no end for a single date.
+# title | place is the heading of the entry; note (grey, under the heading), description (HTML),
+# thesis (pdf: a file in /documents/career/) and tech (grey line at the end) are optional.
+- title:
+    de: Softwareentwicklung
+    en: Software Development
+    it: Sviluppo Software
+  entries:
+
+    - id: mylifediabetescare
+      start: 2026-02
+      end: now
+      title:
+        de: Data Scientist
+        en: Data Scientist
+        it: Data Scientist
+      place: mylife Diabetescare, Burgdorf
+      note:
+        de: Innovationsteam · befristete Projektstelle über BNF (Universität Bern)
+        en: Innovation team · fixed-term project position via BNF (University of Bern)
+        it: Team innovazione · posizione a tempo determinato tramite BNF (Università di Berna)
+      link: https://www.mylife-diabetescare.com/
+      description:
+        de: |-
+          <p>Eintritt in das Innovationsteam im Bereich Medizintechnik mit dem Fokus auf die <b>mathematische Modellierung</b> physiologischer Prozesse zur Optimierung der Diabetestherapie.</p>
+          <p>Im Rahmen dieses Projekts verantwortete ich die <b>Implementierung eines mathematischen Modells</b>, welches den komplexen Prozess der Insulinabsorption simuliert. Basierend auf einer umfassenden Literaturrecherche entwickle ich ein Modell-Konzept, das präzise auf die Anforderungen der vorhandenen Datensätze zugeschnitten ist, und setze dieses technisch um.</p>
+          <p>Ein wesentlicher Bestandteil meiner aktuellen Tätigkeit ist die Entwicklung eines <b>intelligenten Okklusionsalarm-Algorithmus</b>. Durch die Verknüpfung des Modells mit praktischen Datenanalysen ermögliche ich eine zuverlässige Erkennung von Flussstörungen im Insulinsystem, um die Patientensicherheit und Therapiequalität nachhaltig zu erhöhen.</p>
+          <p>Diese Rolle bietet mir die Gelegenheit, in einem interdisziplinären Umfeld an der Schnittstelle zwischen Datenwissenschaft und Biomedizin zu arbeiten. Dabei vertiefe ich meine Kenntnisse in der <b>Validierung komplexer Modelle</b> unter realen Bedingungen und erwerbe wertvolle Expertise in der Entwicklung innovativer Lösungen für die Medizintechnik.</p>
+        en: |-
+          <p>Joining the medical technology innovation team with a focus on the <b>mathematical modeling</b> of physiological processes to optimize diabetes therapy.</p>
+          <p>Within the scope of this project, I am responsible for the <b>implementation of a mathematical model</b> that simulates the complex process of insulin absorption. Based on extensive literature research, I am developing a model concept tailored precisely to the requirements of the existing datasets and executing its technical implementation.</p>
+          <p>A key component of my current role is the development of an <b>intelligent occlusion alarm algorithm</b>. By linking the model with practical data analysis, I enable the reliable detection of flow disturbances in the insulin system to sustainably increase patient safety and therapy quality.</p>
+          <p>This role offers me the opportunity to work in an interdisciplinary environment at the intersection of data science and biomedicine. In doing so, I am deepening my knowledge in the <b>validation of complex models</b> under real-world conditions and acquiring valuable expertise in developing innovative solutions for the medical technology sector.</p>
+        it: |-
+          <p>Ingresso nel team di innovazione nel settore delle tecnologie mediche, con un focus sulla <b>modellazione matematica</b> dei processi fisiologici per l’ottimizzazione della terapia del diabete.</p>
+          <p>Nell’ambito di questo progetto, sono responsabile dell’<b>implementazione di un modello matematico</b> che simula il complesso processo di assorbimento dell’insulina. Sulla base di un’approfondita ricerca bibliografica, sviluppo un concetto di modello su misura per i requisiti dei set di dati esistenti e ne curo l’implementazione tecnica.</p>
+          <p>Un elemento essenziale della mia attuale attività è lo sviluppo di un <b>algoritmo intelligente per l’allarme di occlusione</b>. Collegando il modello all’analisi pratica dei dati, rendo possibile il rilevamento affidabile delle interruzioni di flusso nel sistema insulinico, al fine di aumentare in modo sostenibile la sicurezza del paziente e la qualità della terapia.</p>
+          <p>Questo ruolo mi offre l’opportunità di lavorare in un ambiente interdisciplinare all’intersezione tra scienza dei dati e biomedicina. In questo contesto, approfondisco le mie conoscenze nella <b>validazione di modelli complessi</b> in condizioni reali e acquisisco una preziosa esperienza nello sviluppo di soluzioni innovative per il settore med-tech.</p>
+      tech: Python, pytest, NumPy, SciPy, pandas, Jupyter, C
+
+    - id: softarchSR
+      start: 2025-03
+      end: 2025-06
+      title:
+        de: Systemarchitekt & Softwareentwickler
+        en: System Architect & Software Developer
+        it: Architetto di sistema e sviluppatore software
+      place:
+        de: Silberrücken AG, Bern
+        en: Silberrücken AG, Bern
+        it: Silberrücken AG, Berna
+      note:
+        de: Festanstellung · Kündigung aus wirtschaftlichen Gründen nach dem Wegfall der Kundenprojekte; die Silberrücken AG hat ihre Geschäftstätigkeit Anfang 2026 eingestellt
+        en: Permanent position · ended for economic reasons after the company lost its client projects; Silberrücken AG ceased operations in early 2026
+        it: Contratto a tempo indeterminato · concluso per motivi economici dopo la perdita dei progetti dei clienti; la Silberrücken AG ha cessato l’attività all’inizio del 2026
+      link: https://silberruecken.ch/
+      description:
+        de: |-
+          <p>Ich bin dem Team als <b>Systemarchitekt</b> beigetreten, um an der technischen Konzeption und Systemarchitektur mitzuwirken. Obwohl die Zusammenarbeit aufgrund kundenseitiger geschäftlicher Veränderungen vorzeitig endete, bot das Umfeld wertvolle Impulse für meine berufliche Weiterentwicklung.</p>
+          <p>Während meiner Zeit bei Silberrücken konzentrierte ich mich auf den Ausbau meiner <b>Full-Stack-Development</b>-Kenntnisse, insbesondere im Backend-Bereich mit <b>Kotlin</b> und <b>Spring</b>. Zudem sammelte ich praktische Erfahrungen in modernen Front-End-Grundlagen mit <b>11ty</b>.</p>
+          <p>Parallel zu meiner technischen Tätigkeit unterstützte ich die Analyse und Implementierung der Qualitätsmanagementnorm <b>ISO 9001:2015</b> und lernte dabei, Engineering-Workflows an internationalen Qualitätsstandards auszurichten.</p>
+          <p>Über die technische Entwicklung hinaus nahm ich an Soft-Skill-Schulungen teil, in denen ich mich mit den Prinzipien der <b>Theorie U</b> und Social Presencing Theater auseinandersetzte, um mein Verständnis für kollaborative und organisationale Prozesse zu vertiefen.</p>
+        en: |-
+          <p>Joined the team as a <b>System Architect</b> to contribute to technical design and system architecture. Although the collaboration was brief due to client-side business shifts, the experience provided a high-impact environment for professional growth.</p>
+          <p>During my time with Silberrücken, I focused on strengthening my <b>Full-Stack Development</b> skills, specifically within <b>Kotlin</b> and <b>Spring</b> backend environments. I also gained practical experience in modern front-end foundations using <b>11ty</b>.</p>
+          <p>Parallel to my technical work, I assisted in the study and implementation of <b>ISO 9001:2015</b> quality management standards, learning how to align engineering workflows with international quality benchmarks.</p>
+          <p>Beyond technical development, I actively participated in soft-skill training, exploring the principles of <b>Theory U</b> and Social Presencing Theater to enhance collaborative and organizational awareness.</p>
+        it: |-
+          <p>Sono entrato a far parte del team come <b>Architetto del Software</b> per contribuire alla progettazione tecnica e all’architettura di sistema. Sebbene la collaborazione sia stata breve a causa di cambiamenti aziendali lato cliente, l’esperienza ha rappresentato un’importante opportunità di crescita professionale.</p>
+          <p>Durante il mio percorso in Silberrücken, mi sono concentrato sul rafforzamento delle mie competenze nel <b>Full-Stack Development</b>, con particolare focus sugli ambienti backend <b>Kotlin</b> e <b>Spring</b>. Ho inoltre acquisito esperienza pratica nelle basi del front-end moderno utilizzando <b>11ty</b>.</p>
+          <p>Parallelamente all’attività tecnica, ho supportato lo studio e l’implementazione degli standard di gestione della qualità <b>ISO 9001:2015</b>, apprendendo come allineare i flussi di lavoro ingegneristici ai benchmark di qualità internazionali.</p>
+          <p>Oltre allo sviluppo tecnico, ho partecipato attivamente a percorsi di formazione sulle soft skill, esplorando i principi della <b>Teoria U</b> e del Social Presencing Theater per accrescere la consapevolezza collaborativa e organizzativa.</p>
+      tech: Kotlin, Spring Framework, 11ty
+
+    - id: pluginAcq
+      start: 2022-10
+      end: 2025-01
+      title:
+        de: Softwareentwickler
+        en: Software Developer
+        it: Sviluppatore software
+      place: Acquedotto GmbH, Burgdorf
+      link: https://www.acquedotto.ch/
+      description:
+        de: |-
+          <p>Eintritt in das Team von Acquedotto als <b>Plugin-Entwickler</b> mit Spezialisierung auf die Erstellung massgeschneiderter Tools und Erweiterungen für die CAD-Software <b>Revit</b>.</p>
+          <p>Unter Nutzung der <b>Revit-API</b> für <b>C#</b> habe ich verschiedene massgeschneiderte Lösungen innerhalb des <b>.NET Frameworks</b> entwickelt, um interne Planungsabläufe zu optimieren und komplexe Zeichenaufgaben zu automatisieren.</p>
+          <p>Über die reine CAD-Entwicklung hinaus erweiterte ich die technischen Kapazitäten des Unternehmens durch den Bau eigenständiger Anwendungen mit <b>Windows Forms</b> sowie die Integration von <b>Microsoft Interop</b>-Klassenbibliotheken, um den nahtlosen Datenaustausch zwischen den Parteien innerhalb eines BIM-Frameworks zu erleichtern.</p>
+          <p>Diese Rolle bot einen tiefen Einblick in das Schweizer <b>Sanitärsystem-Management</b> und die entsprechenden Infrastrukturstandards. Ich begleitete aktiv den gesamten Lebenszyklus verschiedener Planungsprojekte und sammelte praktische Erfahrung in der Abstimmung von Softwarelösungen mit realen technischen Anforderungen.</p>
+        en: |-
+          <p>Joined the team at Acquedotto as a <b>Plugin Developer</b>, specializing in the creation of custom tools and extensions for the CAD software <b>Revit</b>.</p>
+          <p>Leveraging the <b>Revit API</b> for <b>C#</b>, I engineered several tailored solutions within the <b>.NET Framework</b> to optimize internal design workflows and automate complex drafting tasks.</p>
+          <p>Beyond core CAD development, I expanded the company’s technical capabilities by building standalone applications using <b>Windows Forms</b> and integrating <b>Microsoft Interop</b> class libraries to facilitate seamless data exchange between parties, within a BIM framework.</p>
+          <p>This role provided deep immersion into Swiss <b>plumbing system management</b> and infrastructure standards. I actively supported the full lifecycle of various design projects, gaining firsthand experience in aligning software solutions with real-world engineering requirements.</p>
+        it: |-
+          <p>Ho fatto parte del team di Acquedotto nel ruolo di <b>Plugin Developer</b>, specializzandomi nella creazione di strumenti personalizzati ed estensioni per il software CAD <b>Revit</b>.</p>
+          <p>Sfruttando le <b>Revit API</b> in <b>C#</b>, ho progettato diverse soluzioni su misura all’interno del <b>.NET Framework</b> per ottimizzare i flussi di lavoro di progettazione interni e automatizzare complessi compiti di disegno tecnico.</p>
+          <p>Oltre allo sviluppo CAD principale, ho ampliato le capacità tecniche dell’azienda realizzando applicazioni standalone con <b>Windows Forms</b> e integrando le librerie di classi <b>Microsoft Interop</b> per facilitare lo scambio fluido di dati tra le parti, all’interno di un framework BIM.</p>
+          <p>Questo ruolo ha permesso un’immersione profonda nella <b>gestione degli impianti idraulici</b> svizzeri e nei relativi standard infrastrutturali. Ho supportato attivamente l’intero ciclo di vita di vari progetti di design, acquisendo esperienza diretta nell’allineare le soluzioni software alle esigenze ingegneristiche reali.</p>
+      tech: C#, .NET 7, .NET Framework, Windows Forms, MS Office Interop, GitHub
+
+- title:
+    de: Forschung
+    en: Research
+    it: Ricerca
+  entries:
+
+    - id: postdoc
+      start: 2019-10
+      end: 2021-09
+      title:
+        de: Postdoktorand und Lehrassistent
+        en: Postdoctoral Researcher & Teaching Assistant
+        it: Ricercatore postdoc e assistente alla didattica
+      place:
+        de: Universität Basel (Prof. C. Saffirio)
+        en: University of Basel (Prof. C. Saffirio)
+        it: Università di Basilea (Prof.ssa C. Saffirio)
+      link: https://dmi.unibas.ch/de/forschung/mathematik/mathematical-physics/
+      description:
+        de: |-
+          <p>Innehabung einer <b>Post-Doc-Stelle</b> in der Arbeitsgruppe von <b>Prof. Dr. Chiara Saffirio</b> mit Schwerpunkt auf der rigorosen Herleitung von <b>Fermi-Quantengasen</b> innerhalb des <b>Hartree-Fock-Modells</b>.</p>
+          <p>In Zusammenarbeit mit <b>Dr. Nikolai Leopold</b> untersuchte meine Forschung die Korrespondenz zwischen der <b>Quanten-Hartree-Evolution</b> und der <b>klassischen Vlasov-Gleichung</b> unter Verwendung der <b>Weyl/Wigner-Transformation</b> als zentralen analytischen Rahmen.</p>
+          <p>Parallel dazu baute ich eine Kooperation mit <b>Dr. Emanuela Giacomelli</b> auf, um die Existenz und Stabilität der <b>Bose-Einstein-Kondensation</b> speziell im <b>Thomas-Fermi-Regime</b> zu untersuchen.</p>
+          <p>Diese Phase vertiefte meine Expertise in der <b>Kinetischen Theorie</b> und der <b>Quantenvielteilchendynamik</b>, wobei die Lücke zwischen mikroskopischen Quantenbeschreibungen und makroskopischen statistischen Grenzwerten geschlossen wurde.</p>
+        en: |-
+          <p>Held a <b>Post-Doc position</b> in <b>Prof. Dr. Chiara Saffirio</b>'s group, focusing on the rigorous derivation of <b>Fermi Quantum gases</b> within the <b>Hartree-Fock model</b>.</p>
+          <p>In collaboration also with <b>Dr. Nikolai Leopold</b>, my research investigated the correspondence between <b>quantum Hartree evolution</b> and the <b>classical Vlasov equation</b>, utilizing the <b>Weyl/Wigner transformation</b> as a primary analytical framework.</p>
+          <p>Parallel to this, I established a collaboration with <b>Dr. Emanuela Giacomelli</b> to study the existence and stability of <b>Bose-Einstein Condensation</b> specifically within the <b>Thomas-Fermi regime</b>.</p>
+          <p>This period further refined my expertise in <b>kinetic theory</b> and <b>many-body quantum dynamics</b>, bridging the gap between microscopic quantum descriptions and macroscopic statistical limits.</p>
+        it: |-
+          <p>Assegnista di ricerca (<b>Post-Doc</b>) nel gruppo della <b>Prof. Dr. Chiara Saffirio</b>, con un focus sulla derivazione rigorosa dei <b>gas quantistici di Fermi</b> all’interno del <b>modello di Hartree-Fock</b>.</p>
+          <p>In collaborazione con il <b>Dr. Nikolai Leopold</b>, la mia ricerca ha analizzato la corrispondenza tra l’<b>evoluzione quantistica di Hartree</b> e l’<b>equazione classica di Vlasov</b>, utilizzando la <b>trasformazione di Weyl/Wigner</b> come principale framework analitico.</p>
+          <p>Parallelamente, ho avviato una collaborazione con la <b>Dr. Emanuela Giacomelli</b> per studiare l’esistenza e la stabilità della <b>condensazione di Bose-Einstein</b>, specificamente nel <b>regime di Thomas-Fermi</b>.</p>
+          <p>Questo periodo ha ulteriormente affinato le mie competenze nella <b>teoria cinetica</b> e nella <b>dinamica quantistica a molti corpi</b>, collegando le descrizioni quantistiche microscopiche con i limiti statistici macroscopici.</p>
+
+    - id: phd
+      start: 2015-10
+      end: 2019-09
+      title:
+        de: Doktorand
+        en: Doctoral Researcher
+        it: Dottorando di ricerca
+      place:
+        de: SISSA, Triest (Prof. M. Correggi)
+        en: SISSA, Trieste (Prof. M. Correggi)
+        it: SISSA, Trieste (Prof. M. Correggi)
+      note:
+        de: PhD in Geometrie und Mathematischer Physik · cum laude
+        en: PhD in Geometry and Mathematical Physics · cum laude
+        it: Dottorato in Geometria e Fisica Matematica · con lode
+      link: https://www.math.sissa.it/
+      description:
+        de: |-
+          <p>Absolvierte das <b>Doktoratsstudium in Geometrie und Mathematischer Physik</b> mit Schwerpunkt auf der präzisen Untersuchung von <b>rotierenden Bose-Einstein-Kondensaten</b> in zweidimensionalen Systemen unter Verwendung des Gross-Pitaevskii-Modells.</p>
+          <p>Im Zentrum meiner Forschung stand der Übergang von Suprafluid-Zuständen bei hohen Winkelgeschwindigkeiten, wobei insbesondere die mathematische Entstehung des <b>Riesenvortex-Zustands</b> untersucht wurde.</p>
+          <p>Diese Arbeit entstand in Zusammenarbeit mit meinem Doktorvater <b>Prof. Dr. Michele Correggi</b> sowie mit <b>Prof. Dr. Peter Pickl</b>, um komplexe physikalische Phänomene mit formalen mathematischen Beweisen zu verknüpfen.</p>
+          <p>Die Promotion ermöglichte eine vertiefte Auseinandersetzung mit <b>nichtlinearer Analysis</b> und <b>Variationsmethoden</b>, was die Entwicklung anspruchsvoller analytischer Werkzeuge zur Modellierung von Quantenfluiddynamik und Vielteilchensystemen erforderte.</p>
+        en: |-
+          <p>Attended the <b>Ph.D. in Geometry and Mathematical Physics</b>, focusing on the rigorous study of <b>rotating Bose-Einstein Condensates</b> in two-dimensional systems using the Gross-Pitaevskii model.</p>
+          <p>My research centered on the transition of superfluid states at high angular velocities, specifically investigating the mathematical emergence of the <b>giant vortex state</b>.</p>
+          <p>This work was conducted in collaboration with my advisor <b>Prof. Dr. Michele Correggi</b> and <b>Prof. Dr. Peter Pickl</b> to bridge complex physical phenomena with formal mathematical proofs.</p>
+          <p>The doctorate provided deep immersion into <b>nonlinear analysis</b> and <b>variational methods</b>, requiring the development of sophisticated analytical tools to model quantum fluid dynamics and many-body systems.</p>
+        it: |-
+          <p>Frequentato il <b>Dottorato di ricerca (Ph.D.) in Geometria e Fisica Matematica</b>, con focus sullo studio rigoroso dei <b>condensati di Bose-Einstein rotanti</b> in sistemi bidimensionali attraverso il modello di Gross-Pitaevskii.</p>
+          <p>La mia ricerca si è concentrata sulla transizione degli stati superfluidi ad alte velocità angolari, analizzando nello specifico l’emergere matematico dello stato di <b>vortice gigante (giant vortex)</b>.</p>
+          <p>Il lavoro è stato condotto in collaborazione con il mio relatore <b>Prof. Dr. Michele Correggi</b> e con il <b>Prof. Dr. Peter Pickl</b>, con l’obiettivo di coniugare complessi fenomeni fisici e dimostrazioni matematiche formali.</p>
+          <p>Il percorso di dottorato ha permesso un’immersione profonda nell’<b>analisi non lineare</b> e nei <b>metodi variazionali</b>, richiedendo lo sviluppo di strumenti analitici sofisticati per modellare la dinamica dei fluidi quantistici e i sistemi a molti corpi.</p>
+      thesis:
+        title: Mathematics of the Bose Gas in the Thomas-Fermi Regime
+        advisor: Michele Correggi
+        pdf: 2019_Tesi_Dottorato.pdf
+
+- title:
+    de: Ausbildung
+    en: Education
+    it: Studi
+  entries:
+
+    - id: masterDegree
+      start: 2012-10
+      end: 2015-01
+      title:
+        de: MSc in Mathematik
+        en: MSc in Mathematics
+        it: Laurea Magistrale in Matematica
+      place:
+        de: Universität Sapienza, Rom
+        en: Sapienza University of Rome
+        it: Sapienza Università di Roma
+      link: http://www.mat.uniroma1.it/
+      description:
+        de: <p>110/110 cum laude</p>
+        en: <p>110/110 cum laude</p>
+        it: <p>110/110 e lode</p>
+      thesis:
+        title: Vortici Giganti in Condensati di Bose-Einstein in rotazione
+        advisor: Michele Correggi
+        pdf: 2015_Tesi_Maturità.pdf
+
+    - id: bachelorDegree
+      start: 2009-10
+      end: 2012-09
+      title:
+        de: BSc in Mathematik
+        en: BSc in Mathematics
+        it: Laurea Triennale in Matematica
+      place:
+        de: Universität Roma Tre, Rom
+        en: Roma Tre University, Rome
+        it: Università Roma Tre, Roma
+      link: https://matematicafisica.uniroma3.it/
+      description:
+        de: <p>110/110 cum laude · Tutor für Analysis 4 (AM220)</p>
+        en: <p>110/110 cum laude · Tutor for Mathematical Analysis 4 (AM220)</p>
+        it: <p>110/110 e lode · Tutor per il corso di Analisi Matematica 4 (AM220)</p>
+
+    - id: highSchool
+      start: 2004-09
+      end: 2009-07
+      title:
+        de: Abitur im naturwissenschaftlichen Bereich
+        en: High school diploma, scientific track
+        it: Maturità scientifica
+      place: Liceo Scientifico P. Ruffini, Viterbo
+      thesis:
+        title: La forza di Gravità - Percorso nella storia
+        pdf: 2009_Tesina_Liceo.pdf
+
+- title:
+    de: Weiterbildung
+    en: Further Education
+    it: Ulteriore Formazione
+  entries:
+
+    - id: supervisedML
+      start: 2026-05
+      title: "Supervised Machine Learning: Regression and Classification"
+      place: DeepLearning.AI & Stanford University (Coursera)
+      description:
+        de: <p>Grundlagen des maschinellen Lernens und prädiktive Modelle in Python mit NumPy, scikit-learn und TensorFlow</p>
+        en: <p>Machine-learning fundamentals and predictive models in Python with NumPy, scikit-learn and TensorFlow</p>
+        it: <p>Fondamenti di machine learning e modelli predittivi in Python con NumPy, scikit-learn e TensorFlow</p>
+
+    - id: socialPresencingTheater
+      start: 2025-03
+      title: Social Presencing Theater
+      place:
+        de: bei Arawana Hayashi (Presencing Institute)
+        en: with Arawana Hayashi (Presencing Institute)
+        it: con Arawana Hayashi (Presencing Institute)
+      description:
+        de: <p>Methoden des Deep Listening, Co-Sensing und Co-Creating zur Begleitung von Veränderung, Innovation und Resilienz in Teams</p>
+        en: <p>Practices of deep listening, co-sensing and co-creation to support change, innovation and resilience in teams</p>
+        it: <p>Pratiche di deep listening, co-sensing e co-creazione per accompagnare cambiamento, innovazione e resilienza nei team</p>

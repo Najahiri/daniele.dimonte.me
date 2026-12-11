@@ -1,0 +1,6 @@
+{
+  "layout": "career.njk",
+  "title": "career",
+  "tags": "mainMenuItem",
+  "menuOrder": 2
+}

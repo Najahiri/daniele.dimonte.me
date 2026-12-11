@@ -1,0 +1,64 @@
+# Teaching (academia page), shown in the order of this file.
+# start / end: years. exercises: name of the downloads page (see src/pages/exercises/), if there is one.
+- id: kineticEquations
+  start: 2021
+  title: Kinetic Equations
+  place:
+    de: Universität Basel
+    en: University of Basel
+    it: Università di Basilea
+  role:
+    de: Lehrassistent
+    en: Teaching Assistant
+    it: Assistente alla didattica
+  exercises: kineqexercises
+
+- id: analysis1
+  start: 2020
+  title: Analysis 1
+  place:
+    de: Universität Basel
+    en: University of Basel
+    it: Università di Basilea
+  role:
+    de: Lehrassistent
+    en: Teaching Assistant
+    it: Assistente alla didattica
+
+- id: introQuantumTheory
+  start: 2020
+  title: Introduction to Mathematical Quantum Theory
+  place:
+    de: Universität Basel
+    en: University of Basel
+    it: Università di Basilea
+  role:
+    de: Lehrassistent
+    en: Teaching Assistant
+    it: Assistente alla didattica
+  exercises: iqtexercises
+
+- id: harmonicAnalysis
+  start: 2019
+  title: Seminar Topics in Harmonic Analysis
+  place:
+    de: Universität Basel
+    en: University of Basel
+    it: Università di Basilea
+  role:
+    de: Lehrassistent
+    en: Teaching Assistant
+    it: Assistente alla didattica
+
+- id: am220
+  start: 2011
+  end: 2012
+  title: Mathematical Analysis 4 - AM220
+  place:
+    de: Universität Roma Tre, Rom
+    en: Roma Tre University, Rome
+    it: Università Roma Tre, Roma
+  role:
+    de: Tutorium
+    en: Tutoring activity
+    it: Attività di tutoraggio

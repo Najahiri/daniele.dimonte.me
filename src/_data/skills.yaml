@@ -1,0 +1,59 @@
+# Skills (end of the career page): one row per group, then the languages.
+groups:
+  - label:
+      de: Programmierung
+      en: Programming
+      it: Programmazione
+    items: "C#/.NET (7, Framework), Python, Kotlin, C, SQL (MariaDB)"
+
+  - label:
+      de: Frameworks & Tools
+      en: Frameworks & tools
+      it: Framework e strumenti
+    items: Spring, Windows Forms, MS Office Interop, pytest, 11ty
+
+  - label:
+      de: Methoden
+      en: Practices
+      it: Metodologie
+    items:
+      de: Objektorientiertes Design, Domain-Driven Design, automatisiertes Testen, CI/CD, TOGAF
+      en: Object-oriented design, Domain-Driven Design, automated testing, CI/CD, TOGAF
+      it: Progettazione a oggetti, Domain-Driven Design, test automatizzati, CI/CD, TOGAF
+
+  - label:
+      de: Infrastruktur
+      en: Infrastructure
+      it: Infrastruttura
+    items:
+      de: Git/GitHub, Docker, Linux-Server (Debian, Fedora), Apache, Nextcloud
+      en: Git/GitHub, Docker, Linux servers (Debian, Fedora), Apache, Nextcloud
+      it: Git/GitHub, Docker, server Linux (Debian, Fedora), Apache, Nextcloud
+
+languages:
+  - name:
+      de: Italienisch
+      en: Italian
+      it: Italiano
+    level:
+      de: Muttersprache
+      en: native
+      it: madrelingua
+
+  - name:
+      de: Englisch
+      en: English
+      it: Inglese
+    level: C1
+
+  - name:
+      de: Deutsch
+      en: German
+      it: Tedesco
+    level: B2/C1
+
+  - name:
+      de: Französisch
+      en: French
+      it: Francese
+    level: B1

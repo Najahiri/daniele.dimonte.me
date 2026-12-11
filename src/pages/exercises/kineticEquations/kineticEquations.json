@@ -1,0 +1,10 @@
+{
+  "layout": "exercises.njk",
+  "course": "kineticEquations",
+  "urlPath": "academia/kineqexercises",
+  "credits": {
+    "de": "Diese Übungen wurden in Zusammenarbeit mit Théophile Dolmaire erstellt.",
+    "en": "These Exercises were prepared in collaboration with Théophile Dolmaire.",
+    "it": "Esercizi preparati in collaborazione con Théophile Dolmaire."
+  }
+}

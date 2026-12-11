@@ -1,0 +1,101 @@
+<svg class="infra-wide" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 506" role="img" aria-labelledby="infra-wide-title infra-wide-desc">
+  {#- The architecture diagram of the infrastructure page, drawn for wide screens.
+      infra-diagram-narrow.svg is the same diagram for phones: change both together.
+      The labels are in src/_data/infraDiagram.yaml, in each language.
+      Written into the page inside {% drawing %}, which drops comments and blank lines.
+      Colours come from the infra- classes in src/style.css; the font is the page's own. #}
+  {% set t = infraDiagram[pageLanguage] %}{% set w = t.wide %}
+  <title id="infra-wide-title">{{ t.title }}</title>
+  <desc id="infra-wide-desc">{{ t.desc }}</desc>
+  <!-- DNS: a band the traffic crosses, since every name is looked up there first -->
+  <rect class="infra-aux" x="10" y="100" width="740" height="48" rx="6" stroke-dasharray="4 4"/>
+  <!-- boxes: users, mail, services server, VPS, admin -->
+  <g class="infra-frame" stroke-width="1.25">
+    <rect x="10" y="10" width="430" height="64" rx="6"/>
+    <rect x="470" y="10" width="280" height="64" rx="6"/>
+    <rect x="10" y="190" width="365" height="306" rx="6"/>
+    <rect x="395" y="190" width="355" height="220" rx="6"/>
+    <rect x="470" y="440" width="280" height="56" rx="6"/>
+  </g>
+  <!-- parts of each server, named as in the services table -->
+  <g class="infra-part">
+    <rect x="26" y="270" width="160" height="36" rx="4"/>
+    <rect x="199" y="270" width="160" height="36" rx="4"/>
+    <rect x="26" y="314" width="160" height="36" rx="4"/>
+    <rect x="199" y="314" width="160" height="36" rx="4"/>
+    <rect x="26" y="358" width="160" height="36" rx="4"/>
+    <rect x="199" y="358" width="160" height="36" rx="4"/>
+    <rect x="411" y="270" width="155" height="36" rx="4"/>
+    <rect x="578" y="270" width="156" height="36" rx="4"/>
+    <rect x="411" y="314" width="155" height="36" rx="4"/>
+    <rect x="578" y="314" width="156" height="36" rx="4"/>
+  </g>
+  <!-- backups -->
+  <g class="infra-aux" stroke-dasharray="4 4">
+    <rect x="26" y="430" width="333" height="50" rx="4"/>
+    <rect x="411" y="358" width="323" height="36" rx="4"/>
+  </g>
+  <!-- HTTPS: solid blue -->
+  <g class="infra-https" stroke-width="2">
+    <line x1="220" y1="74" x2="220" y2="182"/>
+    <line x1="430" y1="74" x2="430" y2="182"/>
+    <polygon points="214,180 226,180 220,190" stroke="none"/>
+    <polygon points="424,180 436,180 430,190" stroke="none"/>
+  </g>
+  <!-- mail: dashed, both ways, since the VPS sends directly -->
+  <g class="infra-mail" stroke-width="1.5">
+    <line x1="640" y1="84" x2="640" y2="180" stroke-dasharray="6 4"/>
+    <polygon points="634,84 646,84 640,74" stroke="none"/>
+    <polygon points="634,180 646,180 640,190" stroke="none"/>
+  </g>
+  <!-- SSH: dotted grey, from the admin box into both servers -->
+  <g class="infra-ssh" stroke-width="2.25" stroke-linecap="round">
+    <line x1="610" y1="440" x2="610" y2="422" stroke-dasharray="0.1 6"/>
+    <line x1="470" y1="468" x2="387" y2="468" stroke-dasharray="0.1 6"/>
+    <polygon points="604,420 616,420 610,410" stroke="none"/>
+    <polygon points="385,462 385,474 375,468" stroke="none"/>
+  </g>
+  <g fill="currentColor" font-size="14">
+    <g font-size="16" font-weight="600">
+      <text x="26" y="37">{{ t.users }}</text>
+      <text x="486" y="37">{{ t.mail }}</text>
+      <text x="26" y="216">{{ t.servicesServer }}</text>
+      <text x="411" y="216">Akamai Cloud VPS</text>
+      <text x="486" y="463">{{ t.admin }}</text>
+    </g>
+    <text x="26" y="121" font-size="15" font-weight="600">Akamai Cloud DNS</text>
+    <g class="infra-muted">
+      <text x="26" y="59">{{ w.usersSub }}</text>
+      <text x="486" y="59">{{ w.mailSub }}</text>
+      <text x="26" y="139">{{ w.dnsSub }}</text>
+      <text x="26" y="237">{{ w.privateSub }}</text>
+      <text x="26" y="255">{{ w.stack }}</text>
+      <text x="411" y="237">{{ w.vpsSub }}</text>
+      <text x="411" y="255">{{ w.stack }}</text>
+      <text x="40" y="450">{{ w.backupLocal[0] }}</text>
+      <text x="40" y="468">{{ w.backupLocal[1] }}</text>
+      <text x="425" y="381">{{ w.backupVps }}</text>
+      <text x="486" y="484">{{ t.adminSub }}</text>
+    </g>
+    <text x="40" y="293">Nextcloud</text>
+    <text x="213" y="293">Vaultwarden</text>
+    <text x="40" y="337">SilverBullet</text>
+    <text x="213" y="337">Foundry VTT</text>
+    <text x="40" y="381">{{ t.wordpress }}</text>
+    <text x="213" y="381">{{ t.staticBlog }}</text>
+    <text x="425" y="293">{{ t.website }}</text>
+    <text x="592" y="293">{{ t.mail }}</text>
+    <text x="425" y="337">fail2ban</text>
+    <text x="592" y="337">SnappyMail</text>
+    <!-- line labels, in the colour of their line -->
+    <g class="infra-blue">
+      <text x="228" y="174">HTTPS</text>
+      <text x="438" y="174">HTTPS</text>
+    </g>
+    <text x="632" y="174" text-anchor="end">{{ w.mailLine }}</text>
+    <g class="infra-muted">
+      <text x="618" y="431">SSH</text>
+      <text x="408" y="460">SSH</text>
+    </g>
+  </g>
+</svg>

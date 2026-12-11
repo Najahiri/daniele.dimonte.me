@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="{{ pageLanguage }}">
+  <head>
+    <meta content="{{ pageLanguage }}" http-equiv="Content-Language"/>
+    <meta content="text/html; charset=utf-8" http-equiv="Content-Type"/>
+    <meta content="mathematics, physical mathematics, software developing" name="keywords"/>
+    <meta content="Daniele Dimonte · {{ "headline" | t(pageLanguage) | join(" · ") }}" name="description"/>
+    <meta name="color-scheme" content="light">
+    <link rel="icon" href="/img/favicon.ico"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daniele Dimonte{% if pageName %} - {{ pageName }}{% endif %}</title>
+    {#- the font of almost every word on the page: start downloading it right away -#}
+    <link rel="preload" href="/fonts/funnel-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+    {#- src/style.css, written into the page so the browser does not wait for another file before drawing it -#}
+    <style>{% inlineCss "src/style.css" %}</style>
+  </head>
+  <body>
+    <aside class="sidebar">
+      <a class="identity" href="/{{ pageLanguage }}/index.html">
+        <img class="portrait" alt="Daniele Dimonte" src="/img/daniele.webp"/>
+        <span class="identity_name">Daniele<br/><b>Dimonte</b></span>
+      </a>
+      <p class="headline">
+        {%- for line in "headline" | t(pageLanguage) %}<span>{{ line }}</span>{% endfor -%}
+      </p>
+
+      {#- on narrow screens the menu is collapsed behind this toggle -#}
+      <input id="menu_toggle" type="checkbox"/>
+      <label for="menu_toggle" class="menu_toggle accordion">{{ "menu" | t(pageLanguage) }}</label>
+
+      <div class="sidebar_panel">
+        {#- the sections of this page, listed in the menu under it -#}
+        {% set sections = content | sections %}
+        {% include "sidemenu.njk" %}
+
+        <div class="contacts">
+          <p>
+            <a href="mailto:daniele@dimonte.me">daniele@dimonte.me ↗</a><br/>
+            <a href="http://www.linkedin.com/in/daniele-dimonte/" target="_blank">LinkedIn ↗</a>
+          </p>
+          {% include "language-switcher.njk" %}
+        </div>
+      </div>
+    </aside>
+
+    <main class="main">
+      <article class="sheet">
+        {{ content | safe }}
+      </article>
+
+      <footer>
+        {#- the main page ends with the motto already -#}
+        <span>Daniele Dimonte{% if title != "index" %} <span class="accent">/</span> {{ "motto" | t(pageLanguage) }}{% endif %}</span>
+        <a href="mailto:daniele@dimonte.me">daniele@dimonte.me ↗</a>
+      </footer>
+    </main>
+  </body>
+</html>

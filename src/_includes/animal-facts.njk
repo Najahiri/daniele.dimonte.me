@@ -1,0 +1,52 @@
+{% macro renderFact(fact) %}
+  <div class="animal_fact_text">{{ fact[pageLanguage] | markdown(pageLanguage) | safe }}</div>
+  <p class="animal_fact_source note">{{ "factSource" | t(pageLanguage) }}: {% for source in fact.sources %}{% if not loop.first %}, {% endif %}<a href="{{ source.url }}">{{ source.name }} ↗</a>{% endfor %}</p>
+  {% if fact.media_url %}
+    <figure class="animal_fact_media">
+      {% if fact.media_kind == "image" %}
+      <img src="{{ fact.media_url }}" alt="{{ fact[pageLanguage] | markdown(pageLanguage) | striptags | trim }}" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+      {% elif fact.media_kind == "youtube" %}
+      <iframe
+        src="{{ fact.youtube_embed_url }}&amp;hl={{ pageLanguage }}"
+        title="{{ fact[pageLanguage] | markdown(pageLanguage) | striptags | trim }}"
+        loading="lazy"
+        referrerpolicy="strict-origin-when-cross-origin"
+        allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+        allowfullscreen></iframe>
+      <p class="note"><a href="{{ fact.media_url }}">{{ "watchFactVideo" | t(pageLanguage) }} ↗</a></p>
+      {% else %}
+      <video controls playsinline preload="none" aria-label="{{ fact[pageLanguage] | markdown(pageLanguage) | striptags | trim }}">
+        <source src="{{ fact.media_url }}">
+        <a href="{{ fact.media_url }}">{{ "watchFactVideo" | t(pageLanguage) }} ↗</a>
+      </video>
+      {% endif %}
+      {% if fact.media_credit %}<figcaption class="note">{{ fact.media_credit }}</figcaption>{% endif %}
+    </figure>
+  {% endif %}
+{% endmacro %}
+
+<div id="animal-fact" aria-live="polite" aria-atomic="true">
+  {{ renderFact(facts[0]) }}
+</div>
+<div class="animal_facts_controls">
+<details class="animal_facts_why">
+  {% if pageLanguage == "de" %}
+  <summary>Wie alles begann</summary>
+  <p><span>Während meiner Zeit bei <a href="/{{ pageLanguage }}/career.html#career-mylifediabetescare">mylife Diabetescare</a> habe ich angefangen, unser tägliches Stand-up mit einem Tierfakt zu eröffnen, um das Eis zu brechen. Das schien allen den Tag ein wenig zu verschönern, also habe ich beschlossen, die Fakten auch hier zu teilen. Ich hoffe, sie verschönern auch deinen Tag.</span></p>
+  {% elif pageLanguage == "it" %}
+  <summary>Com'è iniziato tutto</summary>
+  <p><span>Durante il mio periodo presso <a href="/{{ pageLanguage }}/career.html#career-mylifediabetescare">mylife Diabetescare</a> ho iniziato ad aprire il nostro stand-up quotidiano con una curiosità sugli animali, per rompere il ghiaccio. Queste curiosità sembravano rallegrare la giornata a tutti, così ho deciso di condividerle anche qui. Spero che rallegrino anche la tua.</span></p>
+  {% else %}
+  <summary>How this started</summary>
+  <p><span>During my time at <a href="/{{ pageLanguage }}/career.html#career-mylifediabetescare">mylife Diabetescare</a>, I started opening our daily stand-up with an animal fact to break the ice. They seemed to brighten everyone’s day, so I decided to share them here too. I hope they brighten yours as well.</span></p>
+  {% endif %}
+</details>
+<button class="animal_facts_next" type="button" id="another-animal-fact" hidden>
+  {{ "anotherAnimalFact" | t(pageLanguage) }} <span aria-hidden="true">↻</span>
+</button>
+</div>
+
+{% for fact in facts %}
+  <template class="animal_fact_template">{{ renderFact(fact) }}</template>
+{% endfor %}
+<script src="/scripts/animal-facts.js" defer></script>

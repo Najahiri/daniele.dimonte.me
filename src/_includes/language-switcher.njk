@@ -1,0 +1,5 @@
+<p class="language-switcher">
+  {% for language in languages | availableFor(page.url, collections.all) %}
+    <a href="{{ page.url | inLanguage(language.code) }}" {% if language.code == pageLanguage %} aria-current="page" {% endif %}>{{ language.label }}</a>
+  {% endfor %}
+</p>

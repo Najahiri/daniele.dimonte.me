@@ -1,0 +1,32 @@
+# Publications (academia page), shown in the order of this file.
+# authors: full author list, already formatted (my name is highlighted automatically).
+# pdf: a file in /documents/academia/publications/.
+- id: DimonteGiacomelli
+  year: 2022
+  title: On Bose-Einstein Condensates in the Thomas-Fermi Regime
+  authors: D. Dimonte, E. L. Giacomelli
+  journal: Mathematical Physics, Analysis and Geometry
+  citation: <i>Math Phys Anal Geom</i> <b>25</b>, 25 (2022)
+  pdf: On Bose-Einstein condensate in the Thomas-Fermi regime [DD, ELGiacomelli].pdf
+  doi: https://doi.org/10.1007/s11040-022-09439-0
+  abstract: We study a system of <math><mi>N</mi></math> trapped bosons in the Thomas–Fermi regime with an interacting pair potential of the form <math><msub><mi>g</mi><mi>N</mi></msub><msup><mi>N</mi><mrow><mn>3</mn><mi>β</mi><mo>−</mo><mn>1</mn></mrow></msup><mi>V</mi><mo stretchy="false">(</mo><msup><mi>N</mi><mi>β</mi></msup><mi>x</mi><mo stretchy="false">)</mo></math>, for some <math><mi>β</mi><mo>∈</mo><mo stretchy="false">(</mo><mn>0</mn><mo>,</mo><mn>1</mn><mrow><mo>/</mo></mrow><mn>3</mn><mo stretchy="false">)</mo></math> and <math><msub><mi>g</mi><mi>N</mi></msub></math>diverging as <math><mi>N</mi><mo stretchy="false">→</mo><mi mathvariant="normal">∞</mi></math>. We prove that there is complete Bose–Einstein condensation at the level of the ground state and, furthermore, that, if <math><mi>β</mi><mo>∈</mo><mo stretchy="false">(</mo><mn>0</mn><mo>,</mo><mn>1</mn><mrow><mo>/</mo></mrow><mn>6</mn><mo stretchy="false">)</mo></math>, condensation is preserved by the time evolution.
+
+- id: DimonteFalconiOlgiati
+  year: 2021
+  title: On Some Rigorous Aspects of Fragmented Condensation
+  authors: D. Dimonte, M. Falconi, A. Olgiati
+  journal: Nonlinearity
+  citation: <i>Nonlinearity</i> <b>34</b> 1
+  pdf: On some rigorous aspects of fragmented condensation [DD, MFalconi, AOlgiati].pdf
+  doi: https://doi.org/10.1088/1361-6544/abb451
+  abstract: In this paper we discuss some aspects of fragmented condensation from a mathematical perspective. We first propose a simple way of characterizing finite fragmentation. Then, inspired by recent results of semiclassical analysis applied to bosonic systems with infinitely many degrees of freedom, we address the problem of persistence of fragmented condensation. We show that the latter occurs in interacting systems, in the mean-field regime, and in the limit of large gap of the one-body Hamiltonian.
+
+- id: CorreggiDimonte
+  year: 2016
+  title: On the Third Critical Speed for Rotating Bose-Einstein Condensates
+  authors: M. Correggi, D. Dimonte
+  journal: Journal of Mathematical Physics
+  citation: <i>J. Math. Phys.</i> 57, 071901 (2016)
+  pdf: On the Third Critical Speed for Rotating Bose-Einstein Condensates [MCorreggi, DD].pdf
+  doi: https://doi.org/10.1063/1.4954805
+  abstract: We study a two-dimensional rotating Bose-Einstein condensate confined by an anharmonic trap in the framework of the Gross-Pitaevskii theory. We consider a rapid rotation regime close to the transition to a giant vortex state. It was proven in <a href="https://doi.org/10.1063/1.3697418">Correggi <em>et al.</em> [J. Math. Phys. 53, 095203 (2012)]</a> that such a transition occurs when the angular velocity is of order ε<sup>−4</sup>, with ε<sup>−2</sup> denoting the coefficient of the nonlinear term in the Gross-Pitaevskii functional and ε ≪ 1 (Thomas-Fermi regime). In this paper, we identify a finite value Ω<sub>c</sub> such that if Ω = Ω<sub>0</sub>/ε<sup>4</sup> with Ω<sub>0</sub> &gt; Ω<sub>c</sub>, the condensate is in the giant vortex phase. Under the same condition, we prove a refined energy asymptotics and an estimate of the winding number of any Gross-Pitaevskii minimizer.

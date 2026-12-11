@@ -1,0 +1,133 @@
+# Presentations (academia page), shown in the order of this file.
+# date: "YYYY-MM" (or "YYYY"). kind: talk, invited, poster or defence (the words are in i18n.json).
+# event | place is the heading; link: slides or poster, if any.
+- id: saanenmöser2020
+  date: 2020-09
+  kind: talk
+  title: Dynamics of a BEC in the Thomas-Fermi Regime
+  event: 7th SwissMAP General Meeting
+  place:
+    de: Saanenmöser, Schweiz
+    en: Saanenmöser, Switzerland
+    it: Saanenmöser, Svizzera
+  link: /documents/academia/presentations/2020_Presentazione_SwissMAP.pdf
+
+- id: lmu2020
+  date: 2020-01
+  kind: invited
+  title: Dynamics of Bose-Einstein Condensates in the Thomas-Fermi Regime
+  event: Seminar, Mathematical Institute LMU
+  place:
+    de: München, Deutschland
+    en: Munich, Germany
+    it: Monaco di Baviera, Germania
+
+- id: phd2019
+  date: 2019-09
+  kind: defence
+  title: Mathematics of the Bose Gas in the Thomas-Fermi Regime
+  event: SISSA
+  place:
+    de: Triest, Italien
+    en: Trieste, Italy
+    it: Trieste, Italia
+  link: /documents/academia/presentations/2019_Presentazione_PhD.pdf
+
+- id: qmath2019
+  date: 2019-08
+  kind: poster
+  title: Dynamics of Bose-Einstein Condensates in the Thomas-Fermi Regime
+  event: QMath 14
+  place:
+    de: Aarhus, Dänemark
+    en: Aarhus, Denmark
+    it: Aarhus, Danimarca
+  link: /documents/academia/presentations/2019_Poster_Aarhus.pdf
+
+- id: mittagleffler2019
+  date: 2019-03
+  kind: talk
+  title: Time Evolution for Condensates in the Thomas-Fermi Regime
+  event: Spectral Methods in Mathematical Physics, Institut Mittag-Leffler
+  place:
+    de: Stockholm, Schweden
+    en: Stockholm, Sweden
+    it: Stoccolma, Svezia
+  link: /documents/academia/presentations/2019_Presentazione_Mittag_Leffler.pdf
+
+- id: roma2018
+  date: 2018-06
+  kind: invited
+  title: Effective Dynamics of Bose-Einstein Condensates in the Thomas-Fermi Limit
+  event: Mathematical Physics Seminar, Sapienza University
+  place:
+    de: Rom, Italien
+    en: Rome, Italy
+    it: Roma, Italia
+  link: /documents/academia/presentations/2018_Presentazione_Roma_2.pdf
+
+- id: mcqm2018
+  date: 2018-02
+  kind: talk
+  title: "Phase Transitions for a Rotating BEC: the Third Critical Speed"
+  event: Mathematical Challenges in Quantum Mechanics
+  place:
+    de: Rom, Italien
+    en: Rome, Italy
+    it: Roma, Italia
+  link: /documents/academia/presentations/2018_Presentazione_Roma.pdf
+
+- id: gnfm2017
+  date: 2017-05
+  kind: talk
+  title: Dynamics of a N-body Vortex State in a Bose-Einstein Condensate
+  event: GNFM Scientific Assembly
+  place:
+    de: Montecatini Terme, Italien
+    en: Montecatini Terme, Italy
+    it: Montecatini Terme, Italia
+  link: /documents/academia/presentations/2017_Presentazione_Montecatini.pdf
+
+- id: spectraldays2017
+  date: 2017-04
+  kind: poster
+  title: Many-Body Vortex Dynamics in a Bose-Einstein Condensate
+  event: Spectral Days 2017
+  place:
+    de: Stuttgart, Deutschland
+    en: Stuttgart, Germany
+    it: Stoccarda, Germania
+  link: /documents/academia/presentations/2017_Poster_Stoccarda.pdf
+
+- id: ampq2017
+  date: 2017-03
+  kind: invited
+  title: Energy Asymptotics for a Fast Rotating Bose-Einstein Condensate
+  event: AMPQ Seminar, SISSA
+  place:
+    de: Triest, Italien
+    en: Trieste, Italy
+    it: Trieste, Italia
+  link: /documents/academia/presentations/2017_Presentazione_SISSA.pdf
+
+- id: lmu2016
+  date: 2016-11
+  kind: talk
+  title: Critical Speeds for Rotating Bose-Einstein Condensates
+  event: Mathematical Foundations of Physics, LMU
+  place:
+    de: München, Deutschland
+    en: Munich, Germany
+    it: Monaco di Baviera, Germania
+  link: /documents/academia/presentations/2016_Presentazione_Monaco.pdf
+
+- id: tqms2015
+  date: 2015-07
+  kind: talk
+  title: Giant Vortex State in Fast Rotating Bose-Einstein Condensates
+  event: Trails in Quantum Mechanics and Surroundings
+  place:
+    de: Como, Italien
+    en: Como, Italy
+    it: Como, Italia
+  link: /documents/academia/presentations/2015_Presentazione_Como.pdf

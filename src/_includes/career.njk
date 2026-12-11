@@ -1,0 +1,74 @@
+---
+layout: base.njk
+---
+{% from "entry.njk" import heading %}
+
+<h1>{{ pageName }}</h1>
+
+{% for section in career %}
+  <h2 class="section_title" id="{{ section.title | localize(pageLanguage) | slugify }}">{{ section.title | localize(pageLanguage) }}</h2>
+
+  {% for entry in section.entries %}
+    <div class="entry_row" id="career-{{ entry.id }}">
+      <input id="{{ entry.id }}" type="checkbox"/>
+      <label for="{{ entry.id }}" class="entry accordion">
+        {{ heading(entry.start | period(entry.end, pageLanguage), entry.title | localize(pageLanguage), entry.place | localize(pageLanguage)) }}
+      </label>
+
+      <div class="accordion_content entry_body">
+        {% if entry.note %}
+          <p class="note">{{ entry.note | localize(pageLanguage) }}</p>
+        {% endif %}
+
+        {{ entry.description | localize(pageLanguage) | safe }}
+
+        {% if entry.thesis %}
+          <table class="text_list career_thesis">
+            <tr>
+              <td class="first">
+                <i>{{ "thesis" | t(pageLanguage) }}</i>
+              </td>
+              <td>
+                {% if entry.thesis.pdf %}
+                  <a href="/documents/career/{{ entry.thesis.pdf }}">
+                    {{ entry.thesis.title }}
+                    <span class="smaller">[PDF]</span>
+                  </a>
+                {% else %}
+                  {{ entry.thesis.title }}
+                {% endif %}
+              </td>
+            </tr>
+            {% if entry.thesis.advisor %}
+              <tr>
+                <td class="first">
+                  <i>{{ "advisor" | t(pageLanguage) }}</i>
+                </td>
+                <td>{{ entry.thesis.advisor }}</td>
+              </tr>
+            {% endif %}
+          </table>
+        {% endif %}
+
+        {% if entry.tech %}
+          <p class="tech">{{ "tech" | t(pageLanguage) }}: {{ entry.tech }}</p>
+        {% endif %}
+      </div>
+    </div>
+  {% endfor %}
+{% endfor %}
+
+<h2 class="section_title" id="{{ "skills" | t(pageLanguage) | slugify }}">{{ "skills" | t(pageLanguage) }}</h2>
+
+<div class="label_rows">
+  {% for group in skills.groups %}
+    <span class="entry_date">{{ group.label | localize(pageLanguage) }}</span>
+    <span>{{ group.items | localize(pageLanguage) }}</span>
+  {% endfor %}
+  <span class="entry_date">{{ "languages" | t(pageLanguage) }}</span>
+  <span>
+    {%- for language in skills.languages -%}
+      {{ language.name | localize(pageLanguage) }} ({{ language.level | localize(pageLanguage) }}){% if not loop.last %} · {% endif %}
+    {%- endfor -%}
+  </span>
+</div>
