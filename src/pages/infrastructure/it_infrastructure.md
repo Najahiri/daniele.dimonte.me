@@ -1,5 +1,6 @@
 ---
 pageName: "Infrastruttura"
+description: "Come gestisco due server Debian per la mia posta, la sincronizzazione dei file, un password manager e diversi siti web: architettura, servizi e principi."
 ---
 
 # Infrastruttura self-hosted

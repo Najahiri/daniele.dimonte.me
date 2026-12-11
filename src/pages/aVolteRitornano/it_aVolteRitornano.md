@@ -1,5 +1,6 @@
 ---
 pageName: "A Volte Ritornano"
+description: "A Volte Ritornano: gli interventi di matematica che ho tenuto per gli studenti del mio vecchio liceo a Viterbo, dal 2013 al 2023, con le slide."
 ---
 
 # A volte ritornano

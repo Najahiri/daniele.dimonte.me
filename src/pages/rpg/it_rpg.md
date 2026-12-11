@@ -1,5 +1,6 @@
 ---
 pageName: "Giochi di Ruolo"
+description: "Giochi di ruolo da tavolo: come ho iniziato, i tavoli pubblici che conduco allo Zwergenschmiede e il mio ruolo di Community Manager per SwissRPG a Berna."
 ---
 
 # Giochi di Ruolo

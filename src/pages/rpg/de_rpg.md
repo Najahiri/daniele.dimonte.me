@@ -1,5 +1,6 @@
 ---
 pageName: "Rollenspiele"
+description: "Pen-and-Paper-Rollenspiele: wie ich dazu kam, meine öffentlichen Spielrunden in der Zwergenschmiede und meine Arbeit als Community Manager für SwissRPG in Bern."
 ---
 
 # Pen-and-Paper-Rollenspiele

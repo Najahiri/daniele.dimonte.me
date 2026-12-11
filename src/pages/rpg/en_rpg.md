@@ -1,5 +1,6 @@
 ---
 pageName: "RPG"
+description: "Tabletop role-playing games: how I got into them, the public tables I run at Zwergenschmiede, and my work as Community Manager for SwissRPG in Bern."
 ---
 
 # Tabletop Role-Playing Games

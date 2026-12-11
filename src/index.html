@@ -3,8 +3,24 @@
     <head>
         <meta charset="UTF-8">
         <meta http-equiv="refresh" content="0; url=/en/">
-        <link rel="canonical" href="/en/">
+        <link rel="canonical" href="{{ site.url }}/en/index.html">
         <title>Redirecting...</title>
+        {#- link previews do not follow the redirect above, so this page carries the preview of the English
+            main page: its title (the headline) and its description (front matter of src/pages/index/en_index.md) -#}
+        {%- set headline = "headline" | t("en") | join(" · ") %}
+        {%- for item in collections.all %}{% if item.url == "/en/" %}
+        <meta name="description" content="{{ item.data.description }}">
+        <meta property="og:description" content="{{ item.data.description }}">
+        {%- endif %}{% endfor %}
+        <meta property="og:type" content="website">
+        <meta property="og:site_name" content="Daniele Dimonte">
+        <meta property="og:title" content="Daniele Dimonte · {{ headline }}">
+        <meta property="og:url" content="{{ site.url }}/en/index.html">
+        <meta property="og:image" content="{{ site.url }}{{ site.person.image }}">
+        <meta property="og:image:width" content="360">
+        <meta property="og:image:height" content="360">
+        <meta property="og:image:alt" content="Daniele Dimonte">
+        <meta name="twitter:card" content="summary">
     </head>
     <body>
         <p>If you are not redirected automatically, follow this

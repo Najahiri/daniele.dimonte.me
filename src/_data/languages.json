@@ -1,5 +1,5 @@
 [
-  { "code": "de", "label": "DE" },
-  { "code": "en", "label": "EN" },
-  { "code": "it", "label": "IT" }
+  { "code": "de", "label": "DE", "locale": "de_CH" },
+  { "code": "en", "label": "EN", "locale": "en_GB" },
+  { "code": "it", "label": "IT", "locale": "it_IT" }
 ]

@@ -3,12 +3,51 @@
   <head>
     <meta content="{{ pageLanguage }}" http-equiv="Content-Language"/>
     <meta content="text/html; charset=utf-8" http-equiv="Content-Type"/>
-    <meta content="mathematics, physical mathematics, software developing" name="keywords"/>
-    <meta content="Daniele Dimonte · {{ "headline" | t(pageLanguage) | join(" · ") }}" name="description"/>
+    {#- what search results and link previews show. The main page is titled with the headline, so the roles
+        come first; every other page with its name. The description is the page's `description` (front matter). -#}
+    {%- set headline = "headline" | t(pageLanguage) | join(" · ") %}
+    {%- if title == "index" %}{% set pageTitle = "Daniele Dimonte · " + headline %}
+    {%- elif pageName %}{% set pageTitle = "Daniele Dimonte - " + pageName %}
+    {%- else %}{% set pageTitle = "Daniele Dimonte" %}{% endif %}
+    {%- set pageDescription = description or ("Daniele Dimonte · " + headline) %}
+    <meta content="{{ pageDescription }}" name="description"/>
     <meta name="color-scheme" content="light">
     <link rel="icon" href="/img/favicon.ico"/>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Daniele Dimonte{% if pageName %} - {{ pageName }}{% endif %}</title>
+    <title>{{ pageTitle }}</title>
+    {#- the address of this page and of the same page in the other languages, as in the sitemap
+        (the 404 pages have no address of their own) -#}
+    {%- if not eleventyExcludeFromCollections %}
+    {%- set pageUrl = site.url + (page.url | inLanguage(pageLanguage)) %}
+    <link rel="canonical" href="{{ pageUrl }}"/>
+    {%- for language in languages | availableFor(page.url, collections.all) %}
+    <link rel="alternate" hreflang="{{ language.code }}" href="{{ site.url }}{{ page.url | inLanguage(language.code) }}"/>
+    {%- endfor %}
+    <link rel="alternate" hreflang="x-default" href="{{ site.url }}{{ page.url | inLanguage("en") }}"/>
+    {%- endif %}
+    {#- the preview shown when a link to the page is shared (Open Graph: LinkedIn, messengers, ...) -#}
+    <meta property="og:type" content="website"/>
+    <meta property="og:site_name" content="Daniele Dimonte"/>
+    <meta property="og:title" content="{{ pageTitle }}"/>
+    <meta property="og:description" content="{{ pageDescription }}"/>
+    {%- if pageUrl %}
+    <meta property="og:url" content="{{ pageUrl }}"/>
+    {%- endif %}
+    <meta property="og:image" content="{{ site.url }}{{ site.person.image }}"/>
+    <meta property="og:image:width" content="360"/>
+    <meta property="og:image:height" content="360"/>
+    <meta property="og:image:alt" content="Daniele Dimonte"/>
+    {%- for language in languages %}{% if language.code == pageLanguage %}
+    <meta property="og:locale" content="{{ language.locale }}"/>
+    {%- endif %}{% endfor %}
+    {%- for language in languages %}{% if language.code != pageLanguage %}
+    <meta property="og:locale:alternate" content="{{ language.locale }}"/>
+    {%- endif %}{% endfor %}
+    <meta name="twitter:card" content="summary"/>
+    {#- on the main page, who I am, for search engines: see _config/profile.js -#}
+    {%- if title == "index" %}
+    <script type="application/ld+json">{{ pageLanguage | profilePage(pageDescription, site, career, skills) | safe }}</script>
+    {%- endif %}
     {#- the font of almost every word on the page: start downloading it right away -#}
     <link rel="preload" href="/fonts/funnel-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
     {#- src/style.css, written into the page so the browser does not wait for another file before drawing it -#}

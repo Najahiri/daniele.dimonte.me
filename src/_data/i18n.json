@@ -1,8 +1,8 @@
 {
   "headline": {
-    "de": ["Mathematiker (PhD)", "Softwareentwickler · Data Scientist"],
-    "en": ["Mathematician (PhD)", "Software Developer · Data Scientist"],
-    "it": ["Matematico (PhD)", "Sviluppatore software · Data Scientist"]
+    "de": ["Softwareentwickler · Data Scientist", "PhD in Mathematik"],
+    "en": ["Software Developer · Data Scientist", "PhD in Mathematics"],
+    "it": ["Sviluppatore software · Data Scientist", "Dottorato in Matematica"]
   },
   "motto": {
     "de": "Curiosity is key",

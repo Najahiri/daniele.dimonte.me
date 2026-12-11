@@ -1,3 +1,15 @@
 {
-  "url": "https://daniele.dimonte.me"
+  "url": "https://daniele.dimonte.me",
+  "person": {
+    "name": "Daniele Dimonte",
+    "email": "daniele@dimonte.me",
+    "image": "/img/daniele.jpg",
+    "address": { "addressLocality": "Bern", "addressCountry": "CH" },
+    "alumniOf": [
+      { "name": "SISSA – International School for Advanced Studies", "url": "https://www.sissa.it/" },
+      { "name": "Sapienza University of Rome", "url": "https://www.uniroma1.it/" },
+      { "name": "Roma Tre University", "url": "https://www.uniroma3.it/" }
+    ],
+    "sameAs": ["https://www.linkedin.com/in/daniele-dimonte/", "https://github.com/Najahiri", "https://najahiri.blog/"]
+  }
 }

@@ -1,5 +1,6 @@
 ---
 pageName: "Lindy Hop"
+description: "Lindy Hop, il ballo swing che ballo dal 2017: dai primi passi a Trieste ai festival in Italia e Slovenia, fino alle piste da ballo di Berna."
 ---
 
 # Lindy Hop

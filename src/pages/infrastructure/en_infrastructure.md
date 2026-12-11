@@ -1,5 +1,6 @@
 ---
 pageName: "Infrastructure"
+description: "How I run two Debian servers for my own mail, file sync, a password manager and several websites: architecture, services and principles."
 ---
 
 # Self-hosted infrastructure

@@ -3,6 +3,7 @@ const yaml = require("js-yaml");
 const markdownIt = require("markdown-it");
 const filters = require("./_config/filters");
 const { period, yearsSince } = require("./_config/dates");
+const { profilePage } = require("./_config/profile");
 
 module.exports = function (eleventyConfig) {
   eleventyConfig.setLibrary("md", markdownIt({ html: true, typographer: true }));
@@ -42,6 +43,7 @@ module.exports = function (eleventyConfig) {
   }
   eleventyConfig.addFilter("period", period);
   eleventyConfig.addFilter("yearsSince", yearsSince);
+  eleventyConfig.addFilter("profilePage", profilePage);
 
   // Pages with `draft: true` are shown by `npm start` but left out of `npm run build`
   eleventyConfig.addPreprocessor("drafts", "*", (data) => {

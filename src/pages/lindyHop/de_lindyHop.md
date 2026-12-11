@@ -1,5 +1,6 @@
 ---
 pageName: "Lindy Hop"
+description: "Lindy Hop, der Swingtanz, den ich seit 2017 tanze: von den ersten Schritten in Triest über Festivals in Italien und Slowenien bis auf die Berner Tanzflächen."
 ---
 
 # Lindy Hop

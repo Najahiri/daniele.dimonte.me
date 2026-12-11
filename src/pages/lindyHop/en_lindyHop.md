@@ -1,5 +1,6 @@
 ---
 pageName: "Lindy Hop"
+description: "Lindy Hop, the swing dance I have been dancing since 2017: from my first steps in Trieste to festivals in Italy and Slovenia and the dance floors of Bern."
 ---
 
 # Lindy Hop

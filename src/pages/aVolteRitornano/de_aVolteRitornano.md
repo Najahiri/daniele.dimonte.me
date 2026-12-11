@@ -1,5 +1,6 @@
 ---
 pageName: "A Volte Ritornano"
+description: "A Volte Ritornano: meine Mathematikvorträge für die Schülerinnen und Schüler meines ehemaligen Gymnasiums in Viterbo, 2013 bis 2023, mit Folien auf Italienisch."
 ---
 
 # A volte ritornano
